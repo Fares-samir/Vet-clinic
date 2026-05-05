@@ -1,0 +1,1001 @@
+animal_id,doctor_id,visit_date,diagnosis,treatment_notes,total_cost
+500,1,2023-07-06,Digestive problem,Antibiotic injection,115
+501,2,2024-01-08,Ear mites,Vitamin injection,144
+502,3,2023-08-31,Ear mites,Cleaning and medication,241
+503,4,2023-06-12,Digestive problem,Antibiotic injection,90
+504,1,2024-11-22,Digestive problem,Cleaning and medication,156
+505,2,2023-01-18,Dental issue,Vitamin injection,182
+506,3,2024-02-08,Ear mites,Antibiotic injection,131
+507,4,2023-05-16,Vaccination,Cleaning and medication,198
+508,1,2023-12-29,Vaccination,Bandage applied,182
+509,2,2023-03-22,Skin infection,Bandage applied,113
+510,3,2024-03-18,Dental issue,Vaccination given,227
+511,4,2023-02-06,Parasites,Cleaning and medication,273
+512,1,2023-05-25,Digestive problem,Bandage applied,114
+513,2,2023-01-29,Digestive problem,Vitamin injection,63
+514,3,2023-07-08,Parasites,Follow-up recommended,275
+515,4,2024-04-08,Skin infection,Anti-parasite medicine,186
+516,1,2023-02-19,Skin infection,Cleaning and medication,260
+517,2,2024-01-24,Fleas,Antibiotic injection,230
+518,3,2023-03-19,Ear mites,Anti-parasite medicine,75
+519,4,2023-02-20,Fleas,Vaccination given,255
+520,1,2024-05-24,Injury,Vaccination given,260
+521,2,2023-09-12,Skin infection,Antibiotic injection,97
+522,3,2024-03-05,Parasites,Anti-parasite medicine,105
+523,4,2023-08-03,Ear mites,Antibiotic injection,74
+524,1,2023-01-25,Ear mites,Bandage applied,277
+525,2,2023-10-17,Vaccination,Vitamin injection,136
+526,3,2023-08-21,Injury,Cleaning and medication,273
+527,4,2023-02-23,Parasites,Anti-parasite medicine,190
+528,1,2024-11-15,Parasites,Vitamin injection,105
+529,2,2023-04-12,Vaccination,Antibiotic injection,55
+530,3,2023-05-29,Vaccination,Bandage applied,146
+531,4,2023-07-10,Skin infection,Anti-parasite medicine,56
+532,1,2024-08-09,Injury,Vaccination given,147
+533,2,2024-02-04,Skin infection,Vaccination given,177
+534,3,2023-11-06,Dental issue,Antibiotic injection,130
+535,4,2023-03-26,Ear mites,Anti-parasite medicine,134
+536,1,2023-01-14,Dental issue,Vitamin injection,211
+537,2,2023-04-01,Parasites,Antibiotic injection,291
+538,3,2023-06-26,Injury,Bandage applied,276
+539,4,2024-06-10,Injury,Vaccination given,107
+540,1,2024-08-28,Dental issue,Antibiotic injection,204
+541,2,2024-06-28,Skin infection,Vitamin injection,90
+542,3,2023-09-05,Injury,Antibiotic injection,106
+543,4,2024-09-13,Fleas,Follow-up recommended,148
+544,1,2023-01-06,Dental issue,Cleaning and medication,243
+545,2,2024-09-03,Dental issue,Bandage applied,130
+546,3,2023-12-12,Vaccination,Vaccination given,187
+547,4,2024-11-11,Parasites,Anti-parasite medicine,107
+548,1,2024-02-27,Injury,Anti-parasite medicine,213
+549,2,2023-12-06,Injury,Follow-up recommended,264
+550,3,2023-11-03,Dental issue,Vaccination given,163
+551,4,2023-08-25,Vaccination,Vitamin injection,257
+552,1,2024-02-22,Injury,Anti-parasite medicine,208
+553,2,2024-03-19,Fleas,Cleaning and medication,92
+554,3,2024-03-30,Injury,Bandage applied,75
+555,4,2023-01-15,Parasites,Anti-parasite medicine,245
+556,1,2024-09-25,Skin infection,Vaccination given,210
+557,2,2023-12-31,Dental issue,Vitamin injection,294
+558,3,2023-09-26,Dental issue,Cleaning and medication,156
+559,4,2024-03-28,Digestive problem,Cleaning and medication,91
+560,1,2023-07-25,Skin infection,Vaccination given,292
+561,2,2023-03-14,Dental issue,Bandage applied,150
+562,3,2024-03-18,Dental issue,Cleaning and medication,217
+563,4,2024-08-07,Digestive problem,Cleaning and medication,204
+564,1,2024-11-15,Dental issue,Anti-parasite medicine,217
+565,2,2023-10-28,Digestive problem,Anti-parasite medicine,195
+566,3,2023-05-03,Dental issue,Bandage applied,91
+567,4,2023-07-21,Digestive problem,Follow-up recommended,115
+568,1,2023-01-23,Dental issue,Vitamin injection,80
+569,2,2024-09-07,Fleas,Vitamin injection,152
+570,3,2023-03-25,Digestive problem,Bandage applied,127
+571,4,2023-01-27,Skin infection,Bandage applied,135
+572,1,2024-03-11,Injury,Cleaning and medication,132
+573,2,2024-10-10,Parasites,Antibiotic injection,274
+574,3,2023-02-22,Digestive problem,Vaccination given,246
+575,4,2023-12-01,Parasites,Follow-up recommended,67
+576,1,2023-04-27,Ear mites,Antibiotic injection,178
+577,2,2024-09-27,Parasites,Anti-parasite medicine,145
+578,3,2024-06-18,Vaccination,Follow-up recommended,298
+579,4,2023-12-26,Digestive problem,Antibiotic injection,218
+580,1,2024-05-22,Ear mites,Vaccination given,260
+581,2,2024-05-09,Parasites,Anti-parasite medicine,300
+582,3,2023-02-01,Vaccination,Vitamin injection,268
+583,4,2023-11-02,Ear mites,Vitamin injection,109
+584,1,2024-09-06,Fleas,Vaccination given,104
+585,2,2024-05-31,Dental issue,Antibiotic injection,198
+586,3,2024-06-16,Vaccination,Cleaning and medication,124
+587,4,2023-04-11,Skin infection,Cleaning and medication,240
+588,1,2024-09-09,Ear mites,Antibiotic injection,111
+589,2,2023-02-25,Digestive problem,Anti-parasite medicine,66
+590,3,2024-02-28,Skin infection,Follow-up recommended,237
+591,4,2023-12-13,Ear mites,Vitamin injection,281
+592,1,2024-07-24,Dental issue,Vaccination given,181
+593,2,2024-02-14,Digestive problem,Vitamin injection,277
+594,3,2023-05-20,Skin infection,Vaccination given,160
+595,4,2024-09-25,Ear mites,Antibiotic injection,62
+596,1,2024-06-24,Injury,Vitamin injection,107
+597,2,2024-03-20,Parasites,Cleaning and medication,85
+598,3,2024-10-13,Dental issue,Antibiotic injection,151
+599,4,2023-04-19,Vaccination,Anti-parasite medicine,290
+600,1,2023-02-04,Injury,Follow-up recommended,84
+601,2,2023-07-03,Dental issue,Vaccination given,101
+602,3,2023-01-03,Fleas,Follow-up recommended,259
+603,4,2023-10-27,Vaccination,Bandage applied,294
+604,1,2023-06-25,Vaccination,Vaccination given,240
+605,2,2023-06-02,Injury,Bandage applied,292
+606,3,2024-10-02,Digestive problem,Antibiotic injection,154
+607,4,2023-02-25,Digestive problem,Bandage applied,174
+608,1,2024-11-28,Parasites,Cleaning and medication,107
+609,2,2023-05-18,Dental issue,Vaccination given,168
+610,3,2024-07-15,Ear mites,Cleaning and medication,96
+611,4,2024-01-03,Fleas,Anti-parasite medicine,283
+612,1,2023-09-03,Dental issue,Follow-up recommended,71
+613,2,2024-09-19,Parasites,Anti-parasite medicine,121
+614,3,2023-01-15,Ear mites,Vitamin injection,258
+615,4,2024-06-04,Ear mites,Follow-up recommended,62
+616,1,2023-04-25,Parasites,Bandage applied,77
+617,2,2024-01-14,Dental issue,Vaccination given,126
+618,3,2023-04-24,Ear mites,Bandage applied,212
+619,4,2024-03-29,Ear mites,Vaccination given,290
+620,1,2024-07-14,Dental issue,Vaccination given,217
+621,2,2023-01-25,Fleas,Vitamin injection,285
+622,3,2024-10-24,Skin infection,Anti-parasite medicine,184
+623,4,2024-10-20,Ear mites,Cleaning and medication,168
+624,1,2023-08-28,Digestive problem,Cleaning and medication,160
+625,2,2024-06-18,Digestive problem,Antibiotic injection,130
+626,3,2024-07-07,Dental issue,Vitamin injection,212
+627,4,2024-09-18,Ear mites,Bandage applied,240
+628,1,2023-10-01,Digestive problem,Vaccination given,204
+629,2,2024-01-23,Dental issue,Anti-parasite medicine,78
+630,3,2024-11-20,Dental issue,Vitamin injection,297
+631,4,2023-10-06,Fleas,Antibiotic injection,138
+632,1,2023-12-27,Injury,Follow-up recommended,270
+633,2,2024-08-20,Dental issue,Antibiotic injection,262
+634,3,2023-08-07,Vaccination,Anti-parasite medicine,215
+635,4,2023-08-03,Skin infection,Cleaning and medication,154
+636,1,2024-01-31,Injury,Anti-parasite medicine,284
+637,2,2023-01-19,Parasites,Vitamin injection,167
+638,3,2024-05-30,Vaccination,Cleaning and medication,64
+639,4,2024-03-20,Ear mites,Follow-up recommended,74
+640,1,2023-08-08,Ear mites,Vitamin injection,129
+641,2,2024-06-19,Injury,Bandage applied,251
+642,3,2023-11-13,Injury,Bandage applied,286
+643,4,2023-05-27,Dental issue,Follow-up recommended,263
+644,1,2024-11-07,Parasites,Cleaning and medication,61
+645,2,2024-07-09,Dental issue,Anti-parasite medicine,211
+646,3,2024-08-07,Vaccination,Follow-up recommended,162
+647,4,2024-09-07,Ear mites,Vaccination given,207
+648,1,2023-05-04,Digestive problem,Antibiotic injection,172
+649,2,2024-09-08,Injury,Bandage applied,190
+650,3,2024-01-15,Skin infection,Anti-parasite medicine,168
+651,4,2024-11-12,Ear mites,Antibiotic injection,87
+652,1,2024-08-21,Fleas,Antibiotic injection,108
+653,2,2023-12-27,Digestive problem,Anti-parasite medicine,135
+654,3,2024-01-30,Digestive problem,Follow-up recommended,86
+655,4,2023-03-23,Injury,Follow-up recommended,104
+656,1,2023-06-25,Vaccination,Cleaning and medication,295
+657,2,2024-07-24,Dental issue,Vitamin injection,265
+658,3,2024-01-20,Dental issue,Follow-up recommended,77
+659,4,2023-11-06,Injury,Antibiotic injection,231
+660,1,2023-03-19,Fleas,Follow-up recommended,298
+661,2,2023-10-28,Injury,Follow-up recommended,194
+662,3,2024-07-10,Skin infection,Vitamin injection,73
+663,4,2023-04-30,Skin infection,Vaccination given,249
+664,1,2024-03-18,Ear mites,Vitamin injection,273
+665,2,2023-07-21,Dental issue,Anti-parasite medicine,129
+666,3,2023-09-08,Digestive problem,Follow-up recommended,74
+667,4,2024-06-18,Fleas,Cleaning and medication,73
+668,1,2024-04-07,Fleas,Antibiotic injection,114
+669,2,2024-04-03,Fleas,Vaccination given,262
+670,3,2024-02-02,Digestive problem,Vitamin injection,219
+671,4,2023-10-04,Vaccination,Vaccination given,176
+672,1,2024-01-01,Ear mites,Bandage applied,255
+673,2,2024-11-12,Parasites,Vitamin injection,198
+674,3,2024-03-07,Skin infection,Bandage applied,123
+675,4,2024-02-28,Vaccination,Cleaning and medication,255
+676,1,2023-12-19,Fleas,Cleaning and medication,152
+677,2,2024-06-28,Dental issue,Antibiotic injection,70
+678,3,2023-09-12,Skin infection,Cleaning and medication,85
+679,4,2024-01-31,Vaccination,Vaccination given,197
+680,1,2024-04-22,Injury,Anti-parasite medicine,204
+681,2,2024-03-10,Vaccination,Bandage applied,64
+682,3,2024-01-11,Parasites,Follow-up recommended,218
+683,4,2024-09-30,Digestive problem,Vitamin injection,175
+684,1,2023-10-28,Fleas,Bandage applied,152
+685,2,2023-01-03,Skin infection,Vitamin injection,288
+686,3,2024-02-10,Skin infection,Anti-parasite medicine,203
+687,4,2024-04-08,Skin infection,Anti-parasite medicine,75
+688,1,2023-04-29,Fleas,Antibiotic injection,197
+689,2,2023-11-21,Skin infection,Vitamin injection,76
+690,3,2023-11-23,Vaccination,Anti-parasite medicine,91
+691,4,2023-06-23,Injury,Vaccination given,118
+692,1,2023-02-11,Ear mites,Vitamin injection,139
+693,2,2024-01-27,Fleas,Antibiotic injection,55
+694,3,2024-11-19,Ear mites,Follow-up recommended,254
+695,4,2024-10-05,Parasites,Vaccination given,207
+696,1,2024-05-18,Ear mites,Anti-parasite medicine,131
+697,2,2023-12-02,Skin infection,Cleaning and medication,86
+698,3,2024-11-20,Ear mites,Vaccination given,161
+699,4,2024-10-10,Ear mites,Antibiotic injection,267
+700,1,2023-11-21,Parasites,Vaccination given,183
+701,2,2023-06-15,Fleas,Antibiotic injection,135
+702,3,2023-12-04,Dental issue,Cleaning and medication,197
+703,4,2023-02-13,Fleas,Cleaning and medication,146
+704,1,2023-05-19,Ear mites,Bandage applied,172
+705,2,2024-10-09,Digestive problem,Vitamin injection,134
+706,3,2023-06-03,Dental issue,Follow-up recommended,267
+707,4,2023-08-16,Dental issue,Anti-parasite medicine,50
+708,1,2024-04-25,Vaccination,Vitamin injection,284
+709,2,2023-07-02,Parasites,Vitamin injection,156
+710,3,2023-07-14,Digestive problem,Cleaning and medication,53
+711,4,2023-07-23,Fleas,Vitamin injection,260
+712,1,2024-07-20,Ear mites,Follow-up recommended,297
+713,2,2024-07-18,Skin infection,Cleaning and medication,257
+714,3,2023-02-02,Fleas,Cleaning and medication,62
+715,4,2023-05-05,Injury,Vaccination given,177
+716,1,2023-03-23,Fleas,Bandage applied,238
+717,2,2024-08-28,Injury,Vitamin injection,165
+718,3,2023-02-18,Ear mites,Antibiotic injection,133
+719,4,2024-08-24,Dental issue,Follow-up recommended,205
+720,1,2023-12-05,Dental issue,Cleaning and medication,292
+721,2,2023-06-06,Parasites,Antibiotic injection,274
+722,3,2023-10-17,Digestive problem,Vaccination given,215
+723,4,2024-03-13,Parasites,Bandage applied,245
+724,1,2024-08-04,Injury,Cleaning and medication,193
+725,2,2023-06-27,Digestive problem,Vitamin injection,203
+726,3,2023-10-26,Ear mites,Cleaning and medication,91
+727,4,2023-10-02,Vaccination,Bandage applied,70
+728,1,2024-03-26,Vaccination,Cleaning and medication,260
+729,2,2023-10-17,Vaccination,Follow-up recommended,103
+730,3,2023-02-03,Skin infection,Cleaning and medication,278
+731,4,2024-04-13,Dental issue,Vaccination given,135
+732,1,2024-10-11,Vaccination,Follow-up recommended,84
+733,2,2024-07-25,Skin infection,Follow-up recommended,242
+734,3,2023-06-10,Injury,Antibiotic injection,292
+735,4,2023-12-05,Parasites,Follow-up recommended,55
+736,1,2024-08-23,Parasites,Vitamin injection,294
+737,2,2023-04-21,Dental issue,Follow-up recommended,136
+738,3,2024-03-30,Skin infection,Anti-parasite medicine,274
+739,4,2024-11-07,Fleas,Follow-up recommended,195
+740,1,2023-12-06,Parasites,Bandage applied,141
+741,2,2024-05-14,Parasites,Follow-up recommended,299
+742,3,2024-02-21,Parasites,Anti-parasite medicine,168
+743,4,2024-11-24,Injury,Anti-parasite medicine,120
+744,1,2023-05-05,Ear mites,Anti-parasite medicine,117
+745,2,2023-09-28,Fleas,Vitamin injection,194
+746,3,2023-11-28,Ear mites,Vaccination given,291
+747,4,2024-12-01,Vaccination,Anti-parasite medicine,130
+748,1,2023-02-12,Parasites,Antibiotic injection,120
+749,2,2023-04-28,Parasites,Anti-parasite medicine,52
+750,3,2024-06-01,Skin infection,Vaccination given,146
+751,4,2023-07-02,Vaccination,Anti-parasite medicine,233
+752,1,2024-03-23,Ear mites,Cleaning and medication,269
+753,2,2023-03-17,Dental issue,Cleaning and medication,122
+754,3,2023-07-12,Injury,Bandage applied,269
+755,4,2023-04-23,Fleas,Anti-parasite medicine,113
+756,1,2023-05-09,Fleas,Follow-up recommended,239
+757,2,2024-04-03,Dental issue,Vitamin injection,153
+758,3,2024-09-28,Ear mites,Follow-up recommended,208
+759,4,2024-10-22,Vaccination,Cleaning and medication,188
+760,1,2024-11-26,Skin infection,Antibiotic injection,223
+761,2,2023-03-14,Ear mites,Antibiotic injection,135
+762,3,2023-01-06,Parasites,Vitamin injection,239
+763,4,2023-06-14,Parasites,Bandage applied,147
+764,1,2024-07-28,Vaccination,Antibiotic injection,298
+765,2,2023-08-31,Skin infection,Vitamin injection,129
+766,3,2023-05-08,Digestive problem,Anti-parasite medicine,124
+767,4,2023-09-04,Parasites,Anti-parasite medicine,200
+768,1,2023-10-31,Dental issue,Vitamin injection,143
+769,2,2024-01-28,Injury,Vitamin injection,81
+770,3,2024-09-15,Ear mites,Anti-parasite medicine,180
+771,4,2024-11-03,Skin infection,Cleaning and medication,245
+772,1,2023-12-08,Parasites,Vaccination given,213
+773,2,2023-06-15,Ear mites,Antibiotic injection,131
+774,3,2023-08-10,Dental issue,Vitamin injection,266
+775,4,2024-02-01,Fleas,Cleaning and medication,198
+776,1,2024-02-18,Digestive problem,Antibiotic injection,201
+777,2,2024-02-12,Injury,Cleaning and medication,146
+778,3,2023-06-16,Dental issue,Follow-up recommended,245
+779,4,2023-04-14,Parasites,Vaccination given,180
+780,1,2023-05-03,Vaccination,Vaccination given,167
+781,2,2023-12-21,Digestive problem,Vitamin injection,240
+782,3,2024-07-11,Vaccination,Anti-parasite medicine,259
+783,4,2023-02-09,Injury,Anti-parasite medicine,296
+784,1,2023-04-08,Fleas,Anti-parasite medicine,278
+785,2,2024-09-24,Digestive problem,Cleaning and medication,102
+786,3,2024-02-12,Parasites,Vitamin injection,273
+787,4,2024-05-24,Skin infection,Cleaning and medication,71
+788,1,2024-03-17,Digestive problem,Anti-parasite medicine,213
+789,2,2023-02-09,Parasites,Vaccination given,236
+790,3,2024-09-21,Skin infection,Cleaning and medication,231
+791,4,2024-01-01,Fleas,Vaccination given,159
+792,1,2024-01-27,Injury,Bandage applied,276
+793,2,2023-05-29,Skin infection,Cleaning and medication,219
+794,3,2023-06-22,Dental issue,Cleaning and medication,191
+795,4,2024-06-27,Fleas,Cleaning and medication,123
+796,1,2024-02-26,Parasites,Vitamin injection,249
+797,2,2024-08-08,Injury,Antibiotic injection,225
+798,3,2024-10-03,Skin infection,Antibiotic injection,221
+799,4,2023-01-28,Dental issue,Follow-up recommended,119
+800,1,2024-02-18,Vaccination,Cleaning and medication,243
+801,2,2024-10-31,Digestive problem,Cleaning and medication,195
+802,3,2023-07-09,Injury,Vaccination given,235
+803,4,2024-04-12,Fleas,Follow-up recommended,82
+804,1,2023-11-16,Injury,Anti-parasite medicine,137
+805,2,2023-09-04,Ear mites,Cleaning and medication,216
+806,3,2023-05-24,Skin infection,Vitamin injection,281
+807,4,2023-12-03,Parasites,Antibiotic injection,99
+808,1,2024-03-21,Injury,Vaccination given,91
+809,2,2023-05-24,Digestive problem,Vitamin injection,135
+810,3,2024-03-13,Skin infection,Cleaning and medication,242
+811,4,2023-04-28,Digestive problem,Vaccination given,128
+812,1,2024-11-01,Fleas,Bandage applied,126
+813,2,2024-07-15,Digestive problem,Cleaning and medication,98
+814,3,2024-02-10,Skin infection,Anti-parasite medicine,217
+815,4,2023-07-30,Injury,Anti-parasite medicine,236
+816,1,2023-12-22,Vaccination,Antibiotic injection,117
+817,2,2024-02-06,Vaccination,Anti-parasite medicine,269
+818,3,2023-12-13,Dental issue,Vaccination given,54
+819,4,2024-06-14,Parasites,Vitamin injection,199
+820,1,2023-08-30,Fleas,Follow-up recommended,51
+821,2,2024-08-19,Dental issue,Follow-up recommended,193
+822,3,2023-12-01,Fleas,Vaccination given,276
+823,4,2023-01-02,Fleas,Anti-parasite medicine,68
+824,1,2023-04-19,Parasites,Antibiotic injection,235
+825,2,2023-12-03,Digestive problem,Anti-parasite medicine,102
+826,3,2024-10-11,Injury,Vaccination given,216
+827,4,2024-05-07,Injury,Bandage applied,145
+828,1,2024-05-09,Dental issue,Vitamin injection,167
+829,2,2024-01-01,Dental issue,Bandage applied,164
+830,3,2023-06-13,Dental issue,Cleaning and medication,169
+831,4,2024-03-15,Vaccination,Anti-parasite medicine,138
+832,1,2023-01-16,Parasites,Vaccination given,73
+833,2,2023-12-17,Dental issue,Follow-up recommended,253
+834,3,2024-08-29,Dental issue,Antibiotic injection,199
+835,4,2024-06-10,Parasites,Anti-parasite medicine,104
+836,1,2023-07-15,Parasites,Bandage applied,50
+837,2,2023-12-03,Digestive problem,Anti-parasite medicine,264
+838,3,2023-11-03,Digestive problem,Anti-parasite medicine,158
+839,4,2023-04-16,Parasites,Cleaning and medication,293
+840,1,2024-03-23,Injury,Vitamin injection,125
+841,2,2023-05-23,Digestive problem,Anti-parasite medicine,133
+842,3,2023-07-18,Digestive problem,Follow-up recommended,129
+843,4,2024-04-18,Vaccination,Vitamin injection,283
+844,1,2024-10-02,Vaccination,Follow-up recommended,203
+845,2,2024-09-16,Vaccination,Antibiotic injection,257
+846,3,2024-02-15,Dental issue,Cleaning and medication,108
+847,4,2024-10-04,Digestive problem,Cleaning and medication,167
+848,1,2023-12-16,Digestive problem,Vitamin injection,88
+849,2,2023-03-14,Digestive problem,Anti-parasite medicine,237
+850,3,2023-01-08,Fleas,Vaccination given,271
+851,4,2024-09-23,Fleas,Vitamin injection,55
+852,1,2024-07-29,Fleas,Antibiotic injection,181
+853,2,2024-11-19,Injury,Bandage applied,177
+854,3,2024-07-22,Fleas,Anti-parasite medicine,216
+855,4,2024-05-03,Digestive problem,Follow-up recommended,113
+856,1,2024-08-17,Skin infection,Anti-parasite medicine,239
+857,2,2023-04-23,Injury,Follow-up recommended,73
+858,3,2024-10-19,Injury,Anti-parasite medicine,212
+859,4,2024-01-14,Fleas,Antibiotic injection,88
+860,1,2023-07-08,Digestive problem,Anti-parasite medicine,231
+861,2,2023-07-29,Ear mites,Anti-parasite medicine,235
+862,3,2023-07-18,Dental issue,Anti-parasite medicine,200
+863,4,2024-07-19,Parasites,Cleaning and medication,159
+864,1,2023-07-01,Digestive problem,Bandage applied,208
+865,2,2024-02-16,Vaccination,Cleaning and medication,75
+866,3,2023-06-05,Skin infection,Vaccination given,78
+867,4,2024-03-20,Digestive problem,Bandage applied,102
+868,1,2023-12-16,Digestive problem,Cleaning and medication,233
+869,2,2023-11-30,Fleas,Antibiotic injection,231
+870,3,2024-07-03,Injury,Vitamin injection,149
+871,4,2023-10-05,Injury,Bandage applied,51
+872,1,2023-05-03,Ear mites,Bandage applied,58
+873,2,2023-06-28,Fleas,Follow-up recommended,290
+874,3,2024-04-26,Vaccination,Vitamin injection,225
+875,4,2023-07-29,Digestive problem,Vitamin injection,156
+876,1,2024-08-14,Vaccination,Follow-up recommended,217
+877,2,2023-05-11,Fleas,Vitamin injection,256
+878,3,2024-06-28,Skin infection,Anti-parasite medicine,186
+879,4,2024-01-25,Dental issue,Vaccination given,210
+880,1,2024-10-02,Ear mites,Cleaning and medication,102
+881,2,2024-05-20,Digestive problem,Follow-up recommended,227
+882,3,2023-02-12,Digestive problem,Cleaning and medication,80
+883,4,2024-10-12,Ear mites,Bandage applied,154
+884,1,2023-12-26,Digestive problem,Follow-up recommended,212
+885,2,2023-12-22,Vaccination,Follow-up recommended,117
+886,3,2024-09-17,Vaccination,Antibiotic injection,193
+887,4,2023-07-16,Vaccination,Vitamin injection,109
+888,1,2023-09-30,Injury,Anti-parasite medicine,129
+889,2,2024-05-15,Dental issue,Vaccination given,202
+890,3,2023-01-08,Skin infection,Bandage applied,263
+891,4,2023-11-20,Injury,Vitamin injection,300
+892,1,2023-05-16,Skin infection,Anti-parasite medicine,270
+893,2,2023-07-25,Parasites,Antibiotic injection,74
+894,3,2023-07-18,Fleas,Antibiotic injection,92
+895,4,2023-04-19,Parasites,Anti-parasite medicine,168
+896,1,2023-06-11,Parasites,Vitamin injection,218
+897,2,2023-08-12,Digestive problem,Antibiotic injection,230
+898,3,2024-09-26,Fleas,Vaccination given,160
+899,4,2023-09-05,Ear mites,Vaccination given,244
+900,1,2024-05-19,Injury,Vitamin injection,105
+901,2,2024-08-14,Skin infection,Vitamin injection,114
+902,3,2024-01-16,Skin infection,Cleaning and medication,253
+903,4,2023-06-13,Ear mites,Anti-parasite medicine,122
+904,1,2023-10-18,Digestive problem,Anti-parasite medicine,225
+905,2,2023-08-21,Digestive problem,Anti-parasite medicine,198
+906,3,2023-08-10,Parasites,Antibiotic injection,279
+907,4,2023-11-26,Dental issue,Vitamin injection,276
+908,1,2024-03-24,Fleas,Antibiotic injection,64
+909,2,2024-09-25,Skin infection,Anti-parasite medicine,278
+910,3,2024-10-17,Vaccination,Cleaning and medication,137
+911,4,2024-10-06,Digestive problem,Antibiotic injection,261
+912,1,2024-11-03,Dental issue,Vaccination given,163
+913,2,2024-04-14,Ear mites,Bandage applied,217
+914,3,2024-08-15,Injury,Follow-up recommended,110
+915,4,2023-09-11,Fleas,Vitamin injection,224
+916,1,2023-04-12,Fleas,Cleaning and medication,231
+917,2,2023-12-10,Digestive problem,Follow-up recommended,90
+918,3,2024-04-20,Ear mites,Follow-up recommended,235
+919,4,2023-04-22,Injury,Anti-parasite medicine,105
+920,1,2024-02-27,Fleas,Cleaning and medication,192
+921,2,2024-06-24,Parasites,Cleaning and medication,131
+922,3,2024-01-20,Fleas,Cleaning and medication,195
+923,4,2023-01-27,Dental issue,Follow-up recommended,193
+924,1,2024-07-22,Dental issue,Cleaning and medication,186
+925,2,2023-04-06,Digestive problem,Cleaning and medication,201
+926,3,2024-11-06,Ear mites,Cleaning and medication,150
+927,4,2023-01-25,Ear mites,Cleaning and medication,225
+928,1,2024-04-10,Vaccination,Bandage applied,95
+929,2,2023-07-29,Skin infection,Cleaning and medication,276
+930,3,2024-08-27,Skin infection,Cleaning and medication,259
+931,4,2023-09-16,Injury,Anti-parasite medicine,134
+932,1,2024-11-28,Vaccination,Follow-up recommended,235
+933,2,2023-12-12,Ear mites,Vaccination given,146
+934,3,2024-08-15,Injury,Cleaning and medication,293
+935,4,2023-07-04,Digestive problem,Bandage applied,226
+936,1,2024-07-22,Injury,Bandage applied,220
+937,2,2023-10-09,Parasites,Follow-up recommended,64
+938,3,2024-03-17,Parasites,Anti-parasite medicine,52
+939,4,2024-10-28,Ear mites,Vitamin injection,74
+940,1,2023-07-17,Injury,Bandage applied,122
+941,2,2023-01-09,Fleas,Follow-up recommended,296
+942,3,2023-04-02,Digestive problem,Bandage applied,78
+943,4,2024-06-23,Digestive problem,Follow-up recommended,121
+944,1,2023-11-23,Parasites,Antibiotic injection,195
+945,2,2024-02-28,Ear mites,Follow-up recommended,54
+946,3,2024-07-27,Fleas,Vaccination given,147
+947,4,2024-09-27,Vaccination,Anti-parasite medicine,291
+948,1,2024-07-08,Injury,Follow-up recommended,288
+949,2,2024-08-24,Skin infection,Antibiotic injection,121
+950,3,2023-02-25,Dental issue,Follow-up recommended,269
+951,4,2024-05-30,Vaccination,Anti-parasite medicine,124
+952,1,2023-07-18,Skin infection,Anti-parasite medicine,226
+953,2,2024-09-22,Dental issue,Vaccination given,131
+954,3,2023-09-30,Vaccination,Antibiotic injection,293
+955,4,2024-05-08,Digestive problem,Follow-up recommended,104
+956,1,2023-09-03,Fleas,Cleaning and medication,290
+957,2,2024-08-12,Injury,Vaccination given,117
+958,3,2024-07-13,Vaccination,Vaccination given,98
+959,4,2024-01-06,Skin infection,Cleaning and medication,178
+960,1,2024-07-09,Skin infection,Vaccination given,67
+961,2,2024-05-19,Fleas,Follow-up recommended,112
+962,3,2023-06-12,Vaccination,Follow-up recommended,294
+963,4,2024-06-08,Injury,Cleaning and medication,63
+964,1,2023-03-13,Vaccination,Antibiotic injection,195
+965,2,2024-11-23,Digestive problem,Bandage applied,91
+966,3,2023-09-19,Vaccination,Follow-up recommended,130
+967,4,2024-05-21,Fleas,Bandage applied,231
+968,1,2023-06-13,Vaccination,Follow-up recommended,170
+969,2,2024-05-24,Dental issue,Cleaning and medication,127
+970,3,2024-11-19,Vaccination,Cleaning and medication,194
+971,4,2024-04-09,Vaccination,Follow-up recommended,60
+972,1,2023-06-02,Injury,Cleaning and medication,276
+973,2,2023-12-20,Digestive problem,Cleaning and medication,264
+974,3,2023-07-20,Injury,Antibiotic injection,165
+975,4,2024-06-25,Ear mites,Follow-up recommended,287
+976,1,2024-05-22,Vaccination,Antibiotic injection,133
+977,2,2024-10-09,Parasites,Antibiotic injection,293
+978,3,2024-10-20,Dental issue,Vaccination given,173
+979,4,2024-04-18,Vaccination,Vaccination given,246
+980,1,2023-03-31,Vaccination,Follow-up recommended,198
+981,2,2024-08-02,Parasites,Anti-parasite medicine,253
+982,3,2024-06-26,Fleas,Follow-up recommended,258
+983,4,2023-05-05,Dental issue,Anti-parasite medicine,97
+984,1,2024-03-24,Injury,Cleaning and medication,84
+985,2,2023-08-11,Digestive problem,Vaccination given,245
+986,3,2024-03-13,Injury,Vitamin injection,50
+987,4,2023-10-25,Digestive problem,Antibiotic injection,105
+988,1,2023-06-18,Vaccination,Vaccination given,190
+989,2,2024-10-29,Injury,Cleaning and medication,229
+990,3,2024-03-12,Fleas,Anti-parasite medicine,148
+991,4,2023-10-29,Skin infection,Antibiotic injection,72
+992,1,2024-04-23,Injury,Bandage applied,260
+993,2,2024-05-21,Fleas,Vaccination given,159
+994,3,2023-05-21,Fleas,Cleaning and medication,220
+995,4,2023-07-05,Parasites,Vitamin injection,124
+996,1,2023-04-04,Dental issue,Vaccination given,272
+997,2,2023-07-24,Injury,Cleaning and medication,84
+998,3,2023-01-20,Vaccination,Cleaning and medication,64
+999,4,2024-09-25,Digestive problem,Vaccination given,297
+1000,1,2023-08-03,Parasites,Anti-parasite medicine,120
+1001,2,2024-08-26,Parasites,Antibiotic injection,211
+1002,3,2024-10-17,Digestive problem,Anti-parasite medicine,260
+1003,4,2023-07-15,Ear mites,Anti-parasite medicine,226
+1004,1,2023-10-24,Ear mites,Vitamin injection,122
+1005,2,2024-05-05,Digestive problem,Antibiotic injection,229
+1006,3,2024-05-09,Skin infection,Vaccination given,244
+1007,4,2023-03-21,Skin infection,Anti-parasite medicine,206
+1008,1,2023-12-16,Parasites,Cleaning and medication,147
+1009,2,2024-06-23,Dental issue,Cleaning and medication,161
+1010,3,2023-01-20,Digestive problem,Antibiotic injection,262
+1011,4,2023-09-22,Dental issue,Anti-parasite medicine,209
+1012,1,2024-10-04,Dental issue,Vitamin injection,212
+1013,2,2023-07-30,Parasites,Antibiotic injection,214
+1014,3,2024-06-03,Vaccination,Vaccination given,155
+1015,4,2024-06-30,Vaccination,Vitamin injection,70
+1016,1,2023-10-23,Ear mites,Follow-up recommended,188
+1017,2,2023-04-30,Dental issue,Antibiotic injection,123
+1018,3,2023-11-08,Skin infection,Bandage applied,140
+1019,4,2023-03-26,Skin infection,Follow-up recommended,263
+1020,1,2024-01-17,Dental issue,Cleaning and medication,68
+1021,2,2023-06-09,Ear mites,Antibiotic injection,271
+1022,3,2024-11-16,Injury,Vitamin injection,291
+1023,4,2024-07-13,Parasites,Vitamin injection,268
+1024,1,2024-03-27,Dental issue,Follow-up recommended,99
+1025,2,2024-01-15,Parasites,Vaccination given,298
+1026,3,2023-08-25,Skin infection,Vaccination given,216
+1027,4,2024-10-22,Fleas,Follow-up recommended,121
+1028,1,2023-06-03,Vaccination,Bandage applied,236
+1029,2,2024-03-13,Parasites,Bandage applied,286
+1030,3,2024-05-06,Fleas,Anti-parasite medicine,117
+1031,4,2024-07-19,Injury,Cleaning and medication,112
+1032,1,2023-10-08,Vaccination,Anti-parasite medicine,219
+1033,2,2023-08-20,Fleas,Antibiotic injection,152
+1034,3,2023-07-18,Digestive problem,Follow-up recommended,70
+1035,4,2024-09-07,Skin infection,Anti-parasite medicine,281
+1036,1,2023-03-07,Skin infection,Vaccination given,281
+1037,2,2023-01-31,Injury,Antibiotic injection,84
+1038,3,2024-05-22,Dental issue,Bandage applied,65
+1039,4,2024-05-10,Dental issue,Vaccination given,206
+1040,1,2024-05-11,Dental issue,Vitamin injection,273
+1041,2,2023-12-23,Digestive problem,Vaccination given,149
+1042,3,2023-08-07,Ear mites,Antibiotic injection,194
+1043,4,2024-02-26,Injury,Cleaning and medication,173
+1044,1,2024-01-10,Digestive problem,Bandage applied,91
+1045,2,2023-08-09,Skin infection,Cleaning and medication,80
+1046,3,2024-08-29,Digestive problem,Vaccination given,125
+1047,4,2023-10-22,Ear mites,Cleaning and medication,236
+1048,1,2023-04-20,Dental issue,Follow-up recommended,89
+1049,2,2023-04-22,Skin infection,Anti-parasite medicine,140
+1050,3,2023-01-25,Parasites,Vitamin injection,270
+1051,4,2024-03-14,Ear mites,Bandage applied,95
+1052,1,2023-04-01,Digestive problem,Anti-parasite medicine,141
+1053,2,2023-07-17,Ear mites,Bandage applied,276
+1054,3,2024-09-22,Vaccination,Antibiotic injection,171
+1055,4,2024-06-29,Digestive problem,Vaccination given,182
+1056,1,2023-08-06,Injury,Antibiotic injection,299
+1057,2,2023-04-24,Fleas,Antibiotic injection,162
+1058,3,2024-09-22,Parasites,Vaccination given,172
+1059,4,2024-06-02,Dental issue,Vitamin injection,58
+1060,1,2023-01-21,Fleas,Vaccination given,170
+1061,2,2023-03-10,Parasites,Anti-parasite medicine,160
+1062,3,2024-02-10,Fleas,Vitamin injection,159
+1063,4,2023-04-30,Parasites,Antibiotic injection,147
+1064,1,2024-05-25,Skin infection,Antibiotic injection,61
+1065,2,2023-06-23,Skin infection,Antibiotic injection,276
+1066,3,2024-07-28,Parasites,Bandage applied,197
+1067,4,2023-03-05,Dental issue,Anti-parasite medicine,240
+1068,1,2024-05-08,Dental issue,Cleaning and medication,295
+1069,2,2024-08-29,Vaccination,Bandage applied,185
+1070,3,2024-07-01,Fleas,Vaccination given,174
+1071,4,2023-03-08,Injury,Antibiotic injection,272
+1072,1,2024-03-14,Injury,Vitamin injection,153
+1073,2,2024-05-28,Parasites,Vitamin injection,292
+1074,3,2024-08-25,Injury,Antibiotic injection,172
+1075,4,2023-03-01,Parasites,Follow-up recommended,155
+1076,1,2023-03-28,Parasites,Bandage applied,77
+1077,2,2024-07-08,Ear mites,Bandage applied,159
+1078,3,2023-09-22,Injury,Vitamin injection,185
+1079,4,2023-04-11,Injury,Bandage applied,140
+1080,1,2024-07-23,Ear mites,Bandage applied,65
+1081,2,2024-11-07,Vaccination,Vitamin injection,258
+1082,3,2024-02-26,Ear mites,Bandage applied,82
+1083,4,2024-06-18,Injury,Anti-parasite medicine,292
+1084,1,2023-03-16,Dental issue,Cleaning and medication,121
+1085,2,2023-01-28,Ear mites,Bandage applied,235
+1086,3,2023-09-27,Vaccination,Antibiotic injection,148
+1087,4,2024-05-03,Skin infection,Antibiotic injection,188
+1088,1,2024-11-23,Vaccination,Vaccination given,124
+1089,2,2023-02-28,Skin infection,Antibiotic injection,292
+1090,3,2024-04-28,Parasites,Follow-up recommended,281
+1091,4,2024-03-07,Vaccination,Antibiotic injection,83
+1092,1,2024-01-27,Parasites,Anti-parasite medicine,127
+1093,2,2023-06-12,Vaccination,Cleaning and medication,241
+1094,3,2023-04-10,Parasites,Bandage applied,124
+1095,4,2023-03-20,Skin infection,Vitamin injection,124
+1096,1,2024-09-25,Skin infection,Bandage applied,85
+1097,2,2023-08-01,Dental issue,Anti-parasite medicine,141
+1098,3,2023-02-17,Vaccination,Vitamin injection,178
+1099,4,2024-09-06,Dental issue,Anti-parasite medicine,283
+1100,1,2024-06-29,Ear mites,Vaccination given,183
+1101,2,2024-10-01,Ear mites,Vitamin injection,238
+1102,3,2024-02-21,Digestive problem,Anti-parasite medicine,192
+1103,4,2024-04-28,Skin infection,Cleaning and medication,166
+1104,1,2023-06-08,Fleas,Bandage applied,263
+1105,2,2024-04-06,Fleas,Anti-parasite medicine,226
+1106,3,2023-07-29,Fleas,Vitamin injection,276
+1107,4,2024-11-07,Skin infection,Vaccination given,126
+1108,1,2023-05-24,Ear mites,Anti-parasite medicine,198
+1109,2,2023-06-02,Injury,Vitamin injection,82
+1110,3,2024-10-26,Injury,Antibiotic injection,178
+1111,4,2024-07-28,Digestive problem,Antibiotic injection,154
+1112,1,2024-03-21,Ear mites,Cleaning and medication,69
+1113,2,2024-06-14,Skin infection,Anti-parasite medicine,151
+1114,3,2023-07-04,Injury,Follow-up recommended,210
+1115,4,2023-03-16,Digestive problem,Vaccination given,294
+1116,1,2023-05-04,Parasites,Vaccination given,230
+1117,2,2023-06-08,Vaccination,Vaccination given,99
+1118,3,2023-12-03,Injury,Bandage applied,208
+1119,4,2024-06-12,Skin infection,Vitamin injection,143
+1120,1,2023-07-28,Digestive problem,Follow-up recommended,115
+1121,2,2023-10-16,Dental issue,Anti-parasite medicine,232
+1122,3,2024-10-08,Fleas,Bandage applied,79
+1123,4,2024-09-21,Ear mites,Vitamin injection,255
+1124,1,2024-04-07,Fleas,Anti-parasite medicine,118
+1125,2,2023-02-20,Parasites,Bandage applied,163
+1126,3,2023-12-19,Dental issue,Vaccination given,257
+1127,4,2023-05-02,Digestive problem,Anti-parasite medicine,121
+1128,1,2024-06-15,Fleas,Anti-parasite medicine,206
+1129,2,2023-08-03,Dental issue,Follow-up recommended,245
+1130,3,2024-11-19,Ear mites,Vaccination given,120
+1131,4,2024-11-19,Digestive problem,Antibiotic injection,62
+1132,1,2024-09-26,Fleas,Anti-parasite medicine,217
+1133,2,2023-07-21,Digestive problem,Vaccination given,249
+1134,3,2023-02-06,Digestive problem,Vaccination given,50
+1135,4,2023-06-20,Parasites,Vaccination given,98
+1136,1,2024-02-06,Skin infection,Anti-parasite medicine,282
+1137,2,2024-09-26,Fleas,Follow-up recommended,92
+1138,3,2023-09-24,Fleas,Vitamin injection,294
+1139,4,2024-04-12,Fleas,Antibiotic injection,52
+1140,1,2024-10-12,Ear mites,Cleaning and medication,79
+1141,2,2024-03-28,Ear mites,Antibiotic injection,258
+1142,3,2024-02-21,Vaccination,Anti-parasite medicine,214
+1143,4,2024-04-09,Dental issue,Anti-parasite medicine,241
+1144,1,2023-08-07,Dental issue,Cleaning and medication,223
+1145,2,2024-01-25,Digestive problem,Follow-up recommended,77
+1146,3,2023-12-27,Parasites,Antibiotic injection,258
+1147,4,2024-11-19,Ear mites,Bandage applied,108
+1148,1,2023-09-19,Vaccination,Cleaning and medication,249
+1149,2,2024-02-05,Skin infection,Vaccination given,185
+1150,3,2023-07-30,Digestive problem,Antibiotic injection,273
+1151,4,2023-01-04,Ear mites,Cleaning and medication,83
+1152,1,2023-12-11,Vaccination,Antibiotic injection,59
+1153,2,2024-09-04,Skin infection,Antibiotic injection,248
+1154,3,2023-11-05,Skin infection,Cleaning and medication,248
+1155,4,2024-10-21,Fleas,Antibiotic injection,133
+1156,1,2023-05-10,Vaccination,Vaccination given,274
+1157,2,2024-02-20,Skin infection,Bandage applied,86
+1158,3,2023-07-26,Vaccination,Vitamin injection,137
+1159,4,2023-05-03,Injury,Cleaning and medication,196
+1160,1,2023-09-24,Vaccination,Vitamin injection,184
+1161,2,2023-05-29,Fleas,Vitamin injection,255
+1162,3,2023-05-13,Vaccination,Vaccination given,173
+1163,4,2024-09-25,Injury,Follow-up recommended,88
+1164,1,2024-07-12,Fleas,Vitamin injection,287
+1165,2,2023-10-17,Ear mites,Antibiotic injection,58
+1166,3,2023-09-03,Parasites,Follow-up recommended,94
+1167,4,2023-08-24,Vaccination,Follow-up recommended,131
+1168,1,2024-03-21,Ear mites,Bandage applied,87
+1169,2,2023-05-19,Ear mites,Anti-parasite medicine,165
+1170,3,2024-05-13,Digestive problem,Vaccination given,136
+1171,4,2024-08-31,Dental issue,Vaccination given,77
+1172,1,2024-05-20,Ear mites,Antibiotic injection,179
+1173,2,2023-07-13,Dental issue,Vitamin injection,212
+1174,3,2023-05-07,Fleas,Anti-parasite medicine,168
+1175,4,2024-09-25,Vaccination,Antibiotic injection,211
+1176,1,2023-11-27,Fleas,Antibiotic injection,63
+1177,2,2023-05-24,Dental issue,Follow-up recommended,297
+1178,3,2023-07-30,Ear mites,Vitamin injection,117
+1179,4,2024-07-17,Vaccination,Anti-parasite medicine,115
+1180,1,2024-11-07,Dental issue,Cleaning and medication,165
+1181,2,2023-07-16,Digestive problem,Vitamin injection,220
+1182,3,2024-11-21,Dental issue,Follow-up recommended,283
+1183,4,2023-12-08,Fleas,Antibiotic injection,50
+1184,1,2023-01-01,Parasites,Antibiotic injection,193
+1185,2,2024-06-30,Vaccination,Antibiotic injection,52
+1186,3,2024-03-10,Fleas,Cleaning and medication,149
+1187,4,2024-10-21,Skin infection,Vaccination given,291
+1188,1,2024-11-08,Ear mites,Cleaning and medication,275
+1189,2,2023-10-29,Digestive problem,Vaccination given,237
+1190,3,2024-10-31,Dental issue,Cleaning and medication,117
+1191,4,2024-07-03,Dental issue,Vaccination given,99
+1192,1,2023-10-01,Parasites,Cleaning and medication,90
+1193,2,2023-06-03,Vaccination,Follow-up recommended,56
+1194,3,2024-11-10,Skin infection,Vitamin injection,119
+1195,4,2023-03-05,Digestive problem,Vitamin injection,50
+1196,1,2024-05-19,Dental issue,Antibiotic injection,210
+1197,2,2023-06-16,Ear mites,Anti-parasite medicine,116
+1198,3,2024-09-01,Vaccination,Vitamin injection,246
+1199,4,2023-11-07,Injury,Bandage applied,245
+1200,1,2024-09-08,Injury,Anti-parasite medicine,138
+1201,2,2024-01-23,Parasites,Anti-parasite medicine,118
+1202,3,2024-09-19,Injury,Bandage applied,209
+1203,4,2024-04-24,Fleas,Anti-parasite medicine,289
+1204,1,2023-04-13,Dental issue,Vitamin injection,270
+1205,2,2024-01-06,Vaccination,Antibiotic injection,116
+1206,3,2024-07-04,Injury,Antibiotic injection,214
+1207,4,2023-08-28,Dental issue,Cleaning and medication,257
+1208,1,2023-04-08,Vaccination,Anti-parasite medicine,285
+1209,2,2024-09-10,Injury,Cleaning and medication,247
+1210,3,2023-06-27,Digestive problem,Bandage applied,131
+1211,4,2024-03-22,Injury,Anti-parasite medicine,55
+1212,1,2023-11-10,Parasites,Cleaning and medication,232
+1213,2,2024-08-10,Vaccination,Anti-parasite medicine,273
+1214,3,2023-11-02,Vaccination,Vitamin injection,229
+1215,4,2023-02-15,Parasites,Cleaning and medication,83
+1216,1,2024-03-06,Digestive problem,Follow-up recommended,291
+1217,2,2024-06-19,Dental issue,Anti-parasite medicine,233
+1218,3,2024-11-30,Digestive problem,Vaccination given,268
+1219,4,2023-05-17,Injury,Bandage applied,221
+1220,1,2024-05-20,Digestive problem,Antibiotic injection,124
+1221,2,2024-10-26,Dental issue,Antibiotic injection,138
+1222,3,2024-06-16,Ear mites,Vaccination given,254
+1223,4,2024-08-01,Ear mites,Follow-up recommended,79
+1224,1,2023-05-05,Parasites,Cleaning and medication,122
+1225,2,2023-07-24,Dental issue,Vaccination given,206
+1226,3,2023-08-14,Digestive problem,Follow-up recommended,109
+1227,4,2023-03-29,Fleas,Follow-up recommended,126
+1228,1,2023-03-29,Dental issue,Vaccination given,185
+1229,2,2023-05-22,Vaccination,Follow-up recommended,110
+1230,3,2024-02-21,Digestive problem,Anti-parasite medicine,285
+1231,4,2023-04-16,Fleas,Vaccination given,143
+1232,1,2024-01-23,Dental issue,Vaccination given,177
+1233,2,2023-03-31,Skin infection,Antibiotic injection,230
+1234,3,2023-02-26,Ear mites,Follow-up recommended,193
+1235,4,2024-11-18,Skin infection,Follow-up recommended,156
+1236,1,2024-04-09,Ear mites,Vitamin injection,149
+1237,2,2023-11-29,Parasites,Vitamin injection,113
+1238,3,2024-01-26,Parasites,Cleaning and medication,63
+1239,4,2023-04-16,Digestive problem,Vitamin injection,253
+1240,1,2023-10-14,Injury,Cleaning and medication,239
+1241,2,2023-01-12,Fleas,Bandage applied,69
+1242,3,2024-10-28,Injury,Vaccination given,152
+1243,4,2023-01-10,Injury,Follow-up recommended,53
+1244,1,2024-09-06,Digestive problem,Anti-parasite medicine,282
+1245,2,2023-11-12,Dental issue,Antibiotic injection,148
+1246,3,2023-04-08,Ear mites,Vitamin injection,112
+1247,4,2023-05-31,Digestive problem,Vitamin injection,233
+1248,1,2024-03-19,Injury,Anti-parasite medicine,299
+1249,2,2023-12-10,Ear mites,Follow-up recommended,181
+1250,3,2024-06-19,Skin infection,Bandage applied,143
+1251,4,2024-06-16,Fleas,Vaccination given,128
+1252,1,2023-11-14,Injury,Anti-parasite medicine,205
+1253,2,2023-09-20,Parasites,Antibiotic injection,229
+1254,3,2024-07-11,Skin infection,Antibiotic injection,213
+1255,4,2023-01-09,Vaccination,Antibiotic injection,120
+1256,1,2024-02-27,Vaccination,Antibiotic injection,99
+1257,2,2023-07-07,Ear mites,Vitamin injection,296
+1258,3,2023-08-06,Skin infection,Anti-parasite medicine,126
+1259,4,2023-07-20,Fleas,Anti-parasite medicine,269
+1260,1,2023-02-27,Digestive problem,Vitamin injection,137
+1261,2,2023-07-25,Fleas,Vaccination given,104
+1262,3,2024-04-20,Fleas,Anti-parasite medicine,91
+1263,4,2023-07-24,Digestive problem,Anti-parasite medicine,108
+1264,1,2023-08-30,Skin infection,Anti-parasite medicine,247
+1265,2,2023-05-01,Ear mites,Antibiotic injection,70
+1266,3,2023-02-20,Skin infection,Anti-parasite medicine,288
+1267,4,2023-12-14,Ear mites,Vitamin injection,288
+1268,1,2024-06-22,Fleas,Anti-parasite medicine,122
+1269,2,2024-07-27,Skin infection,Cleaning and medication,167
+1270,3,2024-07-07,Vaccination,Cleaning and medication,78
+1271,4,2024-06-30,Injury,Bandage applied,290
+1272,1,2024-05-19,Fleas,Vaccination given,260
+1273,2,2023-08-27,Fleas,Anti-parasite medicine,125
+1274,3,2024-10-07,Vaccination,Bandage applied,179
+1275,4,2024-03-11,Dental issue,Vitamin injection,89
+1276,1,2023-05-30,Parasites,Vitamin injection,209
+1277,2,2024-02-18,Parasites,Vitamin injection,287
+1278,3,2024-07-14,Injury,Bandage applied,189
+1279,4,2023-07-25,Injury,Anti-parasite medicine,238
+1280,1,2024-08-23,Dental issue,Vitamin injection,230
+1281,2,2024-07-30,Ear mites,Vaccination given,224
+1282,3,2024-02-25,Injury,Follow-up recommended,269
+1283,4,2023-08-19,Digestive problem,Bandage applied,244
+1284,1,2023-05-26,Parasites,Bandage applied,131
+1285,2,2024-09-14,Ear mites,Antibiotic injection,151
+1286,3,2023-09-25,Digestive problem,Vaccination given,246
+1287,4,2023-08-16,Vaccination,Anti-parasite medicine,189
+1288,1,2024-05-01,Skin infection,Anti-parasite medicine,297
+1289,2,2024-04-26,Vaccination,Bandage applied,275
+1290,3,2023-02-03,Skin infection,Vitamin injection,222
+1291,4,2024-01-31,Digestive problem,Follow-up recommended,70
+1292,1,2023-12-22,Fleas,Bandage applied,163
+1293,2,2024-09-05,Dental issue,Cleaning and medication,221
+1294,3,2023-01-22,Vaccination,Vaccination given,273
+1295,4,2023-07-27,Dental issue,Antibiotic injection,160
+1296,1,2024-11-30,Injury,Anti-parasite medicine,160
+1297,2,2024-09-11,Fleas,Follow-up recommended,111
+1298,3,2023-04-28,Dental issue,Follow-up recommended,233
+1299,4,2023-11-03,Fleas,Cleaning and medication,157
+1300,1,2024-09-13,Digestive problem,Vitamin injection,220
+1301,2,2023-01-10,Dental issue,Antibiotic injection,56
+1302,3,2024-08-18,Ear mites,Bandage applied,65
+1303,4,2023-12-04,Parasites,Bandage applied,139
+1304,1,2023-10-17,Vaccination,Vitamin injection,214
+1305,2,2024-07-01,Skin infection,Anti-parasite medicine,141
+1306,3,2023-07-12,Fleas,Anti-parasite medicine,281
+1307,4,2023-01-30,Fleas,Anti-parasite medicine,179
+1308,1,2024-09-15,Vaccination,Follow-up recommended,94
+1309,2,2024-07-25,Injury,Bandage applied,246
+1310,3,2023-04-10,Dental issue,Cleaning and medication,122
+1311,4,2024-05-16,Dental issue,Anti-parasite medicine,273
+1312,1,2024-02-07,Skin infection,Vaccination given,165
+1313,2,2023-07-27,Parasites,Bandage applied,168
+1314,3,2024-07-30,Skin infection,Cleaning and medication,154
+1315,4,2024-07-23,Vaccination,Cleaning and medication,233
+1316,1,2023-12-08,Parasites,Bandage applied,226
+1317,2,2024-08-08,Fleas,Bandage applied,211
+1318,3,2023-04-05,Injury,Vaccination given,190
+1319,4,2024-03-30,Dental issue,Vitamin injection,174
+1320,1,2024-04-18,Skin infection,Antibiotic injection,164
+1321,2,2024-05-21,Ear mites,Follow-up recommended,214
+1322,3,2023-01-20,Dental issue,Antibiotic injection,112
+1323,4,2024-11-20,Skin infection,Bandage applied,190
+1324,1,2024-04-08,Digestive problem,Antibiotic injection,180
+1325,2,2023-11-14,Digestive problem,Vitamin injection,279
+1326,3,2023-07-17,Parasites,Vitamin injection,110
+1327,4,2023-05-19,Digestive problem,Vitamin injection,107
+1328,1,2024-02-20,Vaccination,Vitamin injection,257
+1329,2,2024-07-09,Fleas,Follow-up recommended,94
+1330,3,2024-01-16,Digestive problem,Bandage applied,242
+1331,4,2024-09-01,Dental issue,Vitamin injection,297
+1332,1,2024-06-02,Fleas,Follow-up recommended,274
+1333,2,2024-03-23,Parasites,Cleaning and medication,120
+1334,3,2023-02-07,Digestive problem,Bandage applied,89
+1335,4,2024-08-30,Parasites,Vitamin injection,205
+1336,1,2023-02-13,Ear mites,Bandage applied,209
+1337,2,2023-12-27,Vaccination,Vaccination given,63
+1338,3,2023-01-15,Parasites,Vaccination given,217
+1339,4,2024-10-06,Digestive problem,Vaccination given,167
+1340,1,2024-05-14,Skin infection,Vitamin injection,77
+1341,2,2024-10-08,Vaccination,Cleaning and medication,118
+1342,3,2024-11-02,Fleas,Antibiotic injection,181
+1343,4,2023-07-18,Ear mites,Antibiotic injection,246
+1344,1,2023-04-01,Vaccination,Follow-up recommended,232
+1345,2,2024-10-08,Injury,Bandage applied,75
+1346,3,2024-11-09,Fleas,Follow-up recommended,299
+1347,4,2024-08-17,Vaccination,Follow-up recommended,97
+1348,1,2024-07-04,Digestive problem,Vitamin injection,128
+1349,2,2023-02-28,Vaccination,Vitamin injection,165
+1350,3,2023-12-22,Parasites,Follow-up recommended,294
+1351,4,2023-06-20,Fleas,Bandage applied,172
+1352,1,2023-07-05,Digestive problem,Bandage applied,67
+1353,2,2024-09-03,Dental issue,Anti-parasite medicine,147
+1354,3,2023-11-15,Dental issue,Anti-parasite medicine,150
+1355,4,2023-07-01,Parasites,Vitamin injection,152
+1356,1,2023-07-20,Digestive problem,Cleaning and medication,100
+1357,2,2024-10-26,Ear mites,Follow-up recommended,66
+1358,3,2024-04-02,Ear mites,Cleaning and medication,79
+1359,4,2024-02-12,Vaccination,Anti-parasite medicine,134
+1360,1,2023-03-24,Fleas,Anti-parasite medicine,121
+1361,2,2023-08-03,Injury,Antibiotic injection,153
+1362,3,2024-02-06,Injury,Bandage applied,103
+1363,4,2023-01-03,Vaccination,Bandage applied,77
+1364,1,2024-01-29,Vaccination,Bandage applied,194
+1365,2,2024-02-11,Skin infection,Anti-parasite medicine,193
+1366,3,2023-10-27,Injury,Vitamin injection,201
+1367,4,2023-08-26,Injury,Vitamin injection,78
+1368,1,2023-09-02,Dental issue,Vitamin injection,206
+1369,2,2023-12-15,Ear mites,Antibiotic injection,80
+1370,3,2024-10-07,Parasites,Cleaning and medication,172
+1371,4,2024-07-18,Injury,Follow-up recommended,92
+1372,1,2023-03-10,Fleas,Vaccination given,293
+1373,2,2024-09-02,Parasites,Follow-up recommended,272
+1374,3,2024-02-23,Ear mites,Antibiotic injection,140
+1375,4,2024-01-23,Parasites,Cleaning and medication,120
+1376,1,2024-02-23,Ear mites,Cleaning and medication,172
+1377,2,2023-12-31,Dental issue,Anti-parasite medicine,237
+1378,3,2023-06-07,Skin infection,Vaccination given,110
+1379,4,2024-06-24,Injury,Anti-parasite medicine,206
+1380,1,2023-07-21,Dental issue,Antibiotic injection,75
+1381,2,2023-10-29,Injury,Bandage applied,136
+1382,3,2024-07-08,Injury,Antibiotic injection,119
+1383,4,2023-02-08,Parasites,Cleaning and medication,162
+1384,1,2024-02-16,Fleas,Bandage applied,189
+1385,2,2023-07-30,Ear mites,Antibiotic injection,67
+1386,3,2024-11-13,Dental issue,Vaccination given,208
+1387,4,2023-10-14,Dental issue,Antibiotic injection,264
+1388,1,2024-09-20,Ear mites,Vitamin injection,268
+1389,2,2024-04-18,Ear mites,Anti-parasite medicine,264
+1390,3,2024-04-24,Digestive problem,Follow-up recommended,218
+1391,4,2023-04-21,Parasites,Vaccination given,204
+1392,1,2024-01-24,Skin infection,Vitamin injection,247
+1393,2,2023-04-14,Parasites,Vaccination given,199
+1394,3,2024-08-24,Parasites,Vitamin injection,292
+1395,4,2023-03-01,Vaccination,Follow-up recommended,212
+1396,1,2024-05-24,Digestive problem,Antibiotic injection,256
+1397,2,2024-07-23,Dental issue,Bandage applied,66
+1398,3,2024-06-27,Ear mites,Anti-parasite medicine,223
+1399,4,2024-11-09,Parasites,Vitamin injection,193
+1400,1,2023-10-23,Injury,Antibiotic injection,182
+1401,2,2023-11-15,Digestive problem,Follow-up recommended,83
+1402,3,2023-11-12,Digestive problem,Cleaning and medication,291
+1403,4,2024-07-05,Skin infection,Cleaning and medication,186
+1404,1,2024-08-19,Fleas,Follow-up recommended,57
+1405,2,2024-05-20,Ear mites,Vitamin injection,172
+1406,3,2024-05-23,Injury,Anti-parasite medicine,158
+1407,4,2024-02-25,Fleas,Cleaning and medication,254
+1408,1,2024-04-07,Parasites,Bandage applied,239
+1409,2,2023-08-03,Skin infection,Antibiotic injection,159
+1410,3,2023-11-22,Fleas,Vitamin injection,220
+1411,4,2023-07-20,Parasites,Antibiotic injection,89
+1412,1,2023-06-22,Ear mites,Vitamin injection,248
+1413,2,2023-01-01,Fleas,Cleaning and medication,189
+1414,3,2023-04-29,Parasites,Bandage applied,299
+1415,4,2023-05-09,Digestive problem,Bandage applied,147
+1416,1,2023-11-09,Skin infection,Anti-parasite medicine,166
+1417,2,2023-03-12,Fleas,Vitamin injection,119
+1418,3,2023-02-24,Fleas,Anti-parasite medicine,165
+1419,4,2024-10-25,Digestive problem,Anti-parasite medicine,294
+1420,1,2023-03-30,Vaccination,Anti-parasite medicine,294
+1421,2,2024-02-03,Skin infection,Cleaning and medication,284
+1422,3,2023-02-21,Injury,Cleaning and medication,170
+1423,4,2023-12-28,Parasites,Follow-up recommended,245
+1424,1,2024-01-21,Dental issue,Bandage applied,154
+1425,2,2023-07-21,Skin infection,Vaccination given,188
+1426,3,2024-02-29,Ear mites,Antibiotic injection,69
+1427,4,2023-07-13,Fleas,Bandage applied,218
+1428,1,2023-08-31,Dental issue,Vitamin injection,142
+1429,2,2023-02-09,Skin infection,Bandage applied,282
+1430,3,2024-05-04,Ear mites,Follow-up recommended,134
+1431,4,2024-05-08,Dental issue,Antibiotic injection,181
+1432,1,2023-12-10,Fleas,Vaccination given,170
+1433,2,2024-03-07,Dental issue,Antibiotic injection,75
+1434,3,2024-07-22,Ear mites,Vitamin injection,62
+1435,4,2024-03-25,Parasites,Anti-parasite medicine,175
+1436,1,2023-09-04,Parasites,Anti-parasite medicine,215
+1437,2,2023-10-19,Digestive problem,Vaccination given,233
+1438,3,2024-09-06,Fleas,Anti-parasite medicine,266
+1439,4,2024-07-18,Injury,Anti-parasite medicine,102
+1440,1,2023-09-15,Injury,Anti-parasite medicine,53
+1441,2,2024-06-01,Ear mites,Vitamin injection,53
+1442,3,2023-10-29,Parasites,Follow-up recommended,228
+1443,4,2023-05-07,Dental issue,Bandage applied,203
+1444,1,2023-10-10,Dental issue,Antibiotic injection,124
+1445,2,2024-05-31,Injury,Antibiotic injection,298
+1446,3,2023-01-12,Digestive problem,Bandage applied,79
+1447,4,2024-02-12,Dental issue,Vitamin injection,149
+1448,1,2023-12-23,Vaccination,Follow-up recommended,239
+1449,2,2023-04-05,Digestive problem,Vaccination given,63
+1450,3,2024-11-17,Skin infection,Antibiotic injection,136
+1451,4,2024-11-18,Injury,Anti-parasite medicine,153
+1452,1,2024-07-09,Skin infection,Bandage applied,90
+1453,2,2024-08-25,Parasites,Vitamin injection,70
+1454,3,2024-11-10,Ear mites,Follow-up recommended,162
+1455,4,2024-11-09,Skin infection,Bandage applied,253
+1456,1,2023-03-04,Fleas,Cleaning and medication,89
+1457,2,2024-05-13,Injury,Antibiotic injection,271
+1458,3,2023-10-19,Dental issue,Vitamin injection,109
+1459,4,2024-07-18,Parasites,Anti-parasite medicine,246
+1460,1,2024-09-22,Skin infection,Cleaning and medication,182
+1461,2,2024-01-06,Skin infection,Bandage applied,178
+1462,3,2024-02-26,Digestive problem,Vitamin injection,186
+1463,4,2024-03-01,Skin infection,Anti-parasite medicine,108
+1464,1,2023-03-20,Digestive problem,Antibiotic injection,291
+1465,2,2023-05-31,Dental issue,Vaccination given,131
+1466,3,2024-02-03,Dental issue,Cleaning and medication,224
+1467,4,2023-04-21,Ear mites,Bandage applied,65
+1468,1,2023-06-16,Skin infection,Vitamin injection,111
+1469,2,2023-02-08,Vaccination,Antibiotic injection,241
+1470,3,2024-02-12,Fleas,Follow-up recommended,158
+1471,4,2024-03-14,Injury,Vitamin injection,99
+1472,1,2023-06-08,Digestive problem,Anti-parasite medicine,227
+1473,2,2024-08-20,Digestive problem,Vaccination given,232
+1474,3,2024-08-27,Ear mites,Vitamin injection,111
+1475,4,2023-05-20,Skin infection,Cleaning and medication,298
+1476,1,2023-07-04,Vaccination,Vaccination given,171
+1477,2,2024-10-04,Fleas,Vaccination given,273
+1478,3,2023-12-17,Dental issue,Cleaning and medication,87
+1479,4,2023-10-19,Fleas,Follow-up recommended,250
+1480,1,2023-09-10,Fleas,Cleaning and medication,141
+1481,2,2024-10-29,Parasites,Antibiotic injection,217
+1482,3,2024-05-05,Parasites,Bandage applied,229
+1483,4,2024-04-30,Vaccination,Cleaning and medication,213
+1484,1,2023-04-26,Dental issue,Antibiotic injection,138
+1485,2,2024-03-13,Injury,Bandage applied,54
+1486,3,2024-01-14,Vaccination,Antibiotic injection,229
+1487,4,2023-02-02,Parasites,Cleaning and medication,154
+1488,1,2024-08-01,Digestive problem,Cleaning and medication,90
+1489,2,2023-11-21,Fleas,Follow-up recommended,123
+1490,3,2024-10-26,Fleas,Anti-parasite medicine,86
+1491,4,2023-06-07,Digestive problem,Bandage applied,192
+1492,1,2023-07-08,Ear mites,Antibiotic injection,97
+1493,2,2023-04-19,Injury,Vaccination given,75
+1494,3,2023-12-02,Injury,Cleaning and medication,166
+1495,4,2023-01-02,Injury,Vitamin injection,243
+1496,1,2023-11-04,Dental issue,Follow-up recommended,115
+1497,2,2023-03-10,Fleas,Cleaning and medication,255
+1498,3,2023-04-04,Vaccination,Vitamin injection,134
+1499,4,2023-12-07,Digestive problem,Cleaning and medication,240

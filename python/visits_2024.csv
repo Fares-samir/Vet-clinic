@@ -1,0 +1,2883 @@
+animal_id,doctor_id,visit_date,diagnosis,treatment_notes,total_cost
+4,3,1/1/2024,Cold,Routine treatment,667
+2,2,1/1/2024,Cold,Routine treatment,566
+5,3,1/1/2024,Flu,Routine treatment,616
+3,2,1/1/2024,Flu,Routine treatment,758
+5,3,1/1/2024,Cold,Routine treatment,296
+4,2,1/1/2024,Flu,Routine treatment,551
+3,1,1/1/2024,Cold,Routine treatment,331
+5,3,1/2/2024,Cold,Routine treatment,634
+4,3,1/2/2024,Flu,Routine treatment,231
+1,1,1/2/2024,Infection,Routine treatment,384
+1,3,1/2/2024,Cold,Routine treatment,243
+5,3,1/2/2024,Cold,Routine treatment,709
+3,3,1/2/2024,Infection,Routine treatment,621
+5,2,1/2/2024,Flu,Routine treatment,796
+3,3,1/3/2024,Cold,Routine treatment,200
+4,3,1/3/2024,Cold,Routine treatment,312
+1,1,1/3/2024,Flu,Routine treatment,574
+5,1,1/3/2024,Cold,Routine treatment,262
+1,1,1/3/2024,Flu,Routine treatment,467
+2,1,1/3/2024,Infection,Routine treatment,474
+2,3,1/3/2024,Infection,Routine treatment,736
+1,1,1/3/2024,Cold,Routine treatment,531
+2,2,1/4/2024,Cold,Routine treatment,341
+3,1,1/4/2024,Flu,Routine treatment,202
+4,3,1/4/2024,Cold,Routine treatment,364
+1,3,1/4/2024,Infection,Routine treatment,394
+2,3,1/4/2024,Infection,Routine treatment,779
+4,2,1/4/2024,Infection,Routine treatment,230
+1,2,1/4/2024,Cold,Routine treatment,758
+3,1,1/4/2024,Infection,Routine treatment,699
+2,2,1/5/2024,Infection,Routine treatment,434
+5,3,1/5/2024,Flu,Routine treatment,238
+3,3,1/5/2024,Cold,Routine treatment,601
+2,1,1/5/2024,Flu,Routine treatment,630
+1,1,1/5/2024,Infection,Routine treatment,420
+3,2,1/5/2024,Infection,Routine treatment,693
+1,2,1/6/2024,Infection,Routine treatment,771
+2,3,1/6/2024,Flu,Routine treatment,784
+5,1,1/6/2024,Flu,Routine treatment,505
+5,2,1/6/2024,Flu,Routine treatment,491
+5,3,1/6/2024,Cold,Routine treatment,221
+4,3,1/6/2024,Cold,Routine treatment,510
+1,2,1/6/2024,Cold,Routine treatment,674
+2,2,1/6/2024,Infection,Routine treatment,743
+1,1,1/6/2024,Cold,Routine treatment,753
+4,1,1/6/2024,Cold,Routine treatment,276
+3,1,1/7/2024,Flu,Routine treatment,600
+3,2,1/7/2024,Infection,Routine treatment,785
+5,3,1/7/2024,Cold,Routine treatment,717
+3,2,1/7/2024,Flu,Routine treatment,604
+1,1,1/7/2024,Cold,Routine treatment,387
+3,2,1/7/2024,Infection,Routine treatment,248
+5,2,1/7/2024,Flu,Routine treatment,556
+4,1,1/7/2024,Flu,Routine treatment,351
+2,2,1/8/2024,Flu,Routine treatment,533
+1,2,1/8/2024,Flu,Routine treatment,418
+1,2,1/8/2024,Flu,Routine treatment,269
+2,1,1/8/2024,Flu,Routine treatment,263
+1,3,1/8/2024,Cold,Routine treatment,578
+4,1,1/8/2024,Flu,Routine treatment,648
+3,3,1/8/2024,Infection,Routine treatment,712
+1,2,1/8/2024,Flu,Routine treatment,346
+1,3,1/8/2024,Flu,Routine treatment,289
+3,3,1/8/2024,Infection,Routine treatment,271
+5,2,1/8/2024,Flu,Routine treatment,693
+4,1,1/9/2024,Flu,Routine treatment,373
+5,1,1/9/2024,Cold,Routine treatment,732
+3,1,1/9/2024,Flu,Routine treatment,320
+3,1,1/9/2024,Infection,Routine treatment,581
+3,3,1/9/2024,Cold,Routine treatment,335
+3,2,1/9/2024,Cold,Routine treatment,246
+5,1,1/9/2024,Infection,Routine treatment,393
+4,3,1/9/2024,Flu,Routine treatment,333
+1,1,1/9/2024,Infection,Routine treatment,655
+5,2,1/9/2024,Cold,Routine treatment,652
+5,1,1/10/2024,Flu,Routine treatment,645
+4,1,1/10/2024,Cold,Routine treatment,786
+3,2,1/10/2024,Infection,Routine treatment,336
+5,1,1/10/2024,Cold,Routine treatment,668
+2,1,1/10/2024,Infection,Routine treatment,697
+3,3,1/10/2024,Cold,Routine treatment,354
+1,3,1/10/2024,Infection,Routine treatment,660
+3,3,1/10/2024,Cold,Routine treatment,264
+5,2,1/10/2024,Flu,Routine treatment,585
+2,2,1/10/2024,Cold,Routine treatment,548
+3,3,1/10/2024,Cold,Routine treatment,639
+4,2,1/11/2024,Infection,Routine treatment,276
+2,2,1/11/2024,Flu,Routine treatment,583
+4,1,1/11/2024,Infection,Routine treatment,447
+4,3,1/11/2024,Cold,Routine treatment,743
+4,3,1/11/2024,Flu,Routine treatment,695
+1,3,1/11/2024,Infection,Routine treatment,459
+3,3,1/11/2024,Flu,Routine treatment,273
+5,2,1/11/2024,Infection,Routine treatment,275
+3,2,1/12/2024,Flu,Routine treatment,337
+1,3,1/12/2024,Cold,Routine treatment,600
+5,1,1/12/2024,Flu,Routine treatment,388
+1,1,1/12/2024,Infection,Routine treatment,723
+3,2,1/12/2024,Infection,Routine treatment,521
+1,3,1/12/2024,Flu,Routine treatment,675
+1,1,1/13/2024,Cold,Routine treatment,313
+1,3,1/13/2024,Infection,Routine treatment,643
+5,2,1/13/2024,Cold,Routine treatment,680
+3,1,1/13/2024,Infection,Routine treatment,640
+1,1,1/13/2024,Flu,Routine treatment,237
+5,2,1/13/2024,Cold,Routine treatment,331
+5,3,1/14/2024,Infection,Routine treatment,311
+2,1,1/14/2024,Flu,Routine treatment,442
+4,2,1/14/2024,Flu,Routine treatment,703
+1,3,1/14/2024,Flu,Routine treatment,764
+2,3,1/14/2024,Infection,Routine treatment,264
+4,3,1/14/2024,Cold,Routine treatment,202
+4,2,1/14/2024,Cold,Routine treatment,342
+5,2,1/14/2024,Infection,Routine treatment,791
+1,1,1/14/2024,Cold,Routine treatment,724
+3,3,1/15/2024,Flu,Routine treatment,613
+4,2,1/15/2024,Cold,Routine treatment,742
+3,2,1/15/2024,Infection,Routine treatment,339
+4,3,1/15/2024,Infection,Routine treatment,320
+5,2,1/15/2024,Cold,Routine treatment,203
+1,3,1/15/2024,Flu,Routine treatment,242
+3,2,1/15/2024,Cold,Routine treatment,270
+3,1,1/15/2024,Flu,Routine treatment,509
+2,3,1/15/2024,Flu,Routine treatment,781
+3,3,1/15/2024,Flu,Routine treatment,270
+1,3,1/16/2024,Infection,Routine treatment,377
+2,1,1/16/2024,Infection,Routine treatment,629
+3,2,1/16/2024,Cold,Routine treatment,615
+4,2,1/16/2024,Infection,Routine treatment,779
+5,2,1/16/2024,Infection,Routine treatment,484
+1,3,1/16/2024,Cold,Routine treatment,552
+1,1,1/16/2024,Infection,Routine treatment,582
+5,2,1/16/2024,Cold,Routine treatment,348
+1,2,1/16/2024,Infection,Routine treatment,720
+4,3,1/17/2024,Flu,Routine treatment,303
+5,2,1/17/2024,Flu,Routine treatment,732
+4,1,1/17/2024,Flu,Routine treatment,534
+1,2,1/17/2024,Flu,Routine treatment,474
+3,3,1/17/2024,Infection,Routine treatment,421
+2,1,1/17/2024,Cold,Routine treatment,455
+3,2,1/17/2024,Flu,Routine treatment,661
+2,2,1/17/2024,Flu,Routine treatment,493
+3,3,1/17/2024,Flu,Routine treatment,767
+2,2,1/18/2024,Infection,Routine treatment,660
+1,1,1/18/2024,Flu,Routine treatment,206
+5,1,1/18/2024,Cold,Routine treatment,464
+5,1,1/18/2024,Cold,Routine treatment,729
+2,3,1/18/2024,Cold,Routine treatment,251
+4,3,1/18/2024,Infection,Routine treatment,623
+2,3,1/18/2024,Infection,Routine treatment,286
+4,1,1/19/2024,Flu,Routine treatment,701
+2,3,1/19/2024,Cold,Routine treatment,286
+4,2,1/19/2024,Infection,Routine treatment,652
+5,1,1/19/2024,Infection,Routine treatment,576
+4,3,1/19/2024,Infection,Routine treatment,300
+1,3,1/19/2024,Infection,Routine treatment,439
+4,3,1/19/2024,Flu,Routine treatment,562
+3,2,1/19/2024,Infection,Routine treatment,497
+2,1,1/19/2024,Cold,Routine treatment,536
+5,1,1/19/2024,Infection,Routine treatment,645
+5,2,1/20/2024,Infection,Routine treatment,692
+2,3,1/20/2024,Infection,Routine treatment,604
+1,2,1/20/2024,Flu,Routine treatment,667
+3,3,1/20/2024,Cold,Routine treatment,500
+3,2,1/20/2024,Cold,Routine treatment,657
+2,2,1/20/2024,Flu,Routine treatment,303
+5,2,1/20/2024,Cold,Routine treatment,486
+3,2,1/21/2024,Flu,Routine treatment,727
+4,2,1/21/2024,Infection,Routine treatment,591
+5,3,1/21/2024,Infection,Routine treatment,780
+2,1,1/21/2024,Infection,Routine treatment,643
+5,3,1/21/2024,Cold,Routine treatment,630
+4,1,1/21/2024,Infection,Routine treatment,473
+3,1,1/22/2024,Flu,Routine treatment,400
+3,3,1/22/2024,Flu,Routine treatment,373
+4,2,1/22/2024,Infection,Routine treatment,708
+5,3,1/22/2024,Flu,Routine treatment,720
+5,1,1/22/2024,Cold,Routine treatment,303
+1,3,1/22/2024,Flu,Routine treatment,582
+4,2,1/22/2024,Infection,Routine treatment,215
+1,3,1/22/2024,Infection,Routine treatment,283
+2,2,1/22/2024,Flu,Routine treatment,483
+4,1,1/22/2024,Flu,Routine treatment,227
+3,1,1/22/2024,Flu,Routine treatment,397
+1,2,1/23/2024,Infection,Routine treatment,531
+5,1,1/23/2024,Flu,Routine treatment,747
+3,1,1/23/2024,Infection,Routine treatment,428
+1,2,1/23/2024,Cold,Routine treatment,666
+3,3,1/23/2024,Flu,Routine treatment,592
+5,2,1/23/2024,Cold,Routine treatment,598
+4,2,1/23/2024,Cold,Routine treatment,220
+4,3,1/23/2024,Cold,Routine treatment,708
+4,1,1/23/2024,Flu,Routine treatment,275
+3,2,1/24/2024,Infection,Routine treatment,605
+4,2,1/24/2024,Cold,Routine treatment,773
+4,2,1/24/2024,Cold,Routine treatment,619
+5,3,1/24/2024,Infection,Routine treatment,457
+3,2,1/24/2024,Infection,Routine treatment,381
+2,1,1/24/2024,Cold,Routine treatment,737
+4,3,1/25/2024,Infection,Routine treatment,625
+2,2,1/25/2024,Cold,Routine treatment,687
+4,1,1/25/2024,Flu,Routine treatment,678
+2,2,1/25/2024,Flu,Routine treatment,673
+1,1,1/25/2024,Cold,Routine treatment,463
+2,2,1/25/2024,Cold,Routine treatment,215
+3,3,1/25/2024,Infection,Routine treatment,369
+5,2,1/26/2024,Cold,Routine treatment,676
+3,2,1/26/2024,Flu,Routine treatment,652
+5,1,1/26/2024,Infection,Routine treatment,751
+5,1,1/26/2024,Infection,Routine treatment,561
+5,2,1/26/2024,Flu,Routine treatment,505
+1,3,1/26/2024,Cold,Routine treatment,728
+3,2,1/26/2024,Cold,Routine treatment,319
+5,2,1/26/2024,Infection,Routine treatment,609
+5,2,1/27/2024,Cold,Routine treatment,584
+3,2,1/27/2024,Infection,Routine treatment,675
+1,3,1/27/2024,Infection,Routine treatment,708
+2,2,1/27/2024,Flu,Routine treatment,673
+2,3,1/27/2024,Infection,Routine treatment,303
+5,3,1/27/2024,Infection,Routine treatment,310
+1,2,1/27/2024,Flu,Routine treatment,446
+2,1,1/28/2024,Cold,Routine treatment,597
+2,1,1/28/2024,Infection,Routine treatment,216
+2,1,1/28/2024,Flu,Routine treatment,512
+5,2,1/28/2024,Infection,Routine treatment,302
+1,1,1/28/2024,Flu,Routine treatment,410
+2,3,1/28/2024,Cold,Routine treatment,637
+2,2,1/28/2024,Cold,Routine treatment,463
+1,3,1/28/2024,Infection,Routine treatment,491
+1,3,1/28/2024,Cold,Routine treatment,748
+3,2,1/28/2024,Flu,Routine treatment,333
+4,2,1/29/2024,Infection,Routine treatment,576
+4,3,1/29/2024,Infection,Routine treatment,686
+4,2,1/29/2024,Flu,Routine treatment,386
+5,2,1/29/2024,Cold,Routine treatment,773
+3,1,1/29/2024,Cold,Routine treatment,786
+5,2,1/29/2024,Cold,Routine treatment,351
+4,3,1/29/2024,Cold,Routine treatment,682
+5,3,1/29/2024,Flu,Routine treatment,567
+4,2,1/29/2024,Cold,Routine treatment,335
+5,3,1/29/2024,Cold,Routine treatment,534
+3,2,1/30/2024,Cold,Routine treatment,282
+5,2,1/30/2024,Cold,Routine treatment,644
+3,3,1/30/2024,Cold,Routine treatment,717
+4,2,1/30/2024,Infection,Routine treatment,514
+4,3,1/30/2024,Infection,Routine treatment,714
+2,2,1/30/2024,Cold,Routine treatment,402
+1,1,1/30/2024,Infection,Routine treatment,210
+3,1,1/30/2024,Flu,Routine treatment,418
+5,2,1/31/2024,Cold,Routine treatment,436
+2,3,1/31/2024,Infection,Routine treatment,367
+3,2,1/31/2024,Flu,Routine treatment,394
+4,2,1/31/2024,Cold,Routine treatment,731
+5,2,1/31/2024,Flu,Routine treatment,421
+1,3,1/31/2024,Flu,Routine treatment,727
+4,3,1/31/2024,Infection,Routine treatment,332
+2,1,1/31/2024,Cold,Routine treatment,719
+2,2,2/1/2024,Flu,Routine treatment,211
+3,2,2/1/2024,Infection,Routine treatment,653
+1,3,2/1/2024,Flu,Routine treatment,347
+5,3,2/1/2024,Flu,Routine treatment,545
+2,2,2/1/2024,Infection,Routine treatment,694
+2,2,2/1/2024,Cold,Routine treatment,204
+5,1,2/2/2024,Infection,Routine treatment,581
+5,3,2/2/2024,Cold,Routine treatment,430
+4,1,2/2/2024,Cold,Routine treatment,627
+5,2,2/2/2024,Flu,Routine treatment,214
+2,2,2/2/2024,Infection,Routine treatment,702
+1,2,2/2/2024,Cold,Routine treatment,582
+2,1,2/2/2024,Cold,Routine treatment,512
+1,3,2/2/2024,Infection,Routine treatment,619
+5,3,2/2/2024,Infection,Routine treatment,757
+1,1,2/3/2024,Flu,Routine treatment,637
+5,3,2/3/2024,Flu,Routine treatment,472
+1,3,2/3/2024,Infection,Routine treatment,251
+1,3,2/3/2024,Cold,Routine treatment,552
+2,2,2/3/2024,Flu,Routine treatment,499
+2,3,2/3/2024,Cold,Routine treatment,499
+5,2,2/3/2024,Flu,Routine treatment,627
+4,2,2/3/2024,Flu,Routine treatment,285
+1,3,2/3/2024,Flu,Routine treatment,746
+2,1,2/4/2024,Infection,Routine treatment,398
+2,2,2/4/2024,Infection,Routine treatment,450
+4,1,2/4/2024,Infection,Routine treatment,469
+4,1,2/4/2024,Flu,Routine treatment,620
+1,2,2/4/2024,Flu,Routine treatment,361
+5,3,2/4/2024,Flu,Routine treatment,591
+4,2,2/5/2024,Cold,Routine treatment,627
+5,3,2/5/2024,Infection,Routine treatment,577
+5,3,2/5/2024,Infection,Routine treatment,472
+1,1,2/5/2024,Flu,Routine treatment,516
+3,3,2/5/2024,Infection,Routine treatment,287
+2,2,2/5/2024,Cold,Routine treatment,619
+5,1,2/5/2024,Cold,Routine treatment,265
+5,2,2/5/2024,Infection,Routine treatment,614
+3,2,2/5/2024,Infection,Routine treatment,229
+1,1,2/5/2024,Flu,Routine treatment,510
+5,3,2/5/2024,Flu,Routine treatment,490
+4,2,2/6/2024,Flu,Routine treatment,607
+3,2,2/6/2024,Infection,Routine treatment,629
+2,2,2/6/2024,Infection,Routine treatment,792
+5,3,2/6/2024,Cold,Routine treatment,302
+4,2,2/6/2024,Flu,Routine treatment,512
+3,3,2/6/2024,Cold,Routine treatment,631
+2,2,2/6/2024,Infection,Routine treatment,208
+5,3,2/6/2024,Infection,Routine treatment,339
+1,2,2/6/2024,Cold,Routine treatment,554
+5,3,2/7/2024,Infection,Routine treatment,380
+4,1,2/7/2024,Infection,Routine treatment,490
+3,2,2/7/2024,Flu,Routine treatment,762
+2,1,2/7/2024,Infection,Routine treatment,262
+1,3,2/7/2024,Flu,Routine treatment,560
+1,2,2/7/2024,Cold,Routine treatment,736
+5,1,2/7/2024,Flu,Routine treatment,532
+4,1,2/7/2024,Flu,Routine treatment,453
+3,3,2/7/2024,Infection,Routine treatment,712
+1,3,2/8/2024,Flu,Routine treatment,714
+5,1,2/8/2024,Infection,Routine treatment,589
+2,1,2/8/2024,Flu,Routine treatment,404
+3,1,2/8/2024,Flu,Routine treatment,387
+5,1,2/8/2024,Infection,Routine treatment,658
+3,2,2/8/2024,Infection,Routine treatment,765
+3,2,2/8/2024,Flu,Routine treatment,609
+3,3,2/9/2024,Cold,Routine treatment,491
+5,3,2/9/2024,Infection,Routine treatment,243
+5,1,2/9/2024,Cold,Routine treatment,408
+3,3,2/9/2024,Cold,Routine treatment,275
+2,2,2/9/2024,Cold,Routine treatment,725
+1,1,2/9/2024,Infection,Routine treatment,237
+2,3,2/9/2024,Infection,Routine treatment,553
+4,2,2/10/2024,Flu,Routine treatment,435
+1,1,2/10/2024,Infection,Routine treatment,668
+2,3,2/10/2024,Infection,Routine treatment,379
+1,1,2/10/2024,Flu,Routine treatment,209
+2,2,2/10/2024,Flu,Routine treatment,405
+4,2,2/10/2024,Flu,Routine treatment,597
+4,2,2/11/2024,Infection,Routine treatment,301
+5,1,2/11/2024,Flu,Routine treatment,426
+2,1,2/11/2024,Infection,Routine treatment,238
+5,1,2/11/2024,Flu,Routine treatment,504
+4,2,2/11/2024,Flu,Routine treatment,328
+3,2,2/11/2024,Infection,Routine treatment,664
+1,1,2/11/2024,Cold,Routine treatment,439
+5,1,2/11/2024,Cold,Routine treatment,225
+1,3,2/11/2024,Infection,Routine treatment,296
+5,3,2/11/2024,Infection,Routine treatment,537
+5,3,2/11/2024,Cold,Routine treatment,746
+1,1,2/12/2024,Cold,Routine treatment,788
+3,1,2/12/2024,Infection,Routine treatment,710
+5,2,2/12/2024,Cold,Routine treatment,337
+1,2,2/12/2024,Infection,Routine treatment,599
+4,2,2/12/2024,Infection,Routine treatment,358
+1,2,2/12/2024,Infection,Routine treatment,451
+3,2,2/12/2024,Cold,Routine treatment,333
+1,3,2/12/2024,Infection,Routine treatment,598
+4,2,2/12/2024,Cold,Routine treatment,233
+4,2,2/12/2024,Flu,Routine treatment,545
+5,3,2/13/2024,Cold,Routine treatment,486
+5,3,2/13/2024,Cold,Routine treatment,690
+5,1,2/13/2024,Cold,Routine treatment,648
+1,3,2/13/2024,Infection,Routine treatment,380
+1,3,2/13/2024,Cold,Routine treatment,371
+5,2,2/13/2024,Infection,Routine treatment,511
+5,2,2/13/2024,Cold,Routine treatment,504
+2,2,2/13/2024,Flu,Routine treatment,442
+1,2,2/13/2024,Flu,Routine treatment,348
+3,1,2/13/2024,Infection,Routine treatment,379
+2,1,2/13/2024,Cold,Routine treatment,313
+5,2,2/14/2024,Flu,Routine treatment,228
+5,2,2/14/2024,Cold,Routine treatment,384
+4,3,2/14/2024,Flu,Routine treatment,216
+5,2,2/14/2024,Cold,Routine treatment,326
+1,1,2/14/2024,Cold,Routine treatment,738
+2,1,2/14/2024,Flu,Routine treatment,784
+5,2,2/14/2024,Infection,Routine treatment,269
+2,1,2/14/2024,Flu,Routine treatment,479
+3,2,2/14/2024,Flu,Routine treatment,659
+2,3,2/14/2024,Flu,Routine treatment,485
+1,2,2/15/2024,Infection,Routine treatment,718
+4,1,2/15/2024,Flu,Routine treatment,239
+4,1,2/15/2024,Cold,Routine treatment,479
+5,1,2/15/2024,Flu,Routine treatment,800
+4,2,2/15/2024,Flu,Routine treatment,733
+4,1,2/15/2024,Infection,Routine treatment,635
+1,2,2/15/2024,Cold,Routine treatment,287
+1,1,2/16/2024,Flu,Routine treatment,237
+2,1,2/16/2024,Infection,Routine treatment,776
+4,3,2/16/2024,Cold,Routine treatment,402
+5,1,2/16/2024,Flu,Routine treatment,553
+5,1,2/16/2024,Flu,Routine treatment,240
+4,2,2/16/2024,Infection,Routine treatment,491
+2,1,2/16/2024,Flu,Routine treatment,711
+1,2,2/17/2024,Flu,Routine treatment,697
+5,1,2/17/2024,Cold,Routine treatment,257
+1,2,2/17/2024,Infection,Routine treatment,404
+3,2,2/17/2024,Cold,Routine treatment,778
+3,1,2/17/2024,Cold,Routine treatment,327
+2,1,2/17/2024,Flu,Routine treatment,588
+5,1,2/17/2024,Cold,Routine treatment,487
+4,2,2/17/2024,Infection,Routine treatment,359
+5,1,2/17/2024,Cold,Routine treatment,319
+1,3,2/17/2024,Flu,Routine treatment,406
+1,3,2/17/2024,Infection,Routine treatment,444
+3,2,2/18/2024,Infection,Routine treatment,350
+5,1,2/18/2024,Flu,Routine treatment,483
+2,1,2/18/2024,Flu,Routine treatment,665
+3,1,2/18/2024,Flu,Routine treatment,311
+1,2,2/18/2024,Infection,Routine treatment,640
+1,1,2/18/2024,Infection,Routine treatment,694
+3,1,2/19/2024,Cold,Routine treatment,309
+1,3,2/19/2024,Flu,Routine treatment,639
+3,2,2/19/2024,Cold,Routine treatment,210
+2,2,2/19/2024,Infection,Routine treatment,694
+3,1,2/19/2024,Cold,Routine treatment,584
+2,3,2/19/2024,Infection,Routine treatment,311
+4,1,2/19/2024,Cold,Routine treatment,362
+1,1,2/20/2024,Infection,Routine treatment,267
+2,3,2/20/2024,Cold,Routine treatment,267
+2,1,2/20/2024,Cold,Routine treatment,455
+4,1,2/20/2024,Flu,Routine treatment,253
+1,3,2/20/2024,Cold,Routine treatment,230
+2,2,2/20/2024,Cold,Routine treatment,555
+3,3,2/20/2024,Cold,Routine treatment,502
+4,2,2/20/2024,Cold,Routine treatment,734
+1,1,2/20/2024,Cold,Routine treatment,679
+3,3,2/21/2024,Cold,Routine treatment,687
+5,1,2/21/2024,Cold,Routine treatment,249
+2,1,2/21/2024,Infection,Routine treatment,529
+3,2,2/21/2024,Cold,Routine treatment,369
+2,3,2/21/2024,Flu,Routine treatment,756
+5,2,2/21/2024,Cold,Routine treatment,739
+5,1,2/22/2024,Flu,Routine treatment,661
+1,3,2/22/2024,Flu,Routine treatment,373
+3,1,2/22/2024,Infection,Routine treatment,691
+5,2,2/22/2024,Cold,Routine treatment,662
+5,1,2/22/2024,Flu,Routine treatment,254
+5,1,2/22/2024,Infection,Routine treatment,788
+5,2,2/22/2024,Flu,Routine treatment,590
+1,2,2/22/2024,Flu,Routine treatment,699
+5,2,2/23/2024,Flu,Routine treatment,646
+3,2,2/23/2024,Infection,Routine treatment,649
+3,3,2/23/2024,Flu,Routine treatment,589
+1,1,2/23/2024,Infection,Routine treatment,682
+4,1,2/23/2024,Infection,Routine treatment,418
+2,1,2/23/2024,Flu,Routine treatment,763
+3,2,2/23/2024,Flu,Routine treatment,344
+5,2,2/23/2024,Infection,Routine treatment,744
+3,2,2/23/2024,Cold,Routine treatment,785
+1,2,2/23/2024,Flu,Routine treatment,680
+1,1,2/23/2024,Infection,Routine treatment,277
+3,3,2/24/2024,Flu,Routine treatment,360
+5,2,2/24/2024,Cold,Routine treatment,276
+3,3,2/24/2024,Flu,Routine treatment,523
+3,3,2/24/2024,Flu,Routine treatment,797
+3,2,2/24/2024,Infection,Routine treatment,557
+2,2,2/24/2024,Infection,Routine treatment,774
+2,2,2/24/2024,Flu,Routine treatment,528
+2,2,2/24/2024,Flu,Routine treatment,618
+4,1,2/25/2024,Flu,Routine treatment,796
+5,1,2/25/2024,Infection,Routine treatment,205
+3,2,2/25/2024,Flu,Routine treatment,384
+5,3,2/25/2024,Flu,Routine treatment,264
+3,2,2/25/2024,Flu,Routine treatment,722
+1,3,2/25/2024,Flu,Routine treatment,380
+4,1,2/25/2024,Flu,Routine treatment,544
+3,2,2/25/2024,Cold,Routine treatment,722
+1,2,2/26/2024,Infection,Routine treatment,760
+2,2,2/26/2024,Infection,Routine treatment,491
+2,1,2/26/2024,Cold,Routine treatment,487
+4,1,2/26/2024,Infection,Routine treatment,375
+1,1,2/26/2024,Cold,Routine treatment,788
+4,3,2/26/2024,Cold,Routine treatment,412
+2,2,2/26/2024,Flu,Routine treatment,269
+2,2,2/26/2024,Cold,Routine treatment,700
+1,1,2/26/2024,Flu,Routine treatment,296
+2,1,2/26/2024,Infection,Routine treatment,341
+2,1,2/27/2024,Infection,Routine treatment,536
+2,3,2/27/2024,Flu,Routine treatment,622
+2,3,2/27/2024,Cold,Routine treatment,597
+5,2,2/27/2024,Infection,Routine treatment,219
+5,3,2/27/2024,Infection,Routine treatment,605
+3,1,2/27/2024,Flu,Routine treatment,358
+4,3,2/27/2024,Cold,Routine treatment,558
+4,1,2/27/2024,Cold,Routine treatment,482
+5,2,2/28/2024,Cold,Routine treatment,359
+4,2,2/28/2024,Flu,Routine treatment,650
+1,1,2/28/2024,Flu,Routine treatment,241
+5,2,2/28/2024,Infection,Routine treatment,678
+3,2,2/28/2024,Cold,Routine treatment,681
+1,1,2/28/2024,Flu,Routine treatment,380
+1,3,2/29/2024,Cold,Routine treatment,407
+3,3,2/29/2024,Cold,Routine treatment,261
+3,1,2/29/2024,Infection,Routine treatment,627
+2,1,2/29/2024,Cold,Routine treatment,444
+3,3,2/29/2024,Flu,Routine treatment,312
+3,1,2/29/2024,Flu,Routine treatment,241
+3,3,2/29/2024,Cold,Routine treatment,637
+4,3,2/29/2024,Flu,Routine treatment,335
+4,1,2/29/2024,Cold,Routine treatment,594
+3,3,2/29/2024,Infection,Routine treatment,365
+4,2,2/29/2024,Flu,Routine treatment,289
+3,2,3/1/2024,Checkup,Routine treatment,316
+4,2,3/1/2024,Checkup,Routine treatment,709
+2,3,3/1/2024,Checkup,Routine treatment,642
+1,2,3/1/2024,Checkup,Routine treatment,683
+1,2,3/1/2024,Vaccination,Routine treatment,566
+5,1,3/1/2024,Checkup,Routine treatment,784
+4,3,3/1/2024,Vaccination,Routine treatment,677
+3,1,3/2/2024,Vaccination,Routine treatment,302
+3,2,3/2/2024,Checkup,Routine treatment,305
+3,1,3/2/2024,Checkup,Routine treatment,264
+1,1,3/2/2024,Checkup,Routine treatment,658
+2,2,3/2/2024,Checkup,Routine treatment,745
+1,3,3/3/2024,Vaccination,Routine treatment,393
+4,2,3/3/2024,Checkup,Routine treatment,301
+1,2,3/3/2024,Vaccination,Routine treatment,643
+2,1,3/3/2024,Vaccination,Routine treatment,573
+5,3,3/3/2024,Checkup,Routine treatment,592
+4,2,3/3/2024,Vaccination,Routine treatment,722
+5,1,3/4/2024,Vaccination,Routine treatment,411
+5,1,3/4/2024,Vaccination,Routine treatment,315
+1,3,3/4/2024,Vaccination,Routine treatment,344
+3,1,3/4/2024,Vaccination,Routine treatment,281
+3,1,3/4/2024,Vaccination,Routine treatment,373
+5,1,3/4/2024,Vaccination,Routine treatment,586
+5,3,3/5/2024,Vaccination,Routine treatment,692
+2,3,3/5/2024,Checkup,Routine treatment,351
+2,1,3/5/2024,Vaccination,Routine treatment,638
+4,1,3/5/2024,Checkup,Routine treatment,521
+5,2,3/5/2024,Vaccination,Routine treatment,772
+4,1,3/5/2024,Checkup,Routine treatment,754
+5,3,3/5/2024,Checkup,Routine treatment,273
+5,2,3/5/2024,Checkup,Routine treatment,734
+5,1,3/5/2024,Vaccination,Routine treatment,692
+3,3,3/6/2024,Checkup,Routine treatment,372
+3,3,3/6/2024,Vaccination,Routine treatment,341
+1,3,3/6/2024,Vaccination,Routine treatment,534
+4,1,3/6/2024,Vaccination,Routine treatment,536
+5,3,3/6/2024,Checkup,Routine treatment,659
+2,3,3/6/2024,Vaccination,Routine treatment,286
+2,1,3/6/2024,Vaccination,Routine treatment,640
+3,1,3/6/2024,Checkup,Routine treatment,493
+4,3,3/6/2024,Checkup,Routine treatment,366
+4,2,3/7/2024,Checkup,Routine treatment,255
+2,3,3/7/2024,Checkup,Routine treatment,696
+5,1,3/7/2024,Vaccination,Routine treatment,748
+1,1,3/7/2024,Vaccination,Routine treatment,744
+3,1,3/7/2024,Checkup,Routine treatment,295
+5,1,3/7/2024,Checkup,Routine treatment,206
+5,3,3/7/2024,Vaccination,Routine treatment,738
+2,1,3/7/2024,Vaccination,Routine treatment,553
+1,1,3/8/2024,Checkup,Routine treatment,544
+2,1,3/8/2024,Checkup,Routine treatment,497
+1,2,3/8/2024,Checkup,Routine treatment,320
+5,3,3/8/2024,Checkup,Routine treatment,510
+5,3,3/8/2024,Vaccination,Routine treatment,785
+4,2,3/9/2024,Checkup,Routine treatment,264
+1,3,3/9/2024,Vaccination,Routine treatment,652
+1,3,3/9/2024,Checkup,Routine treatment,266
+3,1,3/9/2024,Checkup,Routine treatment,421
+5,1,3/9/2024,Checkup,Routine treatment,511
+2,2,3/9/2024,Checkup,Routine treatment,774
+1,3,3/10/2024,Checkup,Routine treatment,647
+1,1,3/10/2024,Vaccination,Routine treatment,740
+5,3,3/10/2024,Checkup,Routine treatment,748
+1,3,3/10/2024,Vaccination,Routine treatment,535
+4,1,3/10/2024,Vaccination,Routine treatment,551
+1,1,3/10/2024,Vaccination,Routine treatment,534
+2,3,3/10/2024,Vaccination,Routine treatment,568
+3,2,3/11/2024,Checkup,Routine treatment,566
+3,3,3/11/2024,Vaccination,Routine treatment,273
+5,1,3/11/2024,Checkup,Routine treatment,398
+1,3,3/11/2024,Vaccination,Routine treatment,453
+4,2,3/11/2024,Checkup,Routine treatment,548
+4,3,3/11/2024,Checkup,Routine treatment,423
+1,2,3/11/2024,Checkup,Routine treatment,356
+5,3,3/11/2024,Checkup,Routine treatment,442
+4,2,3/11/2024,Vaccination,Routine treatment,563
+3,3,3/12/2024,Checkup,Routine treatment,700
+3,2,3/12/2024,Vaccination,Routine treatment,645
+3,2,3/12/2024,Checkup,Routine treatment,326
+5,3,3/12/2024,Checkup,Routine treatment,308
+4,1,3/12/2024,Vaccination,Routine treatment,532
+5,3,3/12/2024,Checkup,Routine treatment,609
+5,3,3/13/2024,Vaccination,Routine treatment,503
+5,2,3/13/2024,Vaccination,Routine treatment,336
+2,1,3/13/2024,Vaccination,Routine treatment,492
+4,1,3/13/2024,Vaccination,Routine treatment,385
+4,3,3/13/2024,Vaccination,Routine treatment,297
+4,3,3/14/2024,Vaccination,Routine treatment,759
+1,2,3/14/2024,Vaccination,Routine treatment,206
+1,3,3/14/2024,Vaccination,Routine treatment,606
+5,3,3/14/2024,Checkup,Routine treatment,216
+1,1,3/14/2024,Vaccination,Routine treatment,459
+2,2,3/14/2024,Checkup,Routine treatment,782
+2,2,3/15/2024,Vaccination,Routine treatment,536
+2,2,3/15/2024,Checkup,Routine treatment,697
+2,3,3/15/2024,Checkup,Routine treatment,581
+2,3,3/15/2024,Vaccination,Routine treatment,379
+2,1,3/15/2024,Checkup,Routine treatment,506
+4,3,3/15/2024,Checkup,Routine treatment,548
+3,1,3/15/2024,Vaccination,Routine treatment,687
+3,3,3/15/2024,Checkup,Routine treatment,429
+1,3,3/16/2024,Checkup,Routine treatment,705
+1,3,3/16/2024,Vaccination,Routine treatment,644
+1,2,3/16/2024,Checkup,Routine treatment,501
+5,1,3/16/2024,Vaccination,Routine treatment,522
+1,1,3/16/2024,Vaccination,Routine treatment,583
+3,2,3/16/2024,Checkup,Routine treatment,763
+2,1,3/16/2024,Vaccination,Routine treatment,299
+5,1,3/17/2024,Checkup,Routine treatment,664
+1,1,3/17/2024,Vaccination,Routine treatment,554
+1,3,3/17/2024,Checkup,Routine treatment,678
+3,2,3/17/2024,Vaccination,Routine treatment,463
+5,1,3/17/2024,Vaccination,Routine treatment,559
+4,2,3/17/2024,Vaccination,Routine treatment,747
+3,1,3/18/2024,Vaccination,Routine treatment,357
+5,1,3/18/2024,Checkup,Routine treatment,790
+1,3,3/18/2024,Checkup,Routine treatment,486
+2,1,3/18/2024,Vaccination,Routine treatment,316
+4,2,3/18/2024,Vaccination,Routine treatment,789
+4,3,3/18/2024,Vaccination,Routine treatment,755
+5,2,3/18/2024,Checkup,Routine treatment,503
+3,2,3/18/2024,Checkup,Routine treatment,424
+3,2,3/19/2024,Vaccination,Routine treatment,559
+5,3,3/19/2024,Vaccination,Routine treatment,412
+1,2,3/19/2024,Checkup,Routine treatment,617
+3,3,3/19/2024,Vaccination,Routine treatment,568
+3,3,3/20/2024,Vaccination,Routine treatment,227
+3,3,3/20/2024,Vaccination,Routine treatment,322
+4,3,3/20/2024,Checkup,Routine treatment,594
+5,1,3/20/2024,Vaccination,Routine treatment,305
+2,1,3/20/2024,Vaccination,Routine treatment,588
+5,2,3/20/2024,Vaccination,Routine treatment,718
+1,2,3/20/2024,Vaccination,Routine treatment,329
+5,1,3/21/2024,Checkup,Routine treatment,735
+4,3,3/21/2024,Vaccination,Routine treatment,276
+4,2,3/21/2024,Checkup,Routine treatment,560
+3,2,3/21/2024,Vaccination,Routine treatment,545
+4,3,3/21/2024,Vaccination,Routine treatment,728
+2,1,3/21/2024,Vaccination,Routine treatment,448
+1,3,3/21/2024,Vaccination,Routine treatment,505
+1,2,3/22/2024,Checkup,Routine treatment,678
+3,1,3/22/2024,Checkup,Routine treatment,675
+1,3,3/22/2024,Vaccination,Routine treatment,264
+5,1,3/22/2024,Checkup,Routine treatment,777
+4,2,3/22/2024,Checkup,Routine treatment,754
+5,3,3/22/2024,Checkup,Routine treatment,289
+2,3,3/22/2024,Vaccination,Routine treatment,341
+5,1,3/22/2024,Vaccination,Routine treatment,546
+4,2,3/23/2024,Vaccination,Routine treatment,286
+1,2,3/23/2024,Vaccination,Routine treatment,325
+2,3,3/23/2024,Checkup,Routine treatment,278
+5,1,3/23/2024,Checkup,Routine treatment,519
+4,3,3/23/2024,Vaccination,Routine treatment,421
+2,2,3/23/2024,Checkup,Routine treatment,762
+5,2,3/23/2024,Vaccination,Routine treatment,487
+4,1,3/23/2024,Checkup,Routine treatment,287
+1,2,3/23/2024,Vaccination,Routine treatment,256
+1,2,3/24/2024,Vaccination,Routine treatment,572
+5,1,3/24/2024,Checkup,Routine treatment,308
+2,3,3/24/2024,Vaccination,Routine treatment,307
+3,2,3/24/2024,Vaccination,Routine treatment,432
+4,2,3/24/2024,Vaccination,Routine treatment,598
+4,2,3/24/2024,Checkup,Routine treatment,221
+1,1,3/24/2024,Vaccination,Routine treatment,752
+5,2,3/25/2024,Checkup,Routine treatment,614
+1,1,3/25/2024,Checkup,Routine treatment,449
+2,2,3/25/2024,Vaccination,Routine treatment,430
+3,2,3/25/2024,Vaccination,Routine treatment,338
+3,2,3/25/2024,Checkup,Routine treatment,205
+5,1,3/25/2024,Vaccination,Routine treatment,405
+4,2,3/25/2024,Checkup,Routine treatment,579
+2,3,3/26/2024,Checkup,Routine treatment,233
+2,1,3/26/2024,Checkup,Routine treatment,564
+5,3,3/26/2024,Checkup,Routine treatment,316
+4,1,3/26/2024,Checkup,Routine treatment,239
+5,3,3/26/2024,Checkup,Routine treatment,352
+5,3,3/26/2024,Vaccination,Routine treatment,421
+5,1,3/26/2024,Vaccination,Routine treatment,273
+1,3,3/27/2024,Vaccination,Routine treatment,651
+5,2,3/27/2024,Checkup,Routine treatment,671
+2,3,3/27/2024,Vaccination,Routine treatment,576
+5,2,3/27/2024,Checkup,Routine treatment,381
+3,3,3/27/2024,Vaccination,Routine treatment,257
+4,2,3/27/2024,Checkup,Routine treatment,744
+1,1,3/27/2024,Vaccination,Routine treatment,473
+2,3,3/27/2024,Vaccination,Routine treatment,554
+1,2,3/27/2024,Vaccination,Routine treatment,206
+3,2,3/28/2024,Checkup,Routine treatment,707
+3,1,3/28/2024,Vaccination,Routine treatment,548
+2,3,3/28/2024,Checkup,Routine treatment,437
+4,2,3/28/2024,Checkup,Routine treatment,344
+5,1,3/29/2024,Checkup,Routine treatment,277
+2,2,3/29/2024,Checkup,Routine treatment,739
+1,1,3/29/2024,Checkup,Routine treatment,236
+3,3,3/29/2024,Checkup,Routine treatment,301
+2,3,3/29/2024,Checkup,Routine treatment,267
+1,1,3/29/2024,Checkup,Routine treatment,311
+4,2,3/29/2024,Checkup,Routine treatment,292
+3,2,3/30/2024,Checkup,Routine treatment,228
+3,3,3/30/2024,Checkup,Routine treatment,376
+5,1,3/30/2024,Checkup,Routine treatment,628
+4,2,3/30/2024,Vaccination,Routine treatment,623
+5,3,3/30/2024,Checkup,Routine treatment,337
+5,3,3/31/2024,Vaccination,Routine treatment,445
+4,3,3/31/2024,Checkup,Routine treatment,438
+4,1,3/31/2024,Vaccination,Routine treatment,691
+4,3,3/31/2024,Checkup,Routine treatment,484
+3,1,3/31/2024,Checkup,Routine treatment,443
+3,2,3/31/2024,Vaccination,Routine treatment,405
+4,1,3/31/2024,Checkup,Routine treatment,551
+2,1,3/31/2024,Checkup,Routine treatment,570
+2,2,4/1/2024,Vaccination,Routine treatment,339
+4,3,4/1/2024,Vaccination,Routine treatment,612
+5,3,4/1/2024,Vaccination,Routine treatment,472
+1,1,4/1/2024,Vaccination,Routine treatment,427
+2,1,4/1/2024,Vaccination,Routine treatment,603
+4,2,4/2/2024,Checkup,Routine treatment,660
+1,1,4/2/2024,Checkup,Routine treatment,251
+4,3,4/2/2024,Vaccination,Routine treatment,656
+3,1,4/2/2024,Vaccination,Routine treatment,630
+1,2,4/2/2024,Checkup,Routine treatment,645
+3,3,4/2/2024,Vaccination,Routine treatment,296
+3,3,4/3/2024,Checkup,Routine treatment,277
+3,3,4/3/2024,Checkup,Routine treatment,255
+1,3,4/3/2024,Checkup,Routine treatment,413
+3,2,4/3/2024,Vaccination,Routine treatment,629
+1,2,4/3/2024,Vaccination,Routine treatment,505
+4,3,4/3/2024,Vaccination,Routine treatment,722
+4,1,4/3/2024,Vaccination,Routine treatment,762
+1,2,4/4/2024,Checkup,Routine treatment,477
+1,3,4/4/2024,Vaccination,Routine treatment,710
+4,1,4/4/2024,Checkup,Routine treatment,704
+1,3,4/4/2024,Checkup,Routine treatment,421
+5,3,4/4/2024,Checkup,Routine treatment,596
+1,1,4/4/2024,Checkup,Routine treatment,692
+3,1,4/4/2024,Vaccination,Routine treatment,521
+4,1,4/4/2024,Checkup,Routine treatment,506
+2,3,4/4/2024,Vaccination,Routine treatment,614
+2,1,4/5/2024,Vaccination,Routine treatment,356
+4,1,4/5/2024,Checkup,Routine treatment,525
+5,1,4/5/2024,Checkup,Routine treatment,254
+3,1,4/5/2024,Vaccination,Routine treatment,455
+4,1,4/5/2024,Vaccination,Routine treatment,463
+5,3,4/6/2024,Vaccination,Routine treatment,694
+3,2,4/6/2024,Vaccination,Routine treatment,205
+1,3,4/6/2024,Vaccination,Routine treatment,665
+2,3,4/6/2024,Vaccination,Routine treatment,210
+1,1,4/6/2024,Checkup,Routine treatment,442
+3,2,4/6/2024,Checkup,Routine treatment,592
+1,2,4/6/2024,Vaccination,Routine treatment,604
+3,2,4/6/2024,Vaccination,Routine treatment,248
+1,1,4/6/2024,Checkup,Routine treatment,589
+1,1,4/7/2024,Vaccination,Routine treatment,398
+2,2,4/7/2024,Vaccination,Routine treatment,403
+3,3,4/7/2024,Vaccination,Routine treatment,686
+5,3,4/7/2024,Checkup,Routine treatment,673
+3,3,4/8/2024,Checkup,Routine treatment,281
+5,2,4/8/2024,Checkup,Routine treatment,748
+5,1,4/8/2024,Checkup,Routine treatment,477
+5,1,4/8/2024,Vaccination,Routine treatment,559
+2,1,4/8/2024,Vaccination,Routine treatment,218
+1,3,4/8/2024,Checkup,Routine treatment,502
+4,1,4/9/2024,Vaccination,Routine treatment,262
+2,2,4/9/2024,Vaccination,Routine treatment,215
+2,1,4/9/2024,Vaccination,Routine treatment,508
+3,1,4/9/2024,Vaccination,Routine treatment,290
+5,2,4/9/2024,Checkup,Routine treatment,597
+1,2,4/9/2024,Checkup,Routine treatment,219
+3,3,4/9/2024,Vaccination,Routine treatment,387
+4,2,4/9/2024,Checkup,Routine treatment,492
+5,3,4/9/2024,Checkup,Routine treatment,626
+3,1,4/10/2024,Checkup,Routine treatment,622
+1,2,4/10/2024,Checkup,Routine treatment,465
+5,1,4/10/2024,Vaccination,Routine treatment,747
+3,1,4/10/2024,Checkup,Routine treatment,332
+3,3,4/10/2024,Vaccination,Routine treatment,292
+4,1,4/10/2024,Vaccination,Routine treatment,550
+1,1,4/10/2024,Checkup,Routine treatment,734
+5,2,4/11/2024,Checkup,Routine treatment,520
+1,1,4/11/2024,Checkup,Routine treatment,276
+2,1,4/11/2024,Vaccination,Routine treatment,494
+5,3,4/11/2024,Checkup,Routine treatment,458
+3,2,4/11/2024,Checkup,Routine treatment,754
+1,3,4/11/2024,Vaccination,Routine treatment,557
+3,3,4/11/2024,Vaccination,Routine treatment,200
+2,1,4/11/2024,Checkup,Routine treatment,266
+3,1,4/11/2024,Vaccination,Routine treatment,230
+5,2,4/12/2024,Vaccination,Routine treatment,487
+4,2,4/12/2024,Checkup,Routine treatment,708
+2,2,4/12/2024,Checkup,Routine treatment,748
+3,1,4/12/2024,Checkup,Routine treatment,340
+1,2,4/13/2024,Checkup,Routine treatment,238
+2,3,4/13/2024,Vaccination,Routine treatment,676
+3,3,4/13/2024,Checkup,Routine treatment,247
+3,3,4/13/2024,Checkup,Routine treatment,329
+4,2,4/13/2024,Vaccination,Routine treatment,207
+2,2,4/13/2024,Checkup,Routine treatment,373
+3,2,4/14/2024,Checkup,Routine treatment,565
+4,2,4/14/2024,Vaccination,Routine treatment,512
+3,3,4/14/2024,Checkup,Routine treatment,642
+3,2,4/14/2024,Checkup,Routine treatment,433
+3,1,4/14/2024,Checkup,Routine treatment,545
+4,3,4/14/2024,Vaccination,Routine treatment,391
+5,1,4/14/2024,Checkup,Routine treatment,406
+4,1,4/14/2024,Checkup,Routine treatment,731
+3,1,4/14/2024,Vaccination,Routine treatment,793
+2,2,4/15/2024,Vaccination,Routine treatment,406
+5,3,4/15/2024,Vaccination,Routine treatment,262
+3,3,4/15/2024,Vaccination,Routine treatment,718
+4,2,4/15/2024,Vaccination,Routine treatment,670
+4,2,4/16/2024,Checkup,Routine treatment,393
+2,2,4/16/2024,Vaccination,Routine treatment,727
+5,2,4/16/2024,Checkup,Routine treatment,454
+3,3,4/16/2024,Checkup,Routine treatment,557
+4,3,4/16/2024,Vaccination,Routine treatment,768
+5,2,4/16/2024,Checkup,Routine treatment,712
+2,1,4/16/2024,Vaccination,Routine treatment,569
+5,3,4/16/2024,Checkup,Routine treatment,281
+3,3,4/16/2024,Vaccination,Routine treatment,794
+5,1,4/17/2024,Checkup,Routine treatment,733
+3,3,4/17/2024,Checkup,Routine treatment,594
+3,1,4/17/2024,Vaccination,Routine treatment,454
+3,3,4/17/2024,Vaccination,Routine treatment,375
+1,1,4/17/2024,Vaccination,Routine treatment,600
+4,2,4/17/2024,Vaccination,Routine treatment,488
+5,3,4/17/2024,Vaccination,Routine treatment,401
+3,2,4/18/2024,Vaccination,Routine treatment,307
+2,3,4/18/2024,Checkup,Routine treatment,500
+3,2,4/18/2024,Vaccination,Routine treatment,746
+3,1,4/18/2024,Checkup,Routine treatment,273
+1,3,4/19/2024,Vaccination,Routine treatment,207
+5,2,4/19/2024,Checkup,Routine treatment,620
+3,2,4/19/2024,Vaccination,Routine treatment,739
+4,2,4/19/2024,Vaccination,Routine treatment,231
+5,2,4/19/2024,Checkup,Routine treatment,725
+1,1,4/19/2024,Vaccination,Routine treatment,324
+3,2,4/20/2024,Checkup,Routine treatment,667
+1,2,4/20/2024,Vaccination,Routine treatment,504
+3,2,4/20/2024,Vaccination,Routine treatment,286
+3,3,4/20/2024,Vaccination,Routine treatment,794
+5,3,4/20/2024,Checkup,Routine treatment,767
+4,2,4/20/2024,Checkup,Routine treatment,739
+4,1,4/20/2024,Vaccination,Routine treatment,740
+1,2,4/20/2024,Vaccination,Routine treatment,328
+1,2,4/21/2024,Checkup,Routine treatment,219
+5,1,4/21/2024,Vaccination,Routine treatment,528
+4,1,4/21/2024,Checkup,Routine treatment,564
+1,2,4/21/2024,Vaccination,Routine treatment,249
+4,3,4/21/2024,Vaccination,Routine treatment,677
+1,1,4/21/2024,Checkup,Routine treatment,763
+3,3,4/22/2024,Checkup,Routine treatment,378
+5,1,4/22/2024,Checkup,Routine treatment,671
+5,2,4/22/2024,Checkup,Routine treatment,539
+2,3,4/22/2024,Vaccination,Routine treatment,632
+2,2,4/22/2024,Checkup,Routine treatment,533
+2,2,4/22/2024,Checkup,Routine treatment,415
+4,2,4/22/2024,Vaccination,Routine treatment,525
+3,2,4/22/2024,Vaccination,Routine treatment,703
+4,3,4/22/2024,Vaccination,Routine treatment,448
+4,2,4/23/2024,Checkup,Routine treatment,732
+3,3,4/23/2024,Checkup,Routine treatment,606
+2,2,4/23/2024,Vaccination,Routine treatment,398
+5,2,4/23/2024,Vaccination,Routine treatment,734
+5,3,4/23/2024,Vaccination,Routine treatment,547
+2,3,4/24/2024,Checkup,Routine treatment,583
+2,2,4/24/2024,Vaccination,Routine treatment,286
+2,1,4/24/2024,Vaccination,Routine treatment,252
+2,1,4/24/2024,Vaccination,Routine treatment,460
+3,2,4/25/2024,Checkup,Routine treatment,499
+2,3,4/25/2024,Checkup,Routine treatment,238
+1,3,4/25/2024,Vaccination,Routine treatment,504
+4,2,4/25/2024,Checkup,Routine treatment,796
+4,3,4/25/2024,Vaccination,Routine treatment,248
+5,3,4/25/2024,Vaccination,Routine treatment,568
+5,1,4/25/2024,Checkup,Routine treatment,294
+2,3,4/25/2024,Vaccination,Routine treatment,438
+2,3,4/25/2024,Checkup,Routine treatment,472
+5,3,4/26/2024,Vaccination,Routine treatment,333
+4,1,4/26/2024,Vaccination,Routine treatment,243
+3,2,4/26/2024,Checkup,Routine treatment,798
+2,1,4/26/2024,Vaccination,Routine treatment,728
+4,1,4/26/2024,Vaccination,Routine treatment,719
+2,1,4/26/2024,Checkup,Routine treatment,495
+5,2,4/27/2024,Checkup,Routine treatment,750
+3,1,4/27/2024,Checkup,Routine treatment,634
+1,3,4/27/2024,Vaccination,Routine treatment,518
+4,1,4/27/2024,Checkup,Routine treatment,729
+3,1,4/27/2024,Checkup,Routine treatment,222
+2,2,4/27/2024,Checkup,Routine treatment,283
+5,2,4/27/2024,Checkup,Routine treatment,635
+4,3,4/27/2024,Vaccination,Routine treatment,409
+5,3,4/27/2024,Vaccination,Routine treatment,443
+3,2,4/28/2024,Checkup,Routine treatment,400
+2,3,4/28/2024,Checkup,Routine treatment,396
+2,1,4/28/2024,Vaccination,Routine treatment,402
+3,3,4/28/2024,Checkup,Routine treatment,651
+4,1,4/28/2024,Checkup,Routine treatment,255
+4,1,4/28/2024,Vaccination,Routine treatment,574
+4,3,4/28/2024,Vaccination,Routine treatment,446
+3,1,4/28/2024,Vaccination,Routine treatment,692
+2,1,4/28/2024,Checkup,Routine treatment,232
+5,1,4/29/2024,Checkup,Routine treatment,691
+1,3,4/29/2024,Checkup,Routine treatment,454
+3,1,4/29/2024,Vaccination,Routine treatment,307
+5,2,4/29/2024,Checkup,Routine treatment,290
+4,3,4/29/2024,Checkup,Routine treatment,446
+1,3,4/29/2024,Vaccination,Routine treatment,219
+2,2,4/29/2024,Checkup,Routine treatment,544
+3,3,4/29/2024,Checkup,Routine treatment,479
+5,3,4/30/2024,Checkup,Routine treatment,480
+4,3,4/30/2024,Vaccination,Routine treatment,469
+5,1,4/30/2024,Vaccination,Routine treatment,545
+1,2,4/30/2024,Vaccination,Routine treatment,388
+4,3,5/1/2024,Checkup,Routine treatment,425
+4,2,5/1/2024,Checkup,Routine treatment,582
+2,3,5/1/2024,Vaccination,Routine treatment,338
+2,2,5/1/2024,Vaccination,Routine treatment,255
+5,2,5/1/2024,Vaccination,Routine treatment,743
+2,3,5/2/2024,Checkup,Routine treatment,761
+4,1,5/2/2024,Checkup,Routine treatment,548
+2,1,5/2/2024,Checkup,Routine treatment,319
+4,3,5/2/2024,Checkup,Routine treatment,556
+1,3,5/2/2024,Checkup,Routine treatment,760
+1,1,5/3/2024,Vaccination,Routine treatment,387
+2,2,5/3/2024,Checkup,Routine treatment,395
+5,3,5/3/2024,Checkup,Routine treatment,505
+2,2,5/3/2024,Vaccination,Routine treatment,484
+4,3,5/4/2024,Vaccination,Routine treatment,463
+3,3,5/4/2024,Vaccination,Routine treatment,528
+4,2,5/4/2024,Checkup,Routine treatment,429
+5,1,5/4/2024,Checkup,Routine treatment,690
+5,2,5/4/2024,Checkup,Routine treatment,526
+1,1,5/5/2024,Checkup,Routine treatment,731
+4,1,5/5/2024,Checkup,Routine treatment,709
+3,2,5/5/2024,Checkup,Routine treatment,436
+5,2,5/5/2024,Checkup,Routine treatment,478
+4,1,5/5/2024,Vaccination,Routine treatment,601
+1,1,5/5/2024,Vaccination,Routine treatment,762
+3,2,5/5/2024,Checkup,Routine treatment,718
+3,1,5/6/2024,Checkup,Routine treatment,781
+4,1,5/6/2024,Vaccination,Routine treatment,504
+4,1,5/6/2024,Vaccination,Routine treatment,478
+2,1,5/6/2024,Vaccination,Routine treatment,327
+4,2,5/7/2024,Vaccination,Routine treatment,594
+1,3,5/7/2024,Checkup,Routine treatment,554
+4,3,5/7/2024,Checkup,Routine treatment,440
+3,1,5/7/2024,Checkup,Routine treatment,450
+2,2,5/7/2024,Checkup,Routine treatment,463
+4,2,5/7/2024,Checkup,Routine treatment,646
+1,3,5/8/2024,Vaccination,Routine treatment,478
+3,1,5/8/2024,Checkup,Routine treatment,692
+1,3,5/8/2024,Vaccination,Routine treatment,397
+2,3,5/8/2024,Vaccination,Routine treatment,667
+5,3,5/8/2024,Checkup,Routine treatment,459
+4,1,5/8/2024,Vaccination,Routine treatment,672
+2,2,5/8/2024,Vaccination,Routine treatment,393
+1,3,5/8/2024,Checkup,Routine treatment,520
+5,3,5/8/2024,Vaccination,Routine treatment,503
+4,1,5/9/2024,Checkup,Routine treatment,793
+4,3,5/9/2024,Vaccination,Routine treatment,473
+1,1,5/9/2024,Checkup,Routine treatment,708
+5,1,5/9/2024,Vaccination,Routine treatment,316
+2,1,5/10/2024,Vaccination,Routine treatment,483
+3,2,5/10/2024,Checkup,Routine treatment,718
+2,1,5/10/2024,Vaccination,Routine treatment,695
+4,3,5/10/2024,Checkup,Routine treatment,299
+4,1,5/10/2024,Checkup,Routine treatment,793
+5,2,5/10/2024,Vaccination,Routine treatment,759
+2,3,5/10/2024,Vaccination,Routine treatment,677
+2,1,5/10/2024,Vaccination,Routine treatment,517
+1,3,5/10/2024,Vaccination,Routine treatment,303
+3,1,5/11/2024,Checkup,Routine treatment,277
+1,1,5/11/2024,Vaccination,Routine treatment,661
+4,2,5/11/2024,Vaccination,Routine treatment,587
+1,3,5/11/2024,Vaccination,Routine treatment,667
+4,2,5/11/2024,Checkup,Routine treatment,736
+3,2,5/11/2024,Vaccination,Routine treatment,339
+2,1,5/12/2024,Vaccination,Routine treatment,607
+4,2,5/12/2024,Checkup,Routine treatment,329
+3,3,5/12/2024,Checkup,Routine treatment,516
+4,3,5/12/2024,Checkup,Routine treatment,459
+3,3,5/12/2024,Checkup,Routine treatment,434
+2,3,5/12/2024,Vaccination,Routine treatment,590
+4,1,5/13/2024,Checkup,Routine treatment,212
+4,1,5/13/2024,Checkup,Routine treatment,432
+4,1,5/13/2024,Vaccination,Routine treatment,790
+4,3,5/13/2024,Checkup,Routine treatment,701
+1,3,5/13/2024,Vaccination,Routine treatment,786
+5,2,5/13/2024,Checkup,Routine treatment,203
+4,1,5/14/2024,Checkup,Routine treatment,286
+5,3,5/14/2024,Checkup,Routine treatment,290
+4,1,5/14/2024,Vaccination,Routine treatment,653
+4,3,5/14/2024,Vaccination,Routine treatment,494
+1,3,5/14/2024,Vaccination,Routine treatment,799
+4,1,5/14/2024,Vaccination,Routine treatment,605
+5,3,5/14/2024,Checkup,Routine treatment,338
+5,1,5/15/2024,Checkup,Routine treatment,745
+3,1,5/15/2024,Vaccination,Routine treatment,761
+5,2,5/15/2024,Checkup,Routine treatment,221
+4,1,5/15/2024,Vaccination,Routine treatment,559
+4,3,5/15/2024,Vaccination,Routine treatment,478
+3,2,5/16/2024,Checkup,Routine treatment,666
+4,2,5/16/2024,Vaccination,Routine treatment,379
+1,2,5/16/2024,Vaccination,Routine treatment,602
+4,3,5/16/2024,Vaccination,Routine treatment,665
+1,1,5/16/2024,Checkup,Routine treatment,399
+1,3,5/16/2024,Vaccination,Routine treatment,319
+4,1,5/16/2024,Checkup,Routine treatment,325
+4,1,5/16/2024,Checkup,Routine treatment,317
+4,1,5/17/2024,Vaccination,Routine treatment,466
+2,3,5/17/2024,Vaccination,Routine treatment,283
+3,1,5/17/2024,Checkup,Routine treatment,337
+3,2,5/17/2024,Checkup,Routine treatment,675
+4,3,5/17/2024,Vaccination,Routine treatment,726
+4,3,5/17/2024,Vaccination,Routine treatment,417
+4,2,5/18/2024,Checkup,Routine treatment,254
+5,2,5/18/2024,Vaccination,Routine treatment,300
+2,2,5/18/2024,Checkup,Routine treatment,641
+2,1,5/18/2024,Checkup,Routine treatment,311
+5,3,5/19/2024,Checkup,Routine treatment,354
+4,1,5/19/2024,Checkup,Routine treatment,689
+3,3,5/19/2024,Vaccination,Routine treatment,577
+3,3,5/19/2024,Vaccination,Routine treatment,353
+2,1,5/20/2024,Vaccination,Routine treatment,479
+1,2,5/20/2024,Vaccination,Routine treatment,585
+4,3,5/20/2024,Vaccination,Routine treatment,354
+3,3,5/20/2024,Vaccination,Routine treatment,780
+5,2,5/20/2024,Vaccination,Routine treatment,638
+4,1,5/21/2024,Checkup,Routine treatment,645
+1,3,5/21/2024,Checkup,Routine treatment,716
+4,2,5/21/2024,Vaccination,Routine treatment,332
+4,1,5/21/2024,Checkup,Routine treatment,759
+2,1,5/21/2024,Vaccination,Routine treatment,596
+1,3,5/21/2024,Vaccination,Routine treatment,726
+3,2,5/21/2024,Checkup,Routine treatment,741
+1,3,5/22/2024,Vaccination,Routine treatment,594
+2,1,5/22/2024,Vaccination,Routine treatment,762
+4,1,5/22/2024,Checkup,Routine treatment,441
+4,3,5/22/2024,Vaccination,Routine treatment,307
+4,2,5/23/2024,Checkup,Routine treatment,772
+5,3,5/23/2024,Checkup,Routine treatment,227
+5,2,5/23/2024,Vaccination,Routine treatment,230
+4,3,5/23/2024,Vaccination,Routine treatment,363
+1,2,5/24/2024,Vaccination,Routine treatment,472
+5,2,5/24/2024,Checkup,Routine treatment,725
+5,2,5/24/2024,Vaccination,Routine treatment,729
+5,1,5/24/2024,Vaccination,Routine treatment,216
+2,3,5/24/2024,Checkup,Routine treatment,747
+3,2,5/24/2024,Checkup,Routine treatment,632
+3,3,5/25/2024,Vaccination,Routine treatment,285
+5,3,5/25/2024,Vaccination,Routine treatment,240
+4,1,5/25/2024,Vaccination,Routine treatment,482
+4,3,5/25/2024,Vaccination,Routine treatment,606
+5,1,5/25/2024,Checkup,Routine treatment,487
+2,2,5/26/2024,Vaccination,Routine treatment,638
+3,3,5/26/2024,Vaccination,Routine treatment,655
+3,2,5/26/2024,Vaccination,Routine treatment,256
+4,2,5/26/2024,Vaccination,Routine treatment,375
+1,2,5/26/2024,Vaccination,Routine treatment,493
+2,3,5/26/2024,Vaccination,Routine treatment,797
+5,3,5/26/2024,Vaccination,Routine treatment,786
+4,1,5/27/2024,Vaccination,Routine treatment,284
+5,3,5/27/2024,Vaccination,Routine treatment,327
+2,1,5/27/2024,Vaccination,Routine treatment,552
+1,2,5/27/2024,Vaccination,Routine treatment,500
+2,1,5/27/2024,Vaccination,Routine treatment,253
+2,2,5/27/2024,Vaccination,Routine treatment,541
+4,1,5/27/2024,Vaccination,Routine treatment,744
+1,1,5/27/2024,Vaccination,Routine treatment,629
+3,3,5/28/2024,Checkup,Routine treatment,741
+4,3,5/28/2024,Checkup,Routine treatment,342
+1,3,5/28/2024,Checkup,Routine treatment,496
+2,3,5/28/2024,Checkup,Routine treatment,462
+3,3,5/28/2024,Vaccination,Routine treatment,633
+1,1,5/28/2024,Checkup,Routine treatment,549
+5,3,5/28/2024,Vaccination,Routine treatment,609
+3,2,5/29/2024,Checkup,Routine treatment,596
+1,2,5/29/2024,Vaccination,Routine treatment,791
+3,3,5/29/2024,Checkup,Routine treatment,214
+1,3,5/29/2024,Vaccination,Routine treatment,452
+3,1,5/29/2024,Checkup,Routine treatment,308
+4,2,5/29/2024,Vaccination,Routine treatment,788
+5,2,5/29/2024,Vaccination,Routine treatment,594
+4,3,5/29/2024,Checkup,Routine treatment,405
+1,2,5/29/2024,Vaccination,Routine treatment,590
+5,1,5/30/2024,Vaccination,Routine treatment,236
+1,3,5/30/2024,Vaccination,Routine treatment,453
+2,3,5/30/2024,Vaccination,Routine treatment,680
+4,2,5/30/2024,Vaccination,Routine treatment,566
+4,1,5/30/2024,Vaccination,Routine treatment,685
+4,3,5/30/2024,Vaccination,Routine treatment,214
+3,2,5/30/2024,Checkup,Routine treatment,396
+4,2,5/31/2024,Checkup,Routine treatment,462
+4,3,5/31/2024,Vaccination,Routine treatment,506
+4,1,5/31/2024,Checkup,Routine treatment,647
+4,1,5/31/2024,Checkup,Routine treatment,513
+2,1,5/31/2024,Checkup,Routine treatment,738
+4,1,6/1/2024,Skin Allergy,Routine treatment,377
+1,1,6/1/2024,Skin Allergy,Routine treatment,497
+3,2,6/1/2024,Dehydration,Routine treatment,262
+2,1,6/1/2024,Skin Allergy,Routine treatment,287
+2,2,6/1/2024,Heat Stress,Routine treatment,627
+4,3,6/1/2024,Skin Allergy,Routine treatment,213
+1,2,6/1/2024,Skin Allergy,Routine treatment,674
+1,2,6/1/2024,Heat Stress,Routine treatment,455
+1,2,6/1/2024,Dehydration,Routine treatment,379
+1,2,6/1/2024,Dehydration,Routine treatment,465
+5,1,6/1/2024,Heat Stress,Routine treatment,273
+2,2,6/1/2024,Skin Allergy,Routine treatment,540
+4,1,6/2/2024,Heat Stress,Routine treatment,214
+1,2,6/2/2024,Heat Stress,Routine treatment,288
+2,3,6/2/2024,Heat Stress,Routine treatment,298
+3,1,6/2/2024,Skin Allergy,Routine treatment,681
+3,2,6/2/2024,Heat Stress,Routine treatment,598
+3,3,6/2/2024,Heat Stress,Routine treatment,570
+1,3,6/2/2024,Skin Allergy,Routine treatment,712
+5,2,6/2/2024,Dehydration,Routine treatment,239
+5,1,6/2/2024,Skin Allergy,Routine treatment,435
+1,1,6/2/2024,Dehydration,Routine treatment,711
+2,2,6/2/2024,Dehydration,Routine treatment,284
+3,3,6/3/2024,Skin Allergy,Routine treatment,479
+1,1,6/3/2024,Heat Stress,Routine treatment,415
+1,3,6/3/2024,Skin Allergy,Routine treatment,577
+2,3,6/3/2024,Skin Allergy,Routine treatment,563
+4,2,6/3/2024,Dehydration,Routine treatment,502
+1,2,6/3/2024,Heat Stress,Routine treatment,335
+2,2,6/3/2024,Skin Allergy,Routine treatment,737
+4,3,6/3/2024,Dehydration,Routine treatment,720
+3,3,6/3/2024,Heat Stress,Routine treatment,796
+5,3,6/4/2024,Heat Stress,Routine treatment,783
+3,2,6/4/2024,Dehydration,Routine treatment,601
+3,1,6/4/2024,Skin Allergy,Routine treatment,396
+3,1,6/4/2024,Dehydration,Routine treatment,336
+1,2,6/4/2024,Heat Stress,Routine treatment,397
+3,1,6/4/2024,Heat Stress,Routine treatment,532
+5,1,6/4/2024,Skin Allergy,Routine treatment,308
+2,3,6/4/2024,Skin Allergy,Routine treatment,245
+3,2,6/4/2024,Dehydration,Routine treatment,409
+5,3,6/4/2024,Dehydration,Routine treatment,601
+1,1,6/4/2024,Skin Allergy,Routine treatment,767
+3,1,6/4/2024,Skin Allergy,Routine treatment,423
+4,3,6/5/2024,Skin Allergy,Routine treatment,396
+4,1,6/5/2024,Dehydration,Routine treatment,770
+1,3,6/5/2024,Skin Allergy,Routine treatment,432
+1,1,6/5/2024,Heat Stress,Routine treatment,268
+4,1,6/5/2024,Skin Allergy,Routine treatment,726
+5,2,6/5/2024,Dehydration,Routine treatment,492
+3,2,6/5/2024,Skin Allergy,Routine treatment,796
+5,1,6/5/2024,Heat Stress,Routine treatment,503
+5,2,6/5/2024,Skin Allergy,Routine treatment,558
+5,2,6/6/2024,Heat Stress,Routine treatment,595
+3,1,6/6/2024,Dehydration,Routine treatment,412
+5,2,6/6/2024,Skin Allergy,Routine treatment,419
+5,1,6/6/2024,Skin Allergy,Routine treatment,386
+1,1,6/6/2024,Heat Stress,Routine treatment,226
+5,1,6/6/2024,Dehydration,Routine treatment,433
+4,3,6/6/2024,Skin Allergy,Routine treatment,444
+3,2,6/6/2024,Heat Stress,Routine treatment,437
+2,1,6/6/2024,Skin Allergy,Routine treatment,208
+5,1,6/6/2024,Dehydration,Routine treatment,740
+4,2,6/6/2024,Skin Allergy,Routine treatment,549
+4,3,6/6/2024,Skin Allergy,Routine treatment,420
+3,3,6/7/2024,Heat Stress,Routine treatment,272
+1,3,6/7/2024,Skin Allergy,Routine treatment,760
+5,3,6/7/2024,Heat Stress,Routine treatment,355
+5,2,6/7/2024,Skin Allergy,Routine treatment,207
+2,1,6/7/2024,Heat Stress,Routine treatment,243
+3,1,6/7/2024,Skin Allergy,Routine treatment,638
+5,3,6/7/2024,Dehydration,Routine treatment,243
+3,2,6/7/2024,Skin Allergy,Routine treatment,717
+5,3,6/7/2024,Heat Stress,Routine treatment,673
+3,3,6/7/2024,Dehydration,Routine treatment,357
+4,3,6/7/2024,Heat Stress,Routine treatment,412
+4,1,6/7/2024,Skin Allergy,Routine treatment,295
+1,2,6/8/2024,Dehydration,Routine treatment,653
+5,3,6/8/2024,Dehydration,Routine treatment,445
+5,3,6/8/2024,Dehydration,Routine treatment,730
+4,3,6/8/2024,Heat Stress,Routine treatment,697
+3,2,6/8/2024,Heat Stress,Routine treatment,507
+3,1,6/8/2024,Heat Stress,Routine treatment,704
+1,1,6/8/2024,Dehydration,Routine treatment,567
+5,1,6/8/2024,Dehydration,Routine treatment,565
+2,3,6/8/2024,Heat Stress,Routine treatment,241
+3,3,6/8/2024,Dehydration,Routine treatment,638
+5,3,6/8/2024,Dehydration,Routine treatment,209
+2,1,6/8/2024,Skin Allergy,Routine treatment,222
+3,1,6/8/2024,Skin Allergy,Routine treatment,455
+2,1,6/9/2024,Skin Allergy,Routine treatment,376
+5,1,6/9/2024,Dehydration,Routine treatment,568
+1,2,6/9/2024,Heat Stress,Routine treatment,441
+2,3,6/9/2024,Dehydration,Routine treatment,650
+3,2,6/9/2024,Dehydration,Routine treatment,402
+5,1,6/9/2024,Dehydration,Routine treatment,557
+2,3,6/9/2024,Heat Stress,Routine treatment,353
+1,2,6/9/2024,Dehydration,Routine treatment,579
+3,2,6/10/2024,Dehydration,Routine treatment,264
+2,3,6/10/2024,Heat Stress,Routine treatment,232
+2,3,6/10/2024,Dehydration,Routine treatment,636
+1,2,6/10/2024,Heat Stress,Routine treatment,251
+1,2,6/10/2024,Heat Stress,Routine treatment,332
+5,1,6/10/2024,Heat Stress,Routine treatment,210
+1,2,6/10/2024,Skin Allergy,Routine treatment,790
+3,1,6/10/2024,Heat Stress,Routine treatment,620
+1,2,6/10/2024,Skin Allergy,Routine treatment,749
+4,3,6/10/2024,Dehydration,Routine treatment,596
+4,1,6/11/2024,Heat Stress,Routine treatment,566
+4,3,6/11/2024,Dehydration,Routine treatment,259
+5,3,6/11/2024,Skin Allergy,Routine treatment,692
+1,3,6/11/2024,Heat Stress,Routine treatment,721
+5,1,6/11/2024,Skin Allergy,Routine treatment,476
+3,2,6/11/2024,Dehydration,Routine treatment,698
+5,3,6/11/2024,Dehydration,Routine treatment,555
+3,3,6/11/2024,Heat Stress,Routine treatment,506
+3,3,6/11/2024,Dehydration,Routine treatment,398
+1,2,6/11/2024,Dehydration,Routine treatment,592
+3,1,6/11/2024,Skin Allergy,Routine treatment,220
+2,3,6/11/2024,Heat Stress,Routine treatment,477
+2,1,6/12/2024,Skin Allergy,Routine treatment,769
+4,1,6/12/2024,Heat Stress,Routine treatment,259
+4,3,6/12/2024,Skin Allergy,Routine treatment,390
+1,2,6/12/2024,Skin Allergy,Routine treatment,489
+2,2,6/12/2024,Heat Stress,Routine treatment,551
+5,1,6/12/2024,Dehydration,Routine treatment,550
+4,2,6/12/2024,Skin Allergy,Routine treatment,270
+3,3,6/12/2024,Heat Stress,Routine treatment,655
+4,1,6/12/2024,Dehydration,Routine treatment,582
+3,3,6/12/2024,Skin Allergy,Routine treatment,358
+2,3,6/13/2024,Heat Stress,Routine treatment,439
+1,3,6/13/2024,Heat Stress,Routine treatment,555
+2,3,6/13/2024,Heat Stress,Routine treatment,605
+2,1,6/13/2024,Skin Allergy,Routine treatment,569
+1,3,6/13/2024,Heat Stress,Routine treatment,317
+1,2,6/13/2024,Dehydration,Routine treatment,778
+1,3,6/13/2024,Heat Stress,Routine treatment,316
+4,3,6/13/2024,Skin Allergy,Routine treatment,776
+5,1,6/13/2024,Dehydration,Routine treatment,390
+3,1,6/13/2024,Dehydration,Routine treatment,681
+5,3,6/13/2024,Heat Stress,Routine treatment,505
+4,3,6/13/2024,Dehydration,Routine treatment,791
+1,2,6/14/2024,Heat Stress,Routine treatment,305
+5,2,6/14/2024,Skin Allergy,Routine treatment,598
+3,3,6/14/2024,Skin Allergy,Routine treatment,278
+5,3,6/14/2024,Dehydration,Routine treatment,450
+3,2,6/14/2024,Heat Stress,Routine treatment,260
+3,3,6/14/2024,Dehydration,Routine treatment,593
+3,2,6/14/2024,Skin Allergy,Routine treatment,340
+4,3,6/14/2024,Heat Stress,Routine treatment,655
+4,3,6/14/2024,Heat Stress,Routine treatment,724
+2,3,6/14/2024,Dehydration,Routine treatment,683
+2,1,6/14/2024,Heat Stress,Routine treatment,411
+3,2,6/15/2024,Heat Stress,Routine treatment,317
+3,1,6/15/2024,Heat Stress,Routine treatment,703
+4,1,6/15/2024,Heat Stress,Routine treatment,782
+1,1,6/15/2024,Skin Allergy,Routine treatment,445
+5,1,6/15/2024,Heat Stress,Routine treatment,294
+4,1,6/15/2024,Skin Allergy,Routine treatment,772
+4,3,6/15/2024,Heat Stress,Routine treatment,445
+5,2,6/15/2024,Heat Stress,Routine treatment,363
+5,1,6/15/2024,Dehydration,Routine treatment,462
+1,2,6/15/2024,Skin Allergy,Routine treatment,480
+5,3,6/15/2024,Heat Stress,Routine treatment,245
+4,3,6/15/2024,Heat Stress,Routine treatment,365
+2,3,6/16/2024,Skin Allergy,Routine treatment,349
+5,1,6/16/2024,Skin Allergy,Routine treatment,729
+3,3,6/16/2024,Heat Stress,Routine treatment,622
+5,2,6/16/2024,Heat Stress,Routine treatment,519
+3,2,6/16/2024,Dehydration,Routine treatment,316
+1,3,6/16/2024,Heat Stress,Routine treatment,628
+1,1,6/16/2024,Heat Stress,Routine treatment,557
+1,1,6/16/2024,Dehydration,Routine treatment,288
+3,2,6/16/2024,Dehydration,Routine treatment,667
+1,1,6/16/2024,Heat Stress,Routine treatment,337
+2,2,6/16/2024,Heat Stress,Routine treatment,592
+4,1,6/16/2024,Heat Stress,Routine treatment,380
+4,1,6/16/2024,Heat Stress,Routine treatment,250
+3,3,6/17/2024,Heat Stress,Routine treatment,388
+2,1,6/17/2024,Skin Allergy,Routine treatment,779
+1,1,6/17/2024,Heat Stress,Routine treatment,670
+4,1,6/17/2024,Heat Stress,Routine treatment,304
+5,2,6/17/2024,Skin Allergy,Routine treatment,513
+1,3,6/17/2024,Skin Allergy,Routine treatment,216
+1,2,6/17/2024,Skin Allergy,Routine treatment,367
+5,1,6/17/2024,Dehydration,Routine treatment,687
+4,2,6/18/2024,Heat Stress,Routine treatment,716
+5,1,6/18/2024,Heat Stress,Routine treatment,506
+3,2,6/18/2024,Heat Stress,Routine treatment,645
+1,3,6/18/2024,Dehydration,Routine treatment,210
+1,2,6/18/2024,Skin Allergy,Routine treatment,740
+4,1,6/18/2024,Heat Stress,Routine treatment,232
+1,1,6/18/2024,Heat Stress,Routine treatment,360
+3,1,6/18/2024,Dehydration,Routine treatment,617
+4,1,6/19/2024,Skin Allergy,Routine treatment,766
+2,2,6/19/2024,Dehydration,Routine treatment,761
+1,3,6/19/2024,Heat Stress,Routine treatment,464
+4,3,6/19/2024,Dehydration,Routine treatment,270
+2,3,6/19/2024,Skin Allergy,Routine treatment,722
+1,2,6/19/2024,Dehydration,Routine treatment,632
+3,2,6/19/2024,Heat Stress,Routine treatment,586
+2,1,6/19/2024,Heat Stress,Routine treatment,755
+1,2,6/19/2024,Dehydration,Routine treatment,526
+3,2,6/19/2024,Skin Allergy,Routine treatment,446
+2,1,6/19/2024,Dehydration,Routine treatment,279
+3,1,6/20/2024,Skin Allergy,Routine treatment,574
+3,1,6/20/2024,Skin Allergy,Routine treatment,535
+5,3,6/20/2024,Heat Stress,Routine treatment,507
+2,2,6/20/2024,Heat Stress,Routine treatment,202
+2,2,6/20/2024,Dehydration,Routine treatment,663
+4,3,6/20/2024,Heat Stress,Routine treatment,495
+5,1,6/20/2024,Heat Stress,Routine treatment,762
+1,3,6/20/2024,Heat Stress,Routine treatment,433
+5,2,6/20/2024,Heat Stress,Routine treatment,584
+4,2,6/20/2024,Dehydration,Routine treatment,580
+3,3,6/20/2024,Heat Stress,Routine treatment,690
+5,3,6/20/2024,Dehydration,Routine treatment,446
+4,2,6/20/2024,Heat Stress,Routine treatment,583
+2,3,6/21/2024,Heat Stress,Routine treatment,423
+4,3,6/21/2024,Heat Stress,Routine treatment,618
+2,1,6/21/2024,Heat Stress,Routine treatment,516
+5,2,6/21/2024,Heat Stress,Routine treatment,668
+4,2,6/21/2024,Dehydration,Routine treatment,733
+1,1,6/21/2024,Dehydration,Routine treatment,695
+1,2,6/21/2024,Heat Stress,Routine treatment,762
+4,1,6/21/2024,Skin Allergy,Routine treatment,217
+5,3,6/21/2024,Skin Allergy,Routine treatment,384
+3,3,6/21/2024,Skin Allergy,Routine treatment,214
+3,3,6/22/2024,Skin Allergy,Routine treatment,424
+4,3,6/22/2024,Heat Stress,Routine treatment,341
+1,1,6/22/2024,Skin Allergy,Routine treatment,241
+5,1,6/22/2024,Dehydration,Routine treatment,526
+1,2,6/22/2024,Skin Allergy,Routine treatment,699
+3,2,6/22/2024,Dehydration,Routine treatment,222
+2,1,6/22/2024,Heat Stress,Routine treatment,330
+2,2,6/22/2024,Heat Stress,Routine treatment,306
+2,3,6/22/2024,Heat Stress,Routine treatment,471
+4,2,6/22/2024,Skin Allergy,Routine treatment,537
+5,3,6/22/2024,Skin Allergy,Routine treatment,602
+5,3,6/22/2024,Skin Allergy,Routine treatment,724
+5,3,6/22/2024,Heat Stress,Routine treatment,767
+1,2,6/23/2024,Heat Stress,Routine treatment,378
+4,1,6/23/2024,Heat Stress,Routine treatment,478
+3,2,6/23/2024,Skin Allergy,Routine treatment,671
+2,3,6/23/2024,Heat Stress,Routine treatment,716
+5,2,6/23/2024,Dehydration,Routine treatment,277
+2,2,6/23/2024,Heat Stress,Routine treatment,759
+1,1,6/23/2024,Skin Allergy,Routine treatment,725
+1,3,6/23/2024,Skin Allergy,Routine treatment,750
+2,2,6/23/2024,Heat Stress,Routine treatment,706
+2,3,6/23/2024,Dehydration,Routine treatment,583
+3,3,6/23/2024,Dehydration,Routine treatment,286
+4,2,6/24/2024,Heat Stress,Routine treatment,613
+4,2,6/24/2024,Skin Allergy,Routine treatment,272
+4,1,6/24/2024,Heat Stress,Routine treatment,612
+1,3,6/24/2024,Dehydration,Routine treatment,551
+2,3,6/24/2024,Heat Stress,Routine treatment,578
+1,2,6/24/2024,Dehydration,Routine treatment,764
+2,1,6/24/2024,Dehydration,Routine treatment,228
+5,1,6/24/2024,Heat Stress,Routine treatment,752
+2,1,6/24/2024,Heat Stress,Routine treatment,536
+5,2,6/24/2024,Heat Stress,Routine treatment,209
+4,1,6/25/2024,Heat Stress,Routine treatment,357
+5,3,6/25/2024,Dehydration,Routine treatment,532
+5,2,6/25/2024,Skin Allergy,Routine treatment,599
+3,2,6/25/2024,Dehydration,Routine treatment,572
+5,1,6/25/2024,Heat Stress,Routine treatment,478
+5,2,6/25/2024,Heat Stress,Routine treatment,615
+3,3,6/25/2024,Dehydration,Routine treatment,331
+3,1,6/25/2024,Dehydration,Routine treatment,775
+5,2,6/25/2024,Heat Stress,Routine treatment,453
+5,2,6/26/2024,Skin Allergy,Routine treatment,661
+4,3,6/26/2024,Dehydration,Routine treatment,469
+1,3,6/26/2024,Dehydration,Routine treatment,584
+4,2,6/26/2024,Dehydration,Routine treatment,725
+5,3,6/26/2024,Skin Allergy,Routine treatment,364
+3,2,6/26/2024,Heat Stress,Routine treatment,686
+4,3,6/26/2024,Heat Stress,Routine treatment,353
+3,1,6/26/2024,Heat Stress,Routine treatment,634
+5,3,6/27/2024,Skin Allergy,Routine treatment,297
+2,2,6/27/2024,Dehydration,Routine treatment,537
+4,2,6/27/2024,Skin Allergy,Routine treatment,712
+4,2,6/27/2024,Heat Stress,Routine treatment,596
+4,3,6/27/2024,Skin Allergy,Routine treatment,620
+1,1,6/27/2024,Dehydration,Routine treatment,633
+1,3,6/27/2024,Dehydration,Routine treatment,461
+3,3,6/27/2024,Heat Stress,Routine treatment,346
+3,1,6/27/2024,Skin Allergy,Routine treatment,387
+2,1,6/28/2024,Heat Stress,Routine treatment,758
+1,2,6/28/2024,Heat Stress,Routine treatment,610
+3,1,6/28/2024,Dehydration,Routine treatment,274
+4,3,6/28/2024,Dehydration,Routine treatment,355
+3,1,6/28/2024,Heat Stress,Routine treatment,729
+5,1,6/28/2024,Skin Allergy,Routine treatment,480
+5,2,6/28/2024,Dehydration,Routine treatment,448
+1,1,6/28/2024,Dehydration,Routine treatment,207
+2,2,6/28/2024,Heat Stress,Routine treatment,255
+5,2,6/28/2024,Heat Stress,Routine treatment,403
+1,1,6/29/2024,Skin Allergy,Routine treatment,532
+2,1,6/29/2024,Heat Stress,Routine treatment,489
+4,1,6/29/2024,Heat Stress,Routine treatment,299
+5,2,6/29/2024,Heat Stress,Routine treatment,325
+4,3,6/29/2024,Dehydration,Routine treatment,778
+2,3,6/29/2024,Dehydration,Routine treatment,413
+5,2,6/29/2024,Heat Stress,Routine treatment,527
+5,3,6/29/2024,Dehydration,Routine treatment,340
+5,3,6/29/2024,Dehydration,Routine treatment,500
+3,3,6/29/2024,Heat Stress,Routine treatment,639
+5,2,6/29/2024,Skin Allergy,Routine treatment,445
+2,1,6/30/2024,Skin Allergy,Routine treatment,418
+1,1,6/30/2024,Skin Allergy,Routine treatment,798
+4,3,6/30/2024,Heat Stress,Routine treatment,797
+1,1,6/30/2024,Skin Allergy,Routine treatment,477
+4,1,6/30/2024,Dehydration,Routine treatment,466
+2,3,6/30/2024,Skin Allergy,Routine treatment,265
+4,3,6/30/2024,Dehydration,Routine treatment,605
+5,2,6/30/2024,Heat Stress,Routine treatment,532
+1,2,7/1/2024,Dehydration,Routine treatment,662
+4,3,7/1/2024,Skin Allergy,Routine treatment,494
+3,1,7/1/2024,Skin Allergy,Routine treatment,580
+5,3,7/1/2024,Skin Allergy,Routine treatment,443
+2,1,7/1/2024,Dehydration,Routine treatment,320
+1,2,7/1/2024,Dehydration,Routine treatment,247
+4,3,7/1/2024,Skin Allergy,Routine treatment,445
+2,2,7/1/2024,Heat Stress,Routine treatment,791
+5,1,7/1/2024,Skin Allergy,Routine treatment,552
+3,2,7/1/2024,Skin Allergy,Routine treatment,423
+5,3,7/1/2024,Heat Stress,Routine treatment,486
+3,3,7/2/2024,Dehydration,Routine treatment,580
+4,3,7/2/2024,Dehydration,Routine treatment,671
+1,3,7/2/2024,Heat Stress,Routine treatment,276
+4,1,7/2/2024,Dehydration,Routine treatment,336
+1,3,7/2/2024,Heat Stress,Routine treatment,699
+3,3,7/2/2024,Heat Stress,Routine treatment,222
+5,3,7/2/2024,Skin Allergy,Routine treatment,686
+3,2,7/2/2024,Heat Stress,Routine treatment,514
+2,2,7/3/2024,Dehydration,Routine treatment,635
+3,1,7/3/2024,Dehydration,Routine treatment,716
+4,1,7/3/2024,Heat Stress,Routine treatment,677
+3,1,7/3/2024,Dehydration,Routine treatment,585
+1,1,7/3/2024,Heat Stress,Routine treatment,695
+1,3,7/3/2024,Dehydration,Routine treatment,499
+4,3,7/3/2024,Dehydration,Routine treatment,625
+3,1,7/3/2024,Heat Stress,Routine treatment,774
+3,3,7/4/2024,Heat Stress,Routine treatment,645
+2,1,7/4/2024,Heat Stress,Routine treatment,296
+2,1,7/4/2024,Skin Allergy,Routine treatment,517
+1,3,7/4/2024,Skin Allergy,Routine treatment,800
+3,1,7/4/2024,Heat Stress,Routine treatment,696
+5,3,7/4/2024,Dehydration,Routine treatment,631
+4,2,7/4/2024,Heat Stress,Routine treatment,516
+2,3,7/4/2024,Heat Stress,Routine treatment,610
+3,2,7/5/2024,Skin Allergy,Routine treatment,471
+5,3,7/5/2024,Dehydration,Routine treatment,785
+2,2,7/5/2024,Dehydration,Routine treatment,638
+1,1,7/5/2024,Skin Allergy,Routine treatment,519
+2,2,7/5/2024,Dehydration,Routine treatment,783
+4,3,7/5/2024,Dehydration,Routine treatment,331
+2,2,7/5/2024,Dehydration,Routine treatment,412
+3,3,7/5/2024,Skin Allergy,Routine treatment,626
+4,2,7/6/2024,Skin Allergy,Routine treatment,700
+3,2,7/6/2024,Heat Stress,Routine treatment,798
+1,3,7/6/2024,Skin Allergy,Routine treatment,499
+1,1,7/6/2024,Skin Allergy,Routine treatment,305
+5,1,7/6/2024,Heat Stress,Routine treatment,305
+4,1,7/6/2024,Heat Stress,Routine treatment,576
+3,2,7/6/2024,Skin Allergy,Routine treatment,772
+4,2,7/6/2024,Skin Allergy,Routine treatment,385
+5,1,7/6/2024,Skin Allergy,Routine treatment,491
+5,2,7/6/2024,Heat Stress,Routine treatment,737
+5,1,7/6/2024,Dehydration,Routine treatment,784
+3,1,7/6/2024,Dehydration,Routine treatment,445
+3,2,7/6/2024,Dehydration,Routine treatment,548
+3,1,7/7/2024,Skin Allergy,Routine treatment,501
+2,2,7/7/2024,Dehydration,Routine treatment,350
+4,2,7/7/2024,Dehydration,Routine treatment,618
+5,1,7/7/2024,Heat Stress,Routine treatment,300
+1,1,7/7/2024,Dehydration,Routine treatment,202
+4,1,7/7/2024,Heat Stress,Routine treatment,746
+4,1,7/7/2024,Skin Allergy,Routine treatment,629
+1,1,7/7/2024,Skin Allergy,Routine treatment,263
+5,1,7/7/2024,Skin Allergy,Routine treatment,642
+4,1,7/7/2024,Skin Allergy,Routine treatment,453
+4,1,7/7/2024,Skin Allergy,Routine treatment,562
+1,2,7/8/2024,Heat Stress,Routine treatment,542
+3,1,7/8/2024,Skin Allergy,Routine treatment,385
+2,1,7/8/2024,Heat Stress,Routine treatment,223
+4,3,7/8/2024,Heat Stress,Routine treatment,427
+3,1,7/8/2024,Skin Allergy,Routine treatment,629
+3,2,7/8/2024,Heat Stress,Routine treatment,720
+2,3,7/8/2024,Skin Allergy,Routine treatment,392
+2,1,7/8/2024,Skin Allergy,Routine treatment,661
+2,2,7/8/2024,Skin Allergy,Routine treatment,751
+5,3,7/8/2024,Dehydration,Routine treatment,240
+2,1,7/8/2024,Skin Allergy,Routine treatment,661
+2,3,7/9/2024,Dehydration,Routine treatment,642
+4,3,7/9/2024,Dehydration,Routine treatment,717
+3,2,7/9/2024,Dehydration,Routine treatment,758
+4,1,7/9/2024,Dehydration,Routine treatment,239
+3,3,7/9/2024,Skin Allergy,Routine treatment,657
+3,2,7/9/2024,Skin Allergy,Routine treatment,452
+4,3,7/9/2024,Skin Allergy,Routine treatment,295
+5,1,7/9/2024,Dehydration,Routine treatment,250
+4,1,7/10/2024,Dehydration,Routine treatment,661
+5,3,7/10/2024,Skin Allergy,Routine treatment,209
+5,2,7/10/2024,Skin Allergy,Routine treatment,475
+2,3,7/10/2024,Heat Stress,Routine treatment,274
+2,2,7/10/2024,Skin Allergy,Routine treatment,627
+5,2,7/10/2024,Skin Allergy,Routine treatment,734
+2,3,7/10/2024,Heat Stress,Routine treatment,578
+3,2,7/10/2024,Dehydration,Routine treatment,728
+1,2,7/10/2024,Skin Allergy,Routine treatment,476
+5,2,7/10/2024,Dehydration,Routine treatment,728
+2,3,7/10/2024,Heat Stress,Routine treatment,320
+5,3,7/11/2024,Dehydration,Routine treatment,511
+3,1,7/11/2024,Heat Stress,Routine treatment,684
+3,3,7/11/2024,Heat Stress,Routine treatment,650
+4,1,7/11/2024,Dehydration,Routine treatment,470
+2,1,7/11/2024,Heat Stress,Routine treatment,321
+1,2,7/11/2024,Heat Stress,Routine treatment,395
+2,3,7/11/2024,Skin Allergy,Routine treatment,364
+3,3,7/11/2024,Heat Stress,Routine treatment,527
+2,3,7/11/2024,Skin Allergy,Routine treatment,260
+4,2,7/12/2024,Skin Allergy,Routine treatment,731
+5,2,7/12/2024,Dehydration,Routine treatment,219
+2,1,7/12/2024,Dehydration,Routine treatment,502
+1,3,7/12/2024,Skin Allergy,Routine treatment,493
+4,1,7/12/2024,Dehydration,Routine treatment,240
+2,1,7/12/2024,Skin Allergy,Routine treatment,583
+3,3,7/12/2024,Skin Allergy,Routine treatment,580
+3,1,7/12/2024,Skin Allergy,Routine treatment,694
+1,3,7/12/2024,Skin Allergy,Routine treatment,704
+5,3,7/12/2024,Dehydration,Routine treatment,760
+5,2,7/12/2024,Dehydration,Routine treatment,491
+4,2,7/13/2024,Dehydration,Routine treatment,278
+2,2,7/13/2024,Skin Allergy,Routine treatment,753
+5,2,7/13/2024,Heat Stress,Routine treatment,756
+1,2,7/13/2024,Heat Stress,Routine treatment,248
+3,3,7/13/2024,Dehydration,Routine treatment,683
+3,3,7/13/2024,Skin Allergy,Routine treatment,286
+4,2,7/13/2024,Skin Allergy,Routine treatment,276
+2,3,7/13/2024,Dehydration,Routine treatment,363
+3,1,7/13/2024,Skin Allergy,Routine treatment,493
+5,1,7/13/2024,Heat Stress,Routine treatment,742
+2,1,7/13/2024,Heat Stress,Routine treatment,593
+5,1,7/14/2024,Skin Allergy,Routine treatment,536
+3,3,7/14/2024,Heat Stress,Routine treatment,309
+2,3,7/14/2024,Skin Allergy,Routine treatment,624
+4,2,7/14/2024,Heat Stress,Routine treatment,679
+3,1,7/14/2024,Heat Stress,Routine treatment,414
+1,2,7/14/2024,Dehydration,Routine treatment,242
+2,2,7/14/2024,Heat Stress,Routine treatment,655
+1,1,7/14/2024,Skin Allergy,Routine treatment,426
+1,3,7/14/2024,Dehydration,Routine treatment,226
+4,3,7/14/2024,Dehydration,Routine treatment,769
+5,3,7/14/2024,Dehydration,Routine treatment,422
+2,1,7/15/2024,Heat Stress,Routine treatment,314
+1,2,7/15/2024,Heat Stress,Routine treatment,236
+4,1,7/15/2024,Heat Stress,Routine treatment,746
+3,3,7/15/2024,Dehydration,Routine treatment,445
+5,2,7/15/2024,Skin Allergy,Routine treatment,211
+1,2,7/15/2024,Skin Allergy,Routine treatment,613
+2,1,7/15/2024,Heat Stress,Routine treatment,514
+3,1,7/15/2024,Skin Allergy,Routine treatment,638
+5,2,7/15/2024,Heat Stress,Routine treatment,574
+2,1,7/15/2024,Skin Allergy,Routine treatment,523
+5,1,7/16/2024,Dehydration,Routine treatment,609
+5,1,7/16/2024,Skin Allergy,Routine treatment,355
+5,2,7/16/2024,Skin Allergy,Routine treatment,430
+4,2,7/16/2024,Heat Stress,Routine treatment,715
+3,3,7/16/2024,Dehydration,Routine treatment,528
+4,2,7/16/2024,Heat Stress,Routine treatment,436
+3,1,7/16/2024,Heat Stress,Routine treatment,768
+2,1,7/16/2024,Skin Allergy,Routine treatment,322
+2,2,7/16/2024,Skin Allergy,Routine treatment,570
+2,1,7/16/2024,Dehydration,Routine treatment,735
+4,3,7/17/2024,Heat Stress,Routine treatment,663
+5,1,7/17/2024,Dehydration,Routine treatment,533
+2,3,7/17/2024,Skin Allergy,Routine treatment,230
+3,1,7/17/2024,Skin Allergy,Routine treatment,365
+5,2,7/17/2024,Skin Allergy,Routine treatment,248
+3,2,7/17/2024,Dehydration,Routine treatment,749
+4,1,7/17/2024,Dehydration,Routine treatment,453
+5,1,7/17/2024,Skin Allergy,Routine treatment,395
+5,1,7/18/2024,Dehydration,Routine treatment,260
+4,3,7/18/2024,Dehydration,Routine treatment,355
+2,2,7/18/2024,Skin Allergy,Routine treatment,792
+1,2,7/18/2024,Heat Stress,Routine treatment,735
+1,3,7/18/2024,Heat Stress,Routine treatment,623
+4,2,7/18/2024,Skin Allergy,Routine treatment,430
+5,2,7/18/2024,Skin Allergy,Routine treatment,516
+2,3,7/18/2024,Dehydration,Routine treatment,409
+3,2,7/18/2024,Heat Stress,Routine treatment,607
+5,2,7/19/2024,Heat Stress,Routine treatment,333
+2,2,7/19/2024,Heat Stress,Routine treatment,300
+2,3,7/19/2024,Dehydration,Routine treatment,467
+1,1,7/19/2024,Heat Stress,Routine treatment,636
+3,3,7/19/2024,Dehydration,Routine treatment,548
+2,2,7/19/2024,Dehydration,Routine treatment,714
+3,1,7/19/2024,Heat Stress,Routine treatment,602
+3,1,7/19/2024,Skin Allergy,Routine treatment,584
+4,2,7/19/2024,Skin Allergy,Routine treatment,454
+5,1,7/19/2024,Heat Stress,Routine treatment,588
+5,3,7/20/2024,Dehydration,Routine treatment,407
+1,1,7/20/2024,Heat Stress,Routine treatment,255
+1,2,7/20/2024,Skin Allergy,Routine treatment,609
+2,2,7/20/2024,Heat Stress,Routine treatment,781
+3,1,7/20/2024,Heat Stress,Routine treatment,229
+1,3,7/20/2024,Dehydration,Routine treatment,714
+4,1,7/20/2024,Dehydration,Routine treatment,573
+2,1,7/20/2024,Dehydration,Routine treatment,347
+1,2,7/20/2024,Heat Stress,Routine treatment,327
+4,1,7/20/2024,Dehydration,Routine treatment,286
+5,1,7/20/2024,Dehydration,Routine treatment,492
+4,3,7/20/2024,Skin Allergy,Routine treatment,688
+4,3,7/21/2024,Skin Allergy,Routine treatment,528
+2,3,7/21/2024,Skin Allergy,Routine treatment,350
+5,1,7/21/2024,Heat Stress,Routine treatment,243
+3,1,7/21/2024,Dehydration,Routine treatment,223
+1,3,7/21/2024,Dehydration,Routine treatment,308
+5,1,7/21/2024,Dehydration,Routine treatment,358
+4,2,7/21/2024,Skin Allergy,Routine treatment,288
+1,3,7/21/2024,Skin Allergy,Routine treatment,684
+1,1,7/21/2024,Dehydration,Routine treatment,387
+3,1,7/21/2024,Heat Stress,Routine treatment,222
+4,2,7/22/2024,Heat Stress,Routine treatment,680
+4,2,7/22/2024,Dehydration,Routine treatment,274
+4,3,7/22/2024,Skin Allergy,Routine treatment,208
+4,1,7/22/2024,Heat Stress,Routine treatment,756
+3,2,7/22/2024,Dehydration,Routine treatment,352
+4,3,7/22/2024,Skin Allergy,Routine treatment,461
+2,2,7/22/2024,Skin Allergy,Routine treatment,551
+2,1,7/22/2024,Skin Allergy,Routine treatment,258
+5,1,7/22/2024,Skin Allergy,Routine treatment,444
+1,1,7/22/2024,Skin Allergy,Routine treatment,732
+5,3,7/22/2024,Dehydration,Routine treatment,552
+2,2,7/22/2024,Skin Allergy,Routine treatment,378
+1,2,7/23/2024,Heat Stress,Routine treatment,539
+2,1,7/23/2024,Heat Stress,Routine treatment,272
+3,2,7/23/2024,Dehydration,Routine treatment,346
+4,2,7/23/2024,Skin Allergy,Routine treatment,786
+2,3,7/23/2024,Dehydration,Routine treatment,773
+4,3,7/23/2024,Heat Stress,Routine treatment,713
+3,1,7/23/2024,Heat Stress,Routine treatment,281
+4,3,7/23/2024,Skin Allergy,Routine treatment,279
+4,1,7/23/2024,Dehydration,Routine treatment,419
+3,2,7/23/2024,Skin Allergy,Routine treatment,706
+5,2,7/23/2024,Dehydration,Routine treatment,332
+3,3,7/23/2024,Skin Allergy,Routine treatment,582
+1,1,7/24/2024,Dehydration,Routine treatment,452
+1,3,7/24/2024,Heat Stress,Routine treatment,426
+5,2,7/24/2024,Skin Allergy,Routine treatment,577
+1,2,7/24/2024,Skin Allergy,Routine treatment,522
+3,2,7/24/2024,Skin Allergy,Routine treatment,297
+3,3,7/24/2024,Skin Allergy,Routine treatment,799
+3,3,7/24/2024,Dehydration,Routine treatment,257
+2,1,7/24/2024,Heat Stress,Routine treatment,762
+4,3,7/24/2024,Heat Stress,Routine treatment,622
+5,1,7/25/2024,Dehydration,Routine treatment,422
+2,2,7/25/2024,Heat Stress,Routine treatment,329
+1,1,7/25/2024,Skin Allergy,Routine treatment,435
+1,2,7/25/2024,Heat Stress,Routine treatment,712
+5,1,7/25/2024,Skin Allergy,Routine treatment,463
+2,1,7/25/2024,Dehydration,Routine treatment,676
+2,3,7/25/2024,Heat Stress,Routine treatment,744
+3,2,7/25/2024,Dehydration,Routine treatment,436
+3,1,7/26/2024,Dehydration,Routine treatment,384
+3,3,7/26/2024,Skin Allergy,Routine treatment,569
+3,3,7/26/2024,Dehydration,Routine treatment,316
+3,3,7/26/2024,Dehydration,Routine treatment,577
+2,1,7/26/2024,Heat Stress,Routine treatment,323
+3,3,7/26/2024,Dehydration,Routine treatment,343
+2,2,7/26/2024,Skin Allergy,Routine treatment,534
+3,3,7/26/2024,Heat Stress,Routine treatment,766
+5,3,7/26/2024,Dehydration,Routine treatment,647
+5,2,7/27/2024,Skin Allergy,Routine treatment,432
+2,3,7/27/2024,Heat Stress,Routine treatment,328
+1,3,7/27/2024,Dehydration,Routine treatment,411
+4,3,7/27/2024,Skin Allergy,Routine treatment,300
+4,3,7/27/2024,Dehydration,Routine treatment,349
+4,3,7/27/2024,Heat Stress,Routine treatment,759
+2,1,7/27/2024,Dehydration,Routine treatment,403
+3,1,7/27/2024,Heat Stress,Routine treatment,743
+5,3,7/27/2024,Skin Allergy,Routine treatment,590
+2,3,7/27/2024,Dehydration,Routine treatment,762
+5,2,7/28/2024,Skin Allergy,Routine treatment,349
+5,3,7/28/2024,Dehydration,Routine treatment,269
+3,2,7/28/2024,Skin Allergy,Routine treatment,451
+1,2,7/28/2024,Heat Stress,Routine treatment,627
+5,3,7/28/2024,Heat Stress,Routine treatment,453
+3,2,7/28/2024,Dehydration,Routine treatment,461
+1,2,7/28/2024,Skin Allergy,Routine treatment,618
+4,2,7/28/2024,Dehydration,Routine treatment,544
+2,1,7/28/2024,Heat Stress,Routine treatment,608
+2,1,7/28/2024,Dehydration,Routine treatment,326
+5,1,7/28/2024,Skin Allergy,Routine treatment,643
+4,1,7/29/2024,Dehydration,Routine treatment,699
+4,2,7/29/2024,Skin Allergy,Routine treatment,782
+5,1,7/29/2024,Dehydration,Routine treatment,795
+2,2,7/29/2024,Heat Stress,Routine treatment,568
+1,1,7/29/2024,Dehydration,Routine treatment,632
+1,3,7/29/2024,Skin Allergy,Routine treatment,582
+1,2,7/29/2024,Heat Stress,Routine treatment,419
+1,1,7/29/2024,Skin Allergy,Routine treatment,591
+2,1,7/29/2024,Dehydration,Routine treatment,538
+5,1,7/29/2024,Heat Stress,Routine treatment,320
+3,2,7/29/2024,Heat Stress,Routine treatment,744
+2,2,7/29/2024,Dehydration,Routine treatment,712
+5,2,7/30/2024,Dehydration,Routine treatment,649
+5,1,7/30/2024,Skin Allergy,Routine treatment,652
+2,1,7/30/2024,Heat Stress,Routine treatment,323
+1,2,7/30/2024,Skin Allergy,Routine treatment,674
+4,1,7/30/2024,Heat Stress,Routine treatment,218
+3,3,7/30/2024,Dehydration,Routine treatment,485
+5,1,7/30/2024,Heat Stress,Routine treatment,472
+4,2,7/30/2024,Skin Allergy,Routine treatment,663
+4,1,7/30/2024,Dehydration,Routine treatment,303
+1,1,7/31/2024,Heat Stress,Routine treatment,499
+1,3,7/31/2024,Dehydration,Routine treatment,745
+3,2,7/31/2024,Skin Allergy,Routine treatment,520
+3,1,7/31/2024,Heat Stress,Routine treatment,390
+3,1,7/31/2024,Dehydration,Routine treatment,446
+2,2,7/31/2024,Heat Stress,Routine treatment,570
+2,1,7/31/2024,Skin Allergy,Routine treatment,744
+1,1,7/31/2024,Skin Allergy,Routine treatment,463
+3,2,7/31/2024,Heat Stress,Routine treatment,407
+3,1,7/31/2024,Dehydration,Routine treatment,434
+4,3,8/1/2024,Skin Allergy,Routine treatment,202
+1,2,8/1/2024,Heat Stress,Routine treatment,229
+5,2,8/1/2024,Skin Allergy,Routine treatment,661
+3,3,8/1/2024,Heat Stress,Routine treatment,215
+5,3,8/1/2024,Dehydration,Routine treatment,755
+3,1,8/1/2024,Dehydration,Routine treatment,433
+3,2,8/1/2024,Skin Allergy,Routine treatment,479
+3,1,8/1/2024,Heat Stress,Routine treatment,287
+4,3,8/1/2024,Skin Allergy,Routine treatment,573
+3,2,8/2/2024,Skin Allergy,Routine treatment,512
+4,3,8/2/2024,Heat Stress,Routine treatment,615
+2,3,8/2/2024,Heat Stress,Routine treatment,482
+5,1,8/2/2024,Skin Allergy,Routine treatment,613
+5,3,8/2/2024,Skin Allergy,Routine treatment,596
+5,2,8/2/2024,Skin Allergy,Routine treatment,414
+4,3,8/2/2024,Skin Allergy,Routine treatment,238
+4,3,8/2/2024,Skin Allergy,Routine treatment,237
+2,3,8/2/2024,Skin Allergy,Routine treatment,546
+4,1,8/2/2024,Dehydration,Routine treatment,364
+5,1,8/2/2024,Dehydration,Routine treatment,653
+3,3,8/2/2024,Dehydration,Routine treatment,783
+4,3,8/3/2024,Dehydration,Routine treatment,768
+1,2,8/3/2024,Heat Stress,Routine treatment,398
+3,2,8/3/2024,Heat Stress,Routine treatment,722
+1,1,8/3/2024,Heat Stress,Routine treatment,597
+1,3,8/3/2024,Skin Allergy,Routine treatment,536
+2,2,8/3/2024,Skin Allergy,Routine treatment,245
+2,3,8/3/2024,Heat Stress,Routine treatment,213
+1,2,8/3/2024,Skin Allergy,Routine treatment,390
+2,3,8/3/2024,Heat Stress,Routine treatment,695
+4,1,8/3/2024,Skin Allergy,Routine treatment,328
+4,3,8/3/2024,Skin Allergy,Routine treatment,385
+4,2,8/4/2024,Skin Allergy,Routine treatment,494
+2,2,8/4/2024,Dehydration,Routine treatment,243
+5,1,8/4/2024,Dehydration,Routine treatment,485
+4,1,8/4/2024,Skin Allergy,Routine treatment,611
+3,2,8/4/2024,Dehydration,Routine treatment,707
+5,1,8/4/2024,Skin Allergy,Routine treatment,202
+3,2,8/4/2024,Dehydration,Routine treatment,403
+3,1,8/4/2024,Skin Allergy,Routine treatment,341
+5,3,8/4/2024,Heat Stress,Routine treatment,702
+1,2,8/4/2024,Dehydration,Routine treatment,525
+1,3,8/4/2024,Dehydration,Routine treatment,372
+3,1,8/4/2024,Skin Allergy,Routine treatment,455
+5,1,8/4/2024,Dehydration,Routine treatment,739
+2,3,8/5/2024,Dehydration,Routine treatment,248
+1,1,8/5/2024,Skin Allergy,Routine treatment,237
+3,2,8/5/2024,Dehydration,Routine treatment,748
+4,2,8/5/2024,Dehydration,Routine treatment,641
+5,3,8/5/2024,Skin Allergy,Routine treatment,389
+5,1,8/5/2024,Heat Stress,Routine treatment,327
+4,1,8/5/2024,Heat Stress,Routine treatment,519
+3,1,8/5/2024,Heat Stress,Routine treatment,639
+5,3,8/6/2024,Skin Allergy,Routine treatment,635
+5,1,8/6/2024,Skin Allergy,Routine treatment,268
+4,3,8/6/2024,Skin Allergy,Routine treatment,257
+3,1,8/6/2024,Skin Allergy,Routine treatment,526
+4,3,8/6/2024,Skin Allergy,Routine treatment,600
+2,1,8/6/2024,Heat Stress,Routine treatment,761
+5,3,8/6/2024,Dehydration,Routine treatment,264
+2,2,8/6/2024,Dehydration,Routine treatment,780
+3,1,8/6/2024,Heat Stress,Routine treatment,407
+4,2,8/7/2024,Dehydration,Routine treatment,689
+5,3,8/7/2024,Dehydration,Routine treatment,369
+5,3,8/7/2024,Dehydration,Routine treatment,339
+4,1,8/7/2024,Skin Allergy,Routine treatment,728
+5,1,8/7/2024,Heat Stress,Routine treatment,429
+4,3,8/7/2024,Skin Allergy,Routine treatment,551
+5,2,8/7/2024,Skin Allergy,Routine treatment,281
+3,3,8/7/2024,Skin Allergy,Routine treatment,795
+1,3,8/8/2024,Skin Allergy,Routine treatment,256
+1,3,8/8/2024,Dehydration,Routine treatment,774
+2,3,8/8/2024,Skin Allergy,Routine treatment,746
+1,3,8/8/2024,Skin Allergy,Routine treatment,426
+3,3,8/8/2024,Dehydration,Routine treatment,528
+4,2,8/8/2024,Dehydration,Routine treatment,763
+3,1,8/8/2024,Skin Allergy,Routine treatment,749
+4,1,8/8/2024,Heat Stress,Routine treatment,328
+5,2,8/8/2024,Skin Allergy,Routine treatment,524
+2,1,8/8/2024,Dehydration,Routine treatment,318
+2,3,8/8/2024,Heat Stress,Routine treatment,773
+1,2,8/8/2024,Heat Stress,Routine treatment,733
+3,2,8/9/2024,Dehydration,Routine treatment,211
+1,2,8/9/2024,Dehydration,Routine treatment,447
+4,1,8/9/2024,Skin Allergy,Routine treatment,645
+4,3,8/9/2024,Dehydration,Routine treatment,729
+3,3,8/9/2024,Skin Allergy,Routine treatment,439
+4,1,8/9/2024,Heat Stress,Routine treatment,210
+4,3,8/9/2024,Dehydration,Routine treatment,460
+5,3,8/9/2024,Heat Stress,Routine treatment,263
+2,2,8/9/2024,Dehydration,Routine treatment,653
+5,2,8/9/2024,Heat Stress,Routine treatment,789
+2,3,8/9/2024,Skin Allergy,Routine treatment,489
+5,1,8/10/2024,Heat Stress,Routine treatment,625
+5,1,8/10/2024,Heat Stress,Routine treatment,255
+1,3,8/10/2024,Heat Stress,Routine treatment,246
+1,2,8/10/2024,Dehydration,Routine treatment,613
+3,2,8/10/2024,Heat Stress,Routine treatment,417
+4,2,8/10/2024,Heat Stress,Routine treatment,578
+4,2,8/10/2024,Skin Allergy,Routine treatment,279
+5,1,8/10/2024,Skin Allergy,Routine treatment,428
+5,1,8/10/2024,Skin Allergy,Routine treatment,201
+2,3,8/10/2024,Dehydration,Routine treatment,463
+3,1,8/11/2024,Dehydration,Routine treatment,630
+2,1,8/11/2024,Skin Allergy,Routine treatment,773
+3,3,8/11/2024,Heat Stress,Routine treatment,300
+4,2,8/11/2024,Heat Stress,Routine treatment,468
+2,2,8/11/2024,Heat Stress,Routine treatment,613
+1,2,8/11/2024,Dehydration,Routine treatment,410
+2,1,8/11/2024,Dehydration,Routine treatment,231
+1,3,8/11/2024,Dehydration,Routine treatment,379
+5,2,8/11/2024,Dehydration,Routine treatment,304
+4,1,8/11/2024,Skin Allergy,Routine treatment,537
+4,3,8/11/2024,Heat Stress,Routine treatment,352
+5,3,8/11/2024,Heat Stress,Routine treatment,467
+2,1,8/12/2024,Dehydration,Routine treatment,263
+1,1,8/12/2024,Skin Allergy,Routine treatment,323
+3,2,8/12/2024,Dehydration,Routine treatment,281
+4,3,8/12/2024,Skin Allergy,Routine treatment,736
+4,2,8/12/2024,Skin Allergy,Routine treatment,408
+3,3,8/12/2024,Dehydration,Routine treatment,713
+3,2,8/12/2024,Heat Stress,Routine treatment,536
+1,2,8/12/2024,Heat Stress,Routine treatment,332
+4,1,8/12/2024,Heat Stress,Routine treatment,751
+5,3,8/12/2024,Heat Stress,Routine treatment,336
+3,2,8/13/2024,Dehydration,Routine treatment,649
+2,1,8/13/2024,Skin Allergy,Routine treatment,372
+2,3,8/13/2024,Heat Stress,Routine treatment,370
+3,3,8/13/2024,Skin Allergy,Routine treatment,482
+3,3,8/13/2024,Heat Stress,Routine treatment,371
+2,2,8/13/2024,Heat Stress,Routine treatment,708
+5,1,8/13/2024,Dehydration,Routine treatment,511
+5,2,8/13/2024,Heat Stress,Routine treatment,354
+5,1,8/13/2024,Dehydration,Routine treatment,429
+5,2,8/13/2024,Skin Allergy,Routine treatment,504
+4,1,8/13/2024,Dehydration,Routine treatment,223
+3,3,8/13/2024,Heat Stress,Routine treatment,711
+1,3,8/14/2024,Heat Stress,Routine treatment,438
+5,2,8/14/2024,Dehydration,Routine treatment,298
+5,2,8/14/2024,Heat Stress,Routine treatment,524
+5,1,8/14/2024,Heat Stress,Routine treatment,470
+3,2,8/14/2024,Skin Allergy,Routine treatment,717
+3,3,8/14/2024,Heat Stress,Routine treatment,602
+5,1,8/14/2024,Heat Stress,Routine treatment,622
+3,3,8/14/2024,Dehydration,Routine treatment,499
+2,3,8/14/2024,Skin Allergy,Routine treatment,512
+4,2,8/15/2024,Skin Allergy,Routine treatment,479
+3,3,8/15/2024,Dehydration,Routine treatment,220
+3,2,8/15/2024,Dehydration,Routine treatment,251
+4,1,8/15/2024,Dehydration,Routine treatment,290
+5,1,8/15/2024,Skin Allergy,Routine treatment,512
+5,3,8/15/2024,Dehydration,Routine treatment,709
+2,1,8/15/2024,Dehydration,Routine treatment,362
+4,2,8/15/2024,Skin Allergy,Routine treatment,720
+4,2,8/15/2024,Dehydration,Routine treatment,549
+5,3,8/15/2024,Skin Allergy,Routine treatment,581
+4,2,8/15/2024,Dehydration,Routine treatment,446
+3,2,8/15/2024,Skin Allergy,Routine treatment,618
+1,2,8/16/2024,Heat Stress,Routine treatment,545
+1,1,8/16/2024,Dehydration,Routine treatment,310
+4,2,8/16/2024,Skin Allergy,Routine treatment,251
+5,3,8/16/2024,Skin Allergy,Routine treatment,473
+2,3,8/16/2024,Skin Allergy,Routine treatment,524
+5,3,8/16/2024,Skin Allergy,Routine treatment,621
+1,1,8/16/2024,Skin Allergy,Routine treatment,562
+2,2,8/16/2024,Dehydration,Routine treatment,211
+1,3,8/16/2024,Heat Stress,Routine treatment,218
+5,3,8/16/2024,Heat Stress,Routine treatment,339
+5,1,8/16/2024,Skin Allergy,Routine treatment,565
+1,1,8/17/2024,Skin Allergy,Routine treatment,730
+4,3,8/17/2024,Dehydration,Routine treatment,724
+5,3,8/17/2024,Dehydration,Routine treatment,471
+4,2,8/17/2024,Skin Allergy,Routine treatment,582
+3,1,8/17/2024,Dehydration,Routine treatment,273
+2,2,8/17/2024,Dehydration,Routine treatment,379
+5,2,8/17/2024,Skin Allergy,Routine treatment,494
+4,3,8/17/2024,Skin Allergy,Routine treatment,290
+2,1,8/18/2024,Skin Allergy,Routine treatment,641
+1,2,8/18/2024,Skin Allergy,Routine treatment,662
+5,1,8/18/2024,Heat Stress,Routine treatment,471
+2,1,8/18/2024,Skin Allergy,Routine treatment,659
+1,3,8/18/2024,Heat Stress,Routine treatment,721
+4,2,8/18/2024,Dehydration,Routine treatment,552
+3,1,8/18/2024,Skin Allergy,Routine treatment,661
+4,2,8/18/2024,Skin Allergy,Routine treatment,666
+2,3,8/18/2024,Heat Stress,Routine treatment,775
+2,2,8/19/2024,Skin Allergy,Routine treatment,684
+4,2,8/19/2024,Dehydration,Routine treatment,522
+3,2,8/19/2024,Skin Allergy,Routine treatment,293
+5,3,8/19/2024,Skin Allergy,Routine treatment,720
+1,3,8/19/2024,Dehydration,Routine treatment,738
+1,3,8/19/2024,Skin Allergy,Routine treatment,749
+3,2,8/19/2024,Heat Stress,Routine treatment,271
+4,1,8/19/2024,Skin Allergy,Routine treatment,652
+3,1,8/20/2024,Heat Stress,Routine treatment,437
+1,1,8/20/2024,Skin Allergy,Routine treatment,257
+5,2,8/20/2024,Heat Stress,Routine treatment,483
+5,1,8/20/2024,Dehydration,Routine treatment,789
+3,2,8/20/2024,Heat Stress,Routine treatment,532
+3,2,8/20/2024,Skin Allergy,Routine treatment,450
+3,2,8/20/2024,Dehydration,Routine treatment,478
+1,1,8/20/2024,Dehydration,Routine treatment,404
+3,1,8/20/2024,Dehydration,Routine treatment,206
+3,2,8/21/2024,Skin Allergy,Routine treatment,310
+3,1,8/21/2024,Skin Allergy,Routine treatment,395
+3,3,8/21/2024,Skin Allergy,Routine treatment,368
+3,3,8/21/2024,Heat Stress,Routine treatment,450
+4,1,8/21/2024,Heat Stress,Routine treatment,585
+4,2,8/21/2024,Dehydration,Routine treatment,773
+2,3,8/21/2024,Skin Allergy,Routine treatment,477
+3,2,8/21/2024,Dehydration,Routine treatment,313
+3,1,8/21/2024,Heat Stress,Routine treatment,638
+5,3,8/21/2024,Skin Allergy,Routine treatment,454
+3,1,8/21/2024,Dehydration,Routine treatment,270
+4,3,8/22/2024,Heat Stress,Routine treatment,363
+3,1,8/22/2024,Skin Allergy,Routine treatment,239
+3,3,8/22/2024,Heat Stress,Routine treatment,630
+3,3,8/22/2024,Heat Stress,Routine treatment,277
+2,3,8/22/2024,Dehydration,Routine treatment,641
+3,3,8/22/2024,Dehydration,Routine treatment,241
+1,3,8/22/2024,Skin Allergy,Routine treatment,748
+5,1,8/22/2024,Skin Allergy,Routine treatment,445
+4,2,8/22/2024,Skin Allergy,Routine treatment,733
+1,2,8/22/2024,Dehydration,Routine treatment,514
+4,1,8/23/2024,Skin Allergy,Routine treatment,264
+4,1,8/23/2024,Dehydration,Routine treatment,341
+2,3,8/23/2024,Skin Allergy,Routine treatment,699
+4,3,8/23/2024,Skin Allergy,Routine treatment,610
+1,2,8/23/2024,Heat Stress,Routine treatment,723
+2,1,8/23/2024,Skin Allergy,Routine treatment,791
+5,1,8/23/2024,Heat Stress,Routine treatment,550
+2,2,8/23/2024,Heat Stress,Routine treatment,259
+1,1,8/24/2024,Skin Allergy,Routine treatment,785
+1,2,8/24/2024,Dehydration,Routine treatment,533
+3,3,8/24/2024,Dehydration,Routine treatment,280
+4,1,8/24/2024,Dehydration,Routine treatment,208
+2,3,8/24/2024,Skin Allergy,Routine treatment,779
+4,1,8/24/2024,Skin Allergy,Routine treatment,595
+5,1,8/24/2024,Skin Allergy,Routine treatment,338
+5,1,8/24/2024,Dehydration,Routine treatment,377
+3,3,8/24/2024,Heat Stress,Routine treatment,353
+2,2,8/24/2024,Heat Stress,Routine treatment,664
+3,1,8/24/2024,Heat Stress,Routine treatment,722
+4,1,8/24/2024,Dehydration,Routine treatment,462
+5,2,8/24/2024,Heat Stress,Routine treatment,578
+5,1,8/25/2024,Dehydration,Routine treatment,505
+3,2,8/25/2024,Heat Stress,Routine treatment,480
+1,1,8/25/2024,Heat Stress,Routine treatment,259
+2,1,8/25/2024,Skin Allergy,Routine treatment,567
+2,3,8/25/2024,Dehydration,Routine treatment,555
+4,3,8/25/2024,Heat Stress,Routine treatment,730
+5,1,8/25/2024,Heat Stress,Routine treatment,526
+4,1,8/25/2024,Heat Stress,Routine treatment,397
+1,2,8/25/2024,Heat Stress,Routine treatment,390
+4,1,8/25/2024,Heat Stress,Routine treatment,733
+5,3,8/25/2024,Heat Stress,Routine treatment,524
+2,3,8/25/2024,Skin Allergy,Routine treatment,414
+1,2,8/26/2024,Dehydration,Routine treatment,781
+5,1,8/26/2024,Skin Allergy,Routine treatment,764
+5,1,8/26/2024,Dehydration,Routine treatment,769
+1,3,8/26/2024,Skin Allergy,Routine treatment,620
+2,1,8/26/2024,Heat Stress,Routine treatment,298
+3,2,8/26/2024,Skin Allergy,Routine treatment,232
+2,1,8/26/2024,Heat Stress,Routine treatment,468
+1,3,8/26/2024,Dehydration,Routine treatment,457
+3,1,8/26/2024,Dehydration,Routine treatment,278
+2,1,8/27/2024,Dehydration,Routine treatment,669
+3,1,8/27/2024,Skin Allergy,Routine treatment,469
+2,1,8/27/2024,Skin Allergy,Routine treatment,631
+1,2,8/27/2024,Heat Stress,Routine treatment,751
+4,1,8/27/2024,Dehydration,Routine treatment,483
+3,3,8/27/2024,Dehydration,Routine treatment,277
+2,1,8/27/2024,Heat Stress,Routine treatment,522
+4,1,8/27/2024,Skin Allergy,Routine treatment,314
+5,1,8/28/2024,Dehydration,Routine treatment,668
+5,2,8/28/2024,Skin Allergy,Routine treatment,599
+2,2,8/28/2024,Heat Stress,Routine treatment,678
+5,2,8/28/2024,Dehydration,Routine treatment,625
+3,3,8/28/2024,Heat Stress,Routine treatment,496
+3,2,8/28/2024,Skin Allergy,Routine treatment,589
+5,2,8/28/2024,Dehydration,Routine treatment,516
+5,3,8/28/2024,Skin Allergy,Routine treatment,496
+5,1,8/29/2024,Skin Allergy,Routine treatment,519
+1,3,8/29/2024,Skin Allergy,Routine treatment,601
+4,1,8/29/2024,Heat Stress,Routine treatment,427
+5,1,8/29/2024,Dehydration,Routine treatment,709
+1,3,8/29/2024,Heat Stress,Routine treatment,504
+4,2,8/29/2024,Dehydration,Routine treatment,740
+5,3,8/29/2024,Dehydration,Routine treatment,245
+3,1,8/29/2024,Dehydration,Routine treatment,742
+4,2,8/29/2024,Heat Stress,Routine treatment,756
+3,2,8/29/2024,Skin Allergy,Routine treatment,624
+2,2,8/29/2024,Dehydration,Routine treatment,675
+3,3,8/29/2024,Dehydration,Routine treatment,534
+1,3,8/29/2024,Skin Allergy,Routine treatment,304
+3,2,8/30/2024,Heat Stress,Routine treatment,398
+4,3,8/30/2024,Skin Allergy,Routine treatment,266
+4,1,8/30/2024,Skin Allergy,Routine treatment,703
+1,2,8/30/2024,Dehydration,Routine treatment,665
+1,1,8/30/2024,Dehydration,Routine treatment,673
+3,1,8/30/2024,Heat Stress,Routine treatment,404
+2,2,8/30/2024,Skin Allergy,Routine treatment,275
+3,2,8/30/2024,Heat Stress,Routine treatment,343
+4,1,8/30/2024,Heat Stress,Routine treatment,638
+3,2,8/30/2024,Dehydration,Routine treatment,594
+4,3,8/30/2024,Skin Allergy,Routine treatment,457
+5,3,8/31/2024,Heat Stress,Routine treatment,750
+2,3,8/31/2024,Heat Stress,Routine treatment,397
+2,2,8/31/2024,Skin Allergy,Routine treatment,203
+2,2,8/31/2024,Dehydration,Routine treatment,752
+5,3,8/31/2024,Skin Allergy,Routine treatment,367
+4,2,8/31/2024,Dehydration,Routine treatment,791
+1,1,8/31/2024,Dehydration,Routine treatment,554
+5,3,8/31/2024,Heat Stress,Routine treatment,570
+1,1,8/31/2024,Skin Allergy,Routine treatment,399
+4,2,8/31/2024,Skin Allergy,Routine treatment,404
+2,1,9/1/2024,Checkup,Routine treatment,388
+1,1,9/1/2024,Checkup,Routine treatment,727
+3,2,9/1/2024,Vaccination,Routine treatment,380
+2,1,9/1/2024,Vaccination,Routine treatment,654
+4,2,9/1/2024,Vaccination,Routine treatment,715
+3,3,9/1/2024,Checkup,Routine treatment,580
+1,3,9/1/2024,Vaccination,Routine treatment,387
+2,1,9/1/2024,Vaccination,Routine treatment,692
+4,3,9/1/2024,Checkup,Routine treatment,589
+2,3,9/2/2024,Vaccination,Routine treatment,647
+5,2,9/2/2024,Vaccination,Routine treatment,563
+1,1,9/2/2024,Checkup,Routine treatment,605
+2,1,9/2/2024,Checkup,Routine treatment,313
+5,1,9/2/2024,Checkup,Routine treatment,510
+3,1,9/2/2024,Vaccination,Routine treatment,378
+1,3,9/3/2024,Checkup,Routine treatment,446
+1,3,9/3/2024,Checkup,Routine treatment,731
+3,2,9/3/2024,Vaccination,Routine treatment,336
+1,2,9/3/2024,Vaccination,Routine treatment,778
+5,1,9/3/2024,Checkup,Routine treatment,440
+5,2,9/3/2024,Checkup,Routine treatment,464
+3,3,9/4/2024,Checkup,Routine treatment,339
+1,3,9/4/2024,Vaccination,Routine treatment,343
+1,2,9/4/2024,Checkup,Routine treatment,655
+2,2,9/4/2024,Vaccination,Routine treatment,537
+2,3,9/4/2024,Vaccination,Routine treatment,585
+5,3,9/4/2024,Checkup,Routine treatment,470
+1,2,9/4/2024,Vaccination,Routine treatment,715
+1,1,9/4/2024,Checkup,Routine treatment,709
+1,1,9/5/2024,Vaccination,Routine treatment,666
+3,1,9/5/2024,Vaccination,Routine treatment,285
+5,1,9/5/2024,Vaccination,Routine treatment,263
+2,3,9/5/2024,Checkup,Routine treatment,380
+1,2,9/5/2024,Vaccination,Routine treatment,796
+3,1,9/5/2024,Checkup,Routine treatment,777
+3,2,9/5/2024,Checkup,Routine treatment,373
+5,1,9/5/2024,Vaccination,Routine treatment,798
+2,1,9/5/2024,Vaccination,Routine treatment,355
+1,1,9/6/2024,Vaccination,Routine treatment,252
+4,1,9/6/2024,Vaccination,Routine treatment,698
+1,3,9/6/2024,Vaccination,Routine treatment,208
+3,1,9/6/2024,Checkup,Routine treatment,632
+5,3,9/7/2024,Checkup,Routine treatment,251
+3,1,9/7/2024,Checkup,Routine treatment,514
+3,2,9/7/2024,Vaccination,Routine treatment,492
+4,2,9/7/2024,Checkup,Routine treatment,633
+1,3,9/7/2024,Vaccination,Routine treatment,687
+4,2,9/8/2024,Checkup,Routine treatment,485
+5,3,9/8/2024,Checkup,Routine treatment,565
+4,3,9/8/2024,Vaccination,Routine treatment,365
+5,2,9/8/2024,Vaccination,Routine treatment,427
+3,3,9/8/2024,Checkup,Routine treatment,660
+1,2,9/9/2024,Checkup,Routine treatment,249
+1,2,9/9/2024,Checkup,Routine treatment,677
+3,3,9/9/2024,Checkup,Routine treatment,293
+1,1,9/9/2024,Checkup,Routine treatment,539
+3,3,9/9/2024,Vaccination,Routine treatment,221
+3,2,9/9/2024,Checkup,Routine treatment,632
+4,1,9/10/2024,Checkup,Routine treatment,523
+2,3,9/10/2024,Checkup,Routine treatment,614
+3,1,9/10/2024,Vaccination,Routine treatment,595
+4,2,9/10/2024,Vaccination,Routine treatment,472
+5,2,9/10/2024,Checkup,Routine treatment,202
+2,3,9/11/2024,Checkup,Routine treatment,266
+3,2,9/11/2024,Checkup,Routine treatment,241
+2,1,9/11/2024,Checkup,Routine treatment,330
+3,3,9/11/2024,Checkup,Routine treatment,792
+4,3,9/12/2024,Vaccination,Routine treatment,439
+2,2,9/12/2024,Vaccination,Routine treatment,398
+1,3,9/12/2024,Checkup,Routine treatment,674
+4,2,9/12/2024,Checkup,Routine treatment,272
+3,2,9/12/2024,Checkup,Routine treatment,717
+5,1,9/12/2024,Vaccination,Routine treatment,456
+1,1,9/12/2024,Vaccination,Routine treatment,500
+4,2,9/12/2024,Vaccination,Routine treatment,637
+3,3,9/12/2024,Checkup,Routine treatment,436
+2,3,9/13/2024,Vaccination,Routine treatment,440
+2,2,9/13/2024,Vaccination,Routine treatment,513
+3,2,9/13/2024,Vaccination,Routine treatment,312
+1,3,9/13/2024,Checkup,Routine treatment,396
+4,3,9/13/2024,Vaccination,Routine treatment,579
+1,3,9/14/2024,Vaccination,Routine treatment,226
+3,1,9/14/2024,Vaccination,Routine treatment,283
+3,1,9/14/2024,Vaccination,Routine treatment,623
+4,2,9/14/2024,Vaccination,Routine treatment,495
+2,3,9/14/2024,Vaccination,Routine treatment,243
+3,1,9/14/2024,Checkup,Routine treatment,231
+5,2,9/14/2024,Vaccination,Routine treatment,363
+3,2,9/14/2024,Checkup,Routine treatment,336
+1,1,9/14/2024,Vaccination,Routine treatment,370
+4,2,9/15/2024,Checkup,Routine treatment,571
+4,3,9/15/2024,Checkup,Routine treatment,379
+2,3,9/15/2024,Vaccination,Routine treatment,446
+4,3,9/15/2024,Vaccination,Routine treatment,250
+5,3,9/15/2024,Vaccination,Routine treatment,202
+4,3,9/15/2024,Vaccination,Routine treatment,718
+5,3,9/15/2024,Checkup,Routine treatment,369
+1,3,9/15/2024,Checkup,Routine treatment,212
+4,3,9/16/2024,Checkup,Routine treatment,730
+5,2,9/16/2024,Vaccination,Routine treatment,494
+3,1,9/16/2024,Vaccination,Routine treatment,272
+1,3,9/16/2024,Vaccination,Routine treatment,557
+2,1,9/16/2024,Checkup,Routine treatment,764
+4,1,9/17/2024,Vaccination,Routine treatment,619
+3,2,9/17/2024,Vaccination,Routine treatment,708
+1,1,9/17/2024,Vaccination,Routine treatment,507
+5,2,9/17/2024,Vaccination,Routine treatment,483
+1,3,9/17/2024,Vaccination,Routine treatment,617
+1,3,9/17/2024,Vaccination,Routine treatment,208
+2,2,9/17/2024,Checkup,Routine treatment,659
+4,2,9/17/2024,Vaccination,Routine treatment,767
+2,2,9/18/2024,Checkup,Routine treatment,455
+4,3,9/18/2024,Vaccination,Routine treatment,270
+5,1,9/18/2024,Checkup,Routine treatment,300
+5,3,9/18/2024,Vaccination,Routine treatment,266
+5,2,9/19/2024,Vaccination,Routine treatment,791
+3,1,9/19/2024,Vaccination,Routine treatment,697
+5,2,9/19/2024,Checkup,Routine treatment,380
+2,3,9/19/2024,Checkup,Routine treatment,303
+2,3,9/19/2024,Checkup,Routine treatment,789
+1,3,9/19/2024,Checkup,Routine treatment,695
+5,1,9/19/2024,Checkup,Routine treatment,516
+4,3,9/19/2024,Vaccination,Routine treatment,278
+2,3,9/20/2024,Checkup,Routine treatment,571
+2,2,9/20/2024,Checkup,Routine treatment,752
+1,2,9/20/2024,Vaccination,Routine treatment,447
+2,2,9/20/2024,Checkup,Routine treatment,448
+1,2,9/20/2024,Vaccination,Routine treatment,502
+1,1,9/20/2024,Checkup,Routine treatment,731
+3,2,9/20/2024,Checkup,Routine treatment,714
+1,2,9/20/2024,Checkup,Routine treatment,594
+2,1,9/21/2024,Checkup,Routine treatment,673
+4,3,9/21/2024,Vaccination,Routine treatment,666
+1,2,9/21/2024,Vaccination,Routine treatment,398
+3,1,9/21/2024,Checkup,Routine treatment,601
+2,3,9/21/2024,Vaccination,Routine treatment,726
+4,3,9/21/2024,Checkup,Routine treatment,519
+1,2,9/21/2024,Vaccination,Routine treatment,247
+1,1,9/21/2024,Checkup,Routine treatment,216
+4,1,9/21/2024,Vaccination,Routine treatment,339
+4,2,9/22/2024,Checkup,Routine treatment,508
+5,2,9/22/2024,Vaccination,Routine treatment,581
+5,2,9/22/2024,Checkup,Routine treatment,531
+4,2,9/22/2024,Checkup,Routine treatment,703
+1,3,9/22/2024,Vaccination,Routine treatment,334
+2,2,9/22/2024,Checkup,Routine treatment,220
+5,1,9/23/2024,Vaccination,Routine treatment,776
+4,2,9/23/2024,Vaccination,Routine treatment,666
+3,2,9/23/2024,Vaccination,Routine treatment,470
+1,3,9/23/2024,Vaccination,Routine treatment,695
+1,2,9/23/2024,Checkup,Routine treatment,647
+2,3,9/24/2024,Checkup,Routine treatment,515
+1,3,9/24/2024,Checkup,Routine treatment,675
+3,1,9/24/2024,Vaccination,Routine treatment,688
+1,1,9/24/2024,Vaccination,Routine treatment,693
+3,3,9/24/2024,Vaccination,Routine treatment,301
+4,3,9/24/2024,Checkup,Routine treatment,765
+4,2,9/24/2024,Vaccination,Routine treatment,794
+2,1,9/24/2024,Vaccination,Routine treatment,565
+2,2,9/24/2024,Vaccination,Routine treatment,647
+4,1,9/25/2024,Checkup,Routine treatment,339
+3,2,9/25/2024,Vaccination,Routine treatment,680
+4,1,9/25/2024,Checkup,Routine treatment,593
+1,1,9/25/2024,Vaccination,Routine treatment,434
+3,3,9/26/2024,Checkup,Routine treatment,280
+3,1,9/26/2024,Checkup,Routine treatment,730
+2,2,9/26/2024,Vaccination,Routine treatment,293
+2,1,9/26/2024,Checkup,Routine treatment,289
+1,1,9/26/2024,Checkup,Routine treatment,584
+3,3,9/27/2024,Checkup,Routine treatment,624
+4,1,9/27/2024,Checkup,Routine treatment,754
+1,3,9/27/2024,Vaccination,Routine treatment,300
+5,2,9/27/2024,Checkup,Routine treatment,566
+2,3,9/27/2024,Checkup,Routine treatment,282
+5,3,9/27/2024,Checkup,Routine treatment,607
+2,3,9/28/2024,Vaccination,Routine treatment,409
+1,3,9/28/2024,Checkup,Routine treatment,635
+5,3,9/28/2024,Checkup,Routine treatment,631
+1,2,9/28/2024,Checkup,Routine treatment,480
+1,2,9/29/2024,Vaccination,Routine treatment,425
+4,1,9/29/2024,Vaccination,Routine treatment,262
+3,3,9/29/2024,Checkup,Routine treatment,454
+5,3,9/29/2024,Checkup,Routine treatment,501
+4,1,9/29/2024,Vaccination,Routine treatment,610
+2,2,9/29/2024,Checkup,Routine treatment,441
+2,3,9/30/2024,Vaccination,Routine treatment,653
+5,3,9/30/2024,Checkup,Routine treatment,644
+1,2,9/30/2024,Checkup,Routine treatment,602
+2,1,9/30/2024,Checkup,Routine treatment,388
+2,1,10/1/2024,Checkup,Routine treatment,604
+5,2,10/1/2024,Vaccination,Routine treatment,220
+1,1,10/1/2024,Vaccination,Routine treatment,668
+5,3,10/1/2024,Checkup,Routine treatment,683
+2,2,10/1/2024,Vaccination,Routine treatment,427
+2,2,10/1/2024,Checkup,Routine treatment,738
+3,3,10/1/2024,Vaccination,Routine treatment,273
+5,2,10/1/2024,Vaccination,Routine treatment,267
+3,3,10/2/2024,Vaccination,Routine treatment,206
+1,1,10/2/2024,Vaccination,Routine treatment,465
+5,2,10/2/2024,Checkup,Routine treatment,642
+1,1,10/2/2024,Checkup,Routine treatment,609
+3,1,10/2/2024,Vaccination,Routine treatment,642
+2,3,10/2/2024,Vaccination,Routine treatment,434
+5,3,10/2/2024,Checkup,Routine treatment,503
+2,2,10/3/2024,Checkup,Routine treatment,753
+5,1,10/3/2024,Checkup,Routine treatment,571
+3,3,10/3/2024,Vaccination,Routine treatment,359
+2,1,10/3/2024,Vaccination,Routine treatment,254
+4,1,10/3/2024,Checkup,Routine treatment,391
+3,2,10/3/2024,Vaccination,Routine treatment,564
+4,2,10/3/2024,Checkup,Routine treatment,627
+4,2,10/3/2024,Checkup,Routine treatment,731
+3,2,10/3/2024,Vaccination,Routine treatment,378
+4,1,10/4/2024,Checkup,Routine treatment,428
+1,3,10/4/2024,Vaccination,Routine treatment,634
+2,1,10/4/2024,Vaccination,Routine treatment,260
+3,2,10/4/2024,Vaccination,Routine treatment,674
+1,3,10/4/2024,Vaccination,Routine treatment,797
+1,1,10/5/2024,Checkup,Routine treatment,447
+4,3,10/5/2024,Checkup,Routine treatment,586
+3,3,10/5/2024,Vaccination,Routine treatment,426
+1,1,10/5/2024,Vaccination,Routine treatment,490
+5,1,10/5/2024,Checkup,Routine treatment,628
+4,2,10/5/2024,Checkup,Routine treatment,615
+5,3,10/6/2024,Vaccination,Routine treatment,215
+5,1,10/6/2024,Checkup,Routine treatment,799
+5,1,10/6/2024,Checkup,Routine treatment,703
+4,2,10/6/2024,Checkup,Routine treatment,444
+4,3,10/6/2024,Checkup,Routine treatment,648
+1,2,10/6/2024,Checkup,Routine treatment,219
+3,2,10/6/2024,Checkup,Routine treatment,606
+1,2,10/7/2024,Vaccination,Routine treatment,235
+4,3,10/7/2024,Vaccination,Routine treatment,256
+4,3,10/7/2024,Checkup,Routine treatment,646
+2,3,10/7/2024,Checkup,Routine treatment,590
+2,2,10/7/2024,Vaccination,Routine treatment,730
+1,2,10/7/2024,Checkup,Routine treatment,351
+1,3,10/8/2024,Vaccination,Routine treatment,581
+3,2,10/8/2024,Checkup,Routine treatment,323
+1,3,10/8/2024,Vaccination,Routine treatment,656
+5,3,10/8/2024,Vaccination,Routine treatment,601
+1,2,10/8/2024,Vaccination,Routine treatment,789
+5,3,10/8/2024,Checkup,Routine treatment,328
+1,1,10/9/2024,Checkup,Routine treatment,388
+4,3,10/9/2024,Checkup,Routine treatment,514
+5,3,10/9/2024,Checkup,Routine treatment,295
+5,3,10/9/2024,Checkup,Routine treatment,556
+1,3,10/9/2024,Vaccination,Routine treatment,400
+3,1,10/9/2024,Vaccination,Routine treatment,601
+3,2,10/9/2024,Vaccination,Routine treatment,218
+2,3,10/10/2024,Checkup,Routine treatment,775
+4,1,10/10/2024,Checkup,Routine treatment,644
+1,1,10/10/2024,Vaccination,Routine treatment,281
+4,1,10/10/2024,Checkup,Routine treatment,396
+3,2,10/10/2024,Checkup,Routine treatment,408
+1,3,10/10/2024,Vaccination,Routine treatment,793
+4,2,10/10/2024,Checkup,Routine treatment,484
+4,1,10/11/2024,Checkup,Routine treatment,722
+5,1,10/11/2024,Checkup,Routine treatment,496
+4,1,10/11/2024,Checkup,Routine treatment,260
+1,2,10/11/2024,Vaccination,Routine treatment,221
+2,1,10/12/2024,Vaccination,Routine treatment,754
+3,2,10/12/2024,Vaccination,Routine treatment,493
+2,3,10/12/2024,Checkup,Routine treatment,356
+4,2,10/12/2024,Checkup,Routine treatment,373
+5,3,10/12/2024,Checkup,Routine treatment,482
+2,3,10/12/2024,Vaccination,Routine treatment,501
+4,3,10/13/2024,Checkup,Routine treatment,533
+2,2,10/13/2024,Vaccination,Routine treatment,764
+2,3,10/13/2024,Checkup,Routine treatment,646
+1,2,10/13/2024,Vaccination,Routine treatment,639
+2,1,10/13/2024,Checkup,Routine treatment,666
+5,3,10/14/2024,Checkup,Routine treatment,290
+2,2,10/14/2024,Vaccination,Routine treatment,510
+3,3,10/14/2024,Vaccination,Routine treatment,680
+1,3,10/14/2024,Checkup,Routine treatment,792
+3,2,10/14/2024,Checkup,Routine treatment,297
+3,2,10/14/2024,Checkup,Routine treatment,551
+5,3,10/14/2024,Checkup,Routine treatment,230
+3,3,10/14/2024,Checkup,Routine treatment,398
+4,3,10/14/2024,Checkup,Routine treatment,330
+5,1,10/15/2024,Vaccination,Routine treatment,775
+4,2,10/15/2024,Checkup,Routine treatment,736
+4,2,10/15/2024,Checkup,Routine treatment,631
+3,3,10/15/2024,Checkup,Routine treatment,262
+1,2,10/15/2024,Checkup,Routine treatment,444
+1,3,10/15/2024,Vaccination,Routine treatment,547
+4,2,10/15/2024,Vaccination,Routine treatment,477
+2,2,10/15/2024,Vaccination,Routine treatment,624
+3,2,10/15/2024,Vaccination,Routine treatment,333
+4,2,10/16/2024,Vaccination,Routine treatment,311
+1,1,10/16/2024,Checkup,Routine treatment,735
+5,3,10/16/2024,Checkup,Routine treatment,761
+3,2,10/16/2024,Vaccination,Routine treatment,225
+1,1,10/16/2024,Checkup,Routine treatment,263
+2,3,10/16/2024,Checkup,Routine treatment,770
+4,1,10/16/2024,Checkup,Routine treatment,694
+3,1,10/17/2024,Checkup,Routine treatment,455
+2,3,10/17/2024,Vaccination,Routine treatment,706
+1,3,10/17/2024,Vaccination,Routine treatment,648
+5,2,10/17/2024,Checkup,Routine treatment,754
+5,3,10/17/2024,Checkup,Routine treatment,493
+2,1,10/17/2024,Checkup,Routine treatment,665
+1,2,10/17/2024,Vaccination,Routine treatment,405
+1,2,10/18/2024,Vaccination,Routine treatment,313
+1,3,10/18/2024,Vaccination,Routine treatment,636
+2,1,10/18/2024,Checkup,Routine treatment,529
+3,2,10/18/2024,Vaccination,Routine treatment,456
+4,2,10/19/2024,Vaccination,Routine treatment,333
+3,3,10/19/2024,Checkup,Routine treatment,394
+2,2,10/19/2024,Vaccination,Routine treatment,514
+4,2,10/19/2024,Checkup,Routine treatment,273
+3,2,10/19/2024,Checkup,Routine treatment,294
+3,3,10/19/2024,Vaccination,Routine treatment,511
+5,1,10/19/2024,Vaccination,Routine treatment,224
+4,1,10/19/2024,Checkup,Routine treatment,418
+5,1,10/20/2024,Checkup,Routine treatment,567
+2,2,10/20/2024,Checkup,Routine treatment,395
+2,3,10/20/2024,Vaccination,Routine treatment,216
+1,2,10/20/2024,Checkup,Routine treatment,718
+2,3,10/20/2024,Vaccination,Routine treatment,641
+4,1,10/20/2024,Checkup,Routine treatment,372
+4,1,10/20/2024,Checkup,Routine treatment,786
+4,1,10/20/2024,Vaccination,Routine treatment,576
+3,2,10/20/2024,Vaccination,Routine treatment,440
+4,2,10/21/2024,Vaccination,Routine treatment,436
+3,1,10/21/2024,Vaccination,Routine treatment,681
+5,2,10/21/2024,Checkup,Routine treatment,452
+1,2,10/21/2024,Checkup,Routine treatment,331
+3,3,10/21/2024,Checkup,Routine treatment,645
+1,1,10/22/2024,Vaccination,Routine treatment,534
+4,2,10/22/2024,Vaccination,Routine treatment,259
+3,1,10/22/2024,Vaccination,Routine treatment,292
+1,3,10/22/2024,Vaccination,Routine treatment,395
+3,2,10/22/2024,Vaccination,Routine treatment,642
+3,2,10/22/2024,Checkup,Routine treatment,708
+2,2,10/22/2024,Vaccination,Routine treatment,353
+4,3,10/22/2024,Vaccination,Routine treatment,520
+2,1,10/23/2024,Checkup,Routine treatment,543
+2,1,10/23/2024,Vaccination,Routine treatment,335
+4,1,10/23/2024,Vaccination,Routine treatment,328
+5,1,10/23/2024,Checkup,Routine treatment,505
+4,2,10/23/2024,Checkup,Routine treatment,532
+3,3,10/23/2024,Vaccination,Routine treatment,202
+3,3,10/23/2024,Vaccination,Routine treatment,461
+2,3,10/24/2024,Vaccination,Routine treatment,768
+5,2,10/24/2024,Checkup,Routine treatment,612
+1,3,10/24/2024,Vaccination,Routine treatment,214
+5,2,10/24/2024,Checkup,Routine treatment,635
+1,3,10/25/2024,Vaccination,Routine treatment,715
+2,1,10/25/2024,Checkup,Routine treatment,495
+5,3,10/25/2024,Vaccination,Routine treatment,268
+4,1,10/25/2024,Vaccination,Routine treatment,392
+1,1,10/25/2024,Checkup,Routine treatment,348
+4,2,10/25/2024,Checkup,Routine treatment,596
+5,3,10/25/2024,Checkup,Routine treatment,295
+1,1,10/25/2024,Vaccination,Routine treatment,263
+1,1,10/26/2024,Checkup,Routine treatment,690
+4,3,10/26/2024,Checkup,Routine treatment,576
+5,1,10/26/2024,Checkup,Routine treatment,513
+2,1,10/26/2024,Vaccination,Routine treatment,573
+4,2,10/26/2024,Checkup,Routine treatment,207
+3,3,10/26/2024,Checkup,Routine treatment,220
+2,2,10/26/2024,Vaccination,Routine treatment,790
+3,3,10/26/2024,Vaccination,Routine treatment,323
+2,3,10/27/2024,Vaccination,Routine treatment,293
+1,1,10/27/2024,Vaccination,Routine treatment,490
+2,1,10/27/2024,Checkup,Routine treatment,750
+4,1,10/27/2024,Vaccination,Routine treatment,715
+1,2,10/27/2024,Checkup,Routine treatment,522
+1,2,10/28/2024,Vaccination,Routine treatment,605
+1,2,10/28/2024,Vaccination,Routine treatment,766
+1,1,10/28/2024,Checkup,Routine treatment,610
+2,1,10/28/2024,Checkup,Routine treatment,524
+4,2,10/29/2024,Vaccination,Routine treatment,601
+1,1,10/29/2024,Vaccination,Routine treatment,417
+2,2,10/29/2024,Checkup,Routine treatment,495
+1,2,10/29/2024,Checkup,Routine treatment,293
+1,3,10/29/2024,Vaccination,Routine treatment,392
+2,3,10/30/2024,Vaccination,Routine treatment,386
+3,3,10/30/2024,Vaccination,Routine treatment,664
+2,3,10/30/2024,Vaccination,Routine treatment,697
+1,1,10/30/2024,Checkup,Routine treatment,386
+1,3,10/31/2024,Checkup,Routine treatment,757
+3,2,10/31/2024,Checkup,Routine treatment,785
+3,1,10/31/2024,Vaccination,Routine treatment,485
+3,2,10/31/2024,Vaccination,Routine treatment,403
+3,2,10/31/2024,Vaccination,Routine treatment,601
+5,2,10/31/2024,Checkup,Routine treatment,296
+3,1,10/31/2024,Checkup,Routine treatment,676
+5,3,10/31/2024,Vaccination,Routine treatment,427
+3,2,10/31/2024,Vaccination,Routine treatment,372
+5,2,11/1/2024,Vaccination,Routine treatment,535
+4,1,11/1/2024,Checkup,Routine treatment,201
+5,2,11/1/2024,Vaccination,Routine treatment,574
+3,2,11/1/2024,Vaccination,Routine treatment,660
+3,2,11/1/2024,Checkup,Routine treatment,460
+5,3,11/1/2024,Vaccination,Routine treatment,771
+3,2,11/2/2024,Vaccination,Routine treatment,731
+1,2,11/2/2024,Vaccination,Routine treatment,369
+4,1,11/2/2024,Checkup,Routine treatment,281
+5,1,11/2/2024,Vaccination,Routine treatment,797
+1,1,11/2/2024,Checkup,Routine treatment,661
+4,2,11/2/2024,Vaccination,Routine treatment,499
+2,3,11/2/2024,Vaccination,Routine treatment,297
+2,2,11/2/2024,Vaccination,Routine treatment,791
+3,1,11/3/2024,Checkup,Routine treatment,384
+2,1,11/3/2024,Vaccination,Routine treatment,578
+4,1,11/3/2024,Vaccination,Routine treatment,744
+5,1,11/3/2024,Vaccination,Routine treatment,683
+2,2,11/3/2024,Vaccination,Routine treatment,248
+5,1,11/4/2024,Checkup,Routine treatment,215
+2,1,11/4/2024,Checkup,Routine treatment,660
+5,2,11/4/2024,Vaccination,Routine treatment,220
+2,2,11/4/2024,Vaccination,Routine treatment,717
+3,2,11/4/2024,Vaccination,Routine treatment,319
+2,1,11/4/2024,Vaccination,Routine treatment,754
+5,1,11/5/2024,Checkup,Routine treatment,342
+1,2,11/5/2024,Checkup,Routine treatment,326
+2,1,11/5/2024,Vaccination,Routine treatment,640
+3,1,11/5/2024,Checkup,Routine treatment,527
+2,1,11/5/2024,Checkup,Routine treatment,380
+4,1,11/5/2024,Checkup,Routine treatment,261
+1,3,11/5/2024,Vaccination,Routine treatment,669
+1,1,11/5/2024,Vaccination,Routine treatment,692
+3,3,11/5/2024,Checkup,Routine treatment,542
+5,3,11/6/2024,Checkup,Routine treatment,783
+2,1,11/6/2024,Checkup,Routine treatment,403
+5,1,11/6/2024,Vaccination,Routine treatment,632
+3,2,11/6/2024,Checkup,Routine treatment,260
+3,3,11/6/2024,Vaccination,Routine treatment,752
+2,2,11/6/2024,Vaccination,Routine treatment,582
+3,3,11/6/2024,Checkup,Routine treatment,360
+5,2,11/6/2024,Vaccination,Routine treatment,279
+4,2,11/7/2024,Vaccination,Routine treatment,356
+3,3,11/7/2024,Checkup,Routine treatment,364
+1,1,11/7/2024,Checkup,Routine treatment,740
+5,3,11/7/2024,Checkup,Routine treatment,800
+2,2,11/7/2024,Vaccination,Routine treatment,412
+1,2,11/8/2024,Vaccination,Routine treatment,595
+5,1,11/8/2024,Vaccination,Routine treatment,569
+4,1,11/8/2024,Vaccination,Routine treatment,335
+3,2,11/8/2024,Vaccination,Routine treatment,759
+1,2,11/8/2024,Checkup,Routine treatment,701
+1,1,11/8/2024,Checkup,Routine treatment,546
+4,3,11/8/2024,Checkup,Routine treatment,725
+1,3,11/9/2024,Vaccination,Routine treatment,526
+5,1,11/9/2024,Vaccination,Routine treatment,719
+2,1,11/9/2024,Vaccination,Routine treatment,218
+3,3,11/9/2024,Checkup,Routine treatment,692
+2,3,11/9/2024,Vaccination,Routine treatment,504
+5,2,11/9/2024,Checkup,Routine treatment,696
+2,3,11/10/2024,Vaccination,Routine treatment,529
+3,3,11/10/2024,Checkup,Routine treatment,522
+4,1,11/10/2024,Vaccination,Routine treatment,420
+3,3,11/10/2024,Checkup,Routine treatment,606
+5,2,11/11/2024,Vaccination,Routine treatment,604
+3,1,11/11/2024,Checkup,Routine treatment,738
+1,1,11/11/2024,Checkup,Routine treatment,268
+5,2,11/11/2024,Checkup,Routine treatment,525
+1,3,11/11/2024,Vaccination,Routine treatment,511
+2,2,11/11/2024,Checkup,Routine treatment,224
+5,1,11/11/2024,Checkup,Routine treatment,649
+2,3,11/11/2024,Checkup,Routine treatment,721
+1,3,11/11/2024,Vaccination,Routine treatment,273
+5,2,11/12/2024,Vaccination,Routine treatment,441
+4,1,11/12/2024,Vaccination,Routine treatment,606
+4,2,11/12/2024,Vaccination,Routine treatment,250
+2,1,11/12/2024,Vaccination,Routine treatment,468
+2,1,11/12/2024,Checkup,Routine treatment,363
+4,1,11/12/2024,Checkup,Routine treatment,578
+3,2,11/13/2024,Checkup,Routine treatment,628
+2,1,11/13/2024,Vaccination,Routine treatment,235
+1,1,11/13/2024,Vaccination,Routine treatment,654
+3,3,11/13/2024,Checkup,Routine treatment,688
+3,3,11/13/2024,Checkup,Routine treatment,716
+4,1,11/14/2024,Checkup,Routine treatment,642
+3,3,11/14/2024,Vaccination,Routine treatment,227
+4,3,11/14/2024,Checkup,Routine treatment,598
+4,3,11/14/2024,Vaccination,Routine treatment,469
+2,2,11/15/2024,Vaccination,Routine treatment,642
+2,1,11/15/2024,Vaccination,Routine treatment,485
+2,1,11/15/2024,Vaccination,Routine treatment,505
+3,3,11/15/2024,Vaccination,Routine treatment,289
+5,1,11/15/2024,Vaccination,Routine treatment,394
+3,1,11/15/2024,Checkup,Routine treatment,415
+3,3,11/15/2024,Vaccination,Routine treatment,401
+2,1,11/15/2024,Vaccination,Routine treatment,462
+3,2,11/16/2024,Vaccination,Routine treatment,383
+3,1,11/16/2024,Checkup,Routine treatment,758
+5,2,11/16/2024,Checkup,Routine treatment,248
+4,3,11/16/2024,Vaccination,Routine treatment,634
+2,1,11/17/2024,Vaccination,Routine treatment,407
+5,3,11/17/2024,Checkup,Routine treatment,634
+2,1,11/17/2024,Vaccination,Routine treatment,220
+5,3,11/17/2024,Checkup,Routine treatment,660
+1,1,11/17/2024,Checkup,Routine treatment,469
+4,3,11/17/2024,Vaccination,Routine treatment,470
+2,2,11/17/2024,Checkup,Routine treatment,587
+2,3,11/17/2024,Vaccination,Routine treatment,495
+5,3,11/18/2024,Vaccination,Routine treatment,474
+3,3,11/18/2024,Checkup,Routine treatment,684
+3,3,11/18/2024,Vaccination,Routine treatment,430
+5,3,11/18/2024,Vaccination,Routine treatment,218
+1,2,11/18/2024,Checkup,Routine treatment,327
+2,1,11/18/2024,Checkup,Routine treatment,602
+3,2,11/18/2024,Vaccination,Routine treatment,320
+4,1,11/18/2024,Vaccination,Routine treatment,475
+4,2,11/19/2024,Vaccination,Routine treatment,776
+1,3,11/19/2024,Vaccination,Routine treatment,419
+2,3,11/19/2024,Vaccination,Routine treatment,572
+2,1,11/19/2024,Vaccination,Routine treatment,635
+4,3,11/19/2024,Checkup,Routine treatment,492
+5,2,11/19/2024,Checkup,Routine treatment,609
+2,2,11/19/2024,Checkup,Routine treatment,271
+5,3,11/20/2024,Vaccination,Routine treatment,606
+4,2,11/20/2024,Vaccination,Routine treatment,321
+3,1,11/20/2024,Vaccination,Routine treatment,489
+1,2,11/20/2024,Vaccination,Routine treatment,340
+3,1,11/20/2024,Checkup,Routine treatment,483
+2,1,11/20/2024,Vaccination,Routine treatment,606
+1,1,11/20/2024,Checkup,Routine treatment,748
+5,3,11/20/2024,Checkup,Routine treatment,469
+2,1,11/21/2024,Checkup,Routine treatment,299
+1,2,11/21/2024,Vaccination,Routine treatment,573
+3,2,11/21/2024,Checkup,Routine treatment,345
+4,2,11/21/2024,Checkup,Routine treatment,217
+2,2,11/21/2024,Vaccination,Routine treatment,599
+5,2,11/22/2024,Vaccination,Routine treatment,691
+5,3,11/22/2024,Vaccination,Routine treatment,640
+4,1,11/22/2024,Checkup,Routine treatment,626
+1,1,11/22/2024,Checkup,Routine treatment,341
+4,2,11/22/2024,Checkup,Routine treatment,252
+4,3,11/23/2024,Checkup,Routine treatment,268
+4,2,11/23/2024,Checkup,Routine treatment,711
+3,1,11/23/2024,Vaccination,Routine treatment,200
+1,3,11/23/2024,Vaccination,Routine treatment,545
+5,3,11/23/2024,Checkup,Routine treatment,757
+2,1,11/23/2024,Vaccination,Routine treatment,770
+2,1,11/23/2024,Vaccination,Routine treatment,488
+2,1,11/24/2024,Vaccination,Routine treatment,712
+3,3,11/24/2024,Vaccination,Routine treatment,228
+4,1,11/24/2024,Checkup,Routine treatment,479
+1,3,11/24/2024,Vaccination,Routine treatment,674
+2,2,11/24/2024,Vaccination,Routine treatment,610
+5,3,11/24/2024,Checkup,Routine treatment,233
+3,3,11/24/2024,Vaccination,Routine treatment,758
+1,3,11/25/2024,Vaccination,Routine treatment,285
+2,1,11/25/2024,Vaccination,Routine treatment,321
+4,1,11/25/2024,Checkup,Routine treatment,504
+2,3,11/25/2024,Vaccination,Routine treatment,736
+3,2,11/25/2024,Vaccination,Routine treatment,468
+1,1,11/25/2024,Vaccination,Routine treatment,621
+1,3,11/25/2024,Checkup,Routine treatment,732
+1,1,11/25/2024,Vaccination,Routine treatment,324
+3,2,11/25/2024,Checkup,Routine treatment,346
+1,1,11/26/2024,Checkup,Routine treatment,651
+4,1,11/26/2024,Checkup,Routine treatment,427
+3,1,11/26/2024,Vaccination,Routine treatment,424
+4,1,11/26/2024,Vaccination,Routine treatment,216
+3,1,11/26/2024,Vaccination,Routine treatment,401
+2,2,11/26/2024,Checkup,Routine treatment,210
+5,1,11/27/2024,Vaccination,Routine treatment,705
+3,3,11/27/2024,Checkup,Routine treatment,702
+3,3,11/27/2024,Vaccination,Routine treatment,253
+2,2,11/27/2024,Checkup,Routine treatment,679
+2,3,11/28/2024,Checkup,Routine treatment,443
+4,1,11/28/2024,Checkup,Routine treatment,506
+3,2,11/28/2024,Vaccination,Routine treatment,390
+2,2,11/28/2024,Checkup,Routine treatment,233
+5,3,11/28/2024,Vaccination,Routine treatment,256
+1,3,11/29/2024,Checkup,Routine treatment,540
+2,1,11/29/2024,Vaccination,Routine treatment,651
+3,2,11/29/2024,Checkup,Routine treatment,483
+5,1,11/29/2024,Vaccination,Routine treatment,692
+2,2,11/29/2024,Vaccination,Routine treatment,257
+1,1,11/29/2024,Vaccination,Routine treatment,619
+1,3,11/29/2024,Vaccination,Routine treatment,619
+2,1,11/30/2024,Checkup,Routine treatment,489
+1,1,11/30/2024,Vaccination,Routine treatment,282
+5,1,11/30/2024,Vaccination,Routine treatment,499
+5,1,11/30/2024,Checkup,Routine treatment,504
+5,3,11/30/2024,Vaccination,Routine treatment,275
+5,2,11/30/2024,Vaccination,Routine treatment,262
+4,2,11/30/2024,Vaccination,Routine treatment,282
+5,1,12/1/2024,Flu,Routine treatment,724
+1,1,12/1/2024,Flu,Routine treatment,323
+5,1,12/1/2024,Infection,Routine treatment,764
+1,1,12/1/2024,Infection,Routine treatment,739
+2,2,12/1/2024,Flu,Routine treatment,220
+4,3,12/1/2024,Flu,Routine treatment,678
+3,2,12/1/2024,Flu,Routine treatment,676
+2,1,12/1/2024,Cold,Routine treatment,643
+1,3,12/2/2024,Cold,Routine treatment,689
+1,2,12/2/2024,Infection,Routine treatment,652
+1,3,12/2/2024,Infection,Routine treatment,592
+2,2,12/2/2024,Cold,Routine treatment,778
+4,2,12/2/2024,Flu,Routine treatment,673
+5,2,12/2/2024,Infection,Routine treatment,352
+4,2,12/3/2024,Flu,Routine treatment,257
+5,2,12/3/2024,Cold,Routine treatment,398
+3,2,12/3/2024,Flu,Routine treatment,533
+5,3,12/3/2024,Infection,Routine treatment,348
+3,3,12/3/2024,Flu,Routine treatment,659
+4,3,12/3/2024,Infection,Routine treatment,514
+4,3,12/3/2024,Infection,Routine treatment,415
+2,1,12/4/2024,Flu,Routine treatment,585
+3,3,12/4/2024,Flu,Routine treatment,740
+1,3,12/4/2024,Cold,Routine treatment,472
+1,1,12/4/2024,Flu,Routine treatment,397
+5,3,12/4/2024,Cold,Routine treatment,742
+3,3,12/4/2024,Cold,Routine treatment,292
+2,2,12/4/2024,Infection,Routine treatment,620
+3,3,12/5/2024,Infection,Routine treatment,296
+3,3,12/5/2024,Flu,Routine treatment,299
+4,3,12/5/2024,Cold,Routine treatment,464
+2,2,12/5/2024,Infection,Routine treatment,308
+1,2,12/5/2024,Flu,Routine treatment,501
+3,1,12/5/2024,Infection,Routine treatment,676
+4,1,12/5/2024,Infection,Routine treatment,493
+3,1,12/5/2024,Cold,Routine treatment,244
+1,2,12/6/2024,Infection,Routine treatment,217
+5,2,12/6/2024,Infection,Routine treatment,759
+5,3,12/6/2024,Cold,Routine treatment,377
+5,1,12/6/2024,Cold,Routine treatment,377
+1,1,12/6/2024,Cold,Routine treatment,301
+3,2,12/6/2024,Infection,Routine treatment,733
+2,2,12/6/2024,Infection,Routine treatment,709
+5,3,12/6/2024,Cold,Routine treatment,668
+4,3,12/6/2024,Flu,Routine treatment,341
+1,2,12/6/2024,Cold,Routine treatment,510
+3,1,12/7/2024,Flu,Routine treatment,796
+4,1,12/7/2024,Flu,Routine treatment,268
+1,3,12/7/2024,Flu,Routine treatment,766
+2,1,12/7/2024,Infection,Routine treatment,464
+3,2,12/7/2024,Flu,Routine treatment,391
+4,3,12/7/2024,Cold,Routine treatment,368
+5,2,12/7/2024,Flu,Routine treatment,787
+1,2,12/7/2024,Flu,Routine treatment,617
+2,3,12/7/2024,Cold,Routine treatment,651
+4,3,12/7/2024,Infection,Routine treatment,780
+1,2,12/8/2024,Infection,Routine treatment,650
+1,2,12/8/2024,Infection,Routine treatment,466
+5,3,12/8/2024,Flu,Routine treatment,244
+5,1,12/8/2024,Cold,Routine treatment,793
+2,1,12/8/2024,Infection,Routine treatment,665
+3,1,12/8/2024,Flu,Routine treatment,735
+4,1,12/8/2024,Infection,Routine treatment,324
+3,1,12/8/2024,Flu,Routine treatment,753
+4,3,12/9/2024,Infection,Routine treatment,387
+1,1,12/9/2024,Infection,Routine treatment,768
+3,1,12/9/2024,Infection,Routine treatment,641
+5,3,12/9/2024,Flu,Routine treatment,594
+2,2,12/9/2024,Flu,Routine treatment,773
+2,2,12/9/2024,Cold,Routine treatment,411
+5,3,12/9/2024,Infection,Routine treatment,501
+5,2,12/10/2024,Infection,Routine treatment,216
+4,2,12/10/2024,Flu,Routine treatment,516
+1,3,12/10/2024,Cold,Routine treatment,289
+2,2,12/10/2024,Cold,Routine treatment,770
+2,2,12/10/2024,Infection,Routine treatment,269
+4,3,12/10/2024,Flu,Routine treatment,465
+2,1,12/10/2024,Infection,Routine treatment,590
+5,3,12/10/2024,Cold,Routine treatment,718
+3,2,12/11/2024,Cold,Routine treatment,378
+5,3,12/11/2024,Cold,Routine treatment,242
+3,1,12/11/2024,Cold,Routine treatment,229
+3,3,12/11/2024,Flu,Routine treatment,676
+1,2,12/11/2024,Flu,Routine treatment,718
+4,3,12/11/2024,Cold,Routine treatment,774
+5,3,12/11/2024,Flu,Routine treatment,302
+2,1,12/11/2024,Cold,Routine treatment,411
+2,3,12/11/2024,Flu,Routine treatment,772
+2,2,12/12/2024,Infection,Routine treatment,375
+5,2,12/12/2024,Flu,Routine treatment,304
+4,3,12/12/2024,Flu,Routine treatment,479
+4,2,12/12/2024,Flu,Routine treatment,608
+5,1,12/12/2024,Infection,Routine treatment,541
+2,1,12/12/2024,Flu,Routine treatment,526
+5,2,12/12/2024,Infection,Routine treatment,327
+3,3,12/12/2024,Flu,Routine treatment,296
+4,2,12/12/2024,Infection,Routine treatment,589
+5,1,12/12/2024,Flu,Routine treatment,378
+2,3,12/12/2024,Cold,Routine treatment,439
+3,2,12/13/2024,Flu,Routine treatment,528
+4,1,12/13/2024,Flu,Routine treatment,713
+3,1,12/13/2024,Flu,Routine treatment,484
+3,1,12/13/2024,Infection,Routine treatment,392
+1,1,12/13/2024,Flu,Routine treatment,409
+3,3,12/13/2024,Infection,Routine treatment,262
+5,1,12/13/2024,Cold,Routine treatment,512
+2,1,12/13/2024,Cold,Routine treatment,235
+3,1,12/13/2024,Cold,Routine treatment,360
+3,2,12/13/2024,Infection,Routine treatment,722
+2,3,12/13/2024,Flu,Routine treatment,770
+4,3,12/14/2024,Flu,Routine treatment,475
+1,2,12/14/2024,Infection,Routine treatment,534
+3,1,12/14/2024,Cold,Routine treatment,424
+5,3,12/14/2024,Infection,Routine treatment,767
+3,2,12/14/2024,Cold,Routine treatment,510
+3,1,12/14/2024,Flu,Routine treatment,397
+1,1,12/14/2024,Cold,Routine treatment,697
+2,3,12/14/2024,Infection,Routine treatment,503
+4,1,12/15/2024,Flu,Routine treatment,569
+2,3,12/15/2024,Infection,Routine treatment,759
+5,3,12/15/2024,Cold,Routine treatment,694
+5,3,12/15/2024,Infection,Routine treatment,207
+3,1,12/15/2024,Flu,Routine treatment,419
+4,2,12/15/2024,Cold,Routine treatment,337
+4,1,12/15/2024,Flu,Routine treatment,247
+1,2,12/15/2024,Cold,Routine treatment,267
+2,3,12/15/2024,Cold,Routine treatment,381
+3,1,12/16/2024,Infection,Routine treatment,400
+5,3,12/16/2024,Flu,Routine treatment,541
+4,1,12/16/2024,Infection,Routine treatment,237
+5,3,12/16/2024,Flu,Routine treatment,342
+4,1,12/16/2024,Infection,Routine treatment,662
+1,2,12/16/2024,Cold,Routine treatment,213
+5,2,12/17/2024,Infection,Routine treatment,277
+5,3,12/17/2024,Flu,Routine treatment,482
+2,1,12/17/2024,Infection,Routine treatment,547
+4,1,12/17/2024,Cold,Routine treatment,710
+4,1,12/17/2024,Cold,Routine treatment,267
+3,3,12/17/2024,Cold,Routine treatment,591
+2,1,12/17/2024,Cold,Routine treatment,696
+5,3,12/18/2024,Infection,Routine treatment,702
+1,3,12/18/2024,Cold,Routine treatment,571
+4,2,12/18/2024,Infection,Routine treatment,394
+5,2,12/18/2024,Infection,Routine treatment,591
+5,3,12/18/2024,Infection,Routine treatment,215
+1,2,12/18/2024,Flu,Routine treatment,461
+5,1,12/18/2024,Infection,Routine treatment,277
+3,2,12/19/2024,Cold,Routine treatment,531
+4,1,12/19/2024,Infection,Routine treatment,565
+2,3,12/19/2024,Cold,Routine treatment,587
+1,2,12/19/2024,Flu,Routine treatment,220
+5,1,12/19/2024,Cold,Routine treatment,704
+3,2,12/19/2024,Cold,Routine treatment,706
+4,2,12/19/2024,Cold,Routine treatment,387
+4,3,12/19/2024,Cold,Routine treatment,535
+3,2,12/20/2024,Cold,Routine treatment,717
+3,1,12/20/2024,Cold,Routine treatment,504
+2,3,12/20/2024,Flu,Routine treatment,325
+5,2,12/20/2024,Cold,Routine treatment,712
+4,1,12/20/2024,Infection,Routine treatment,613
+4,2,12/20/2024,Flu,Routine treatment,564
+5,2,12/20/2024,Flu,Routine treatment,468
+3,2,12/20/2024,Infection,Routine treatment,661
+1,3,12/20/2024,Cold,Routine treatment,370
+2,1,12/20/2024,Cold,Routine treatment,341
+1,3,12/20/2024,Infection,Routine treatment,397
+3,2,12/21/2024,Flu,Routine treatment,589
+5,3,12/21/2024,Cold,Routine treatment,716
+4,1,12/21/2024,Cold,Routine treatment,397
+4,2,12/21/2024,Cold,Routine treatment,288
+3,2,12/21/2024,Infection,Routine treatment,387
+1,1,12/21/2024,Flu,Routine treatment,797
+2,2,12/22/2024,Infection,Routine treatment,536
+3,3,12/22/2024,Cold,Routine treatment,472
+2,2,12/22/2024,Cold,Routine treatment,492
+1,2,12/22/2024,Cold,Routine treatment,789
+2,3,12/22/2024,Infection,Routine treatment,567
+3,3,12/22/2024,Cold,Routine treatment,217
+3,3,12/22/2024,Flu,Routine treatment,656
+5,1,12/22/2024,Cold,Routine treatment,734
+3,3,12/22/2024,Cold,Routine treatment,383
+1,2,12/23/2024,Cold,Routine treatment,318
+5,3,12/23/2024,Cold,Routine treatment,512
+4,2,12/23/2024,Infection,Routine treatment,203
+5,3,12/23/2024,Infection,Routine treatment,539
+3,2,12/23/2024,Infection,Routine treatment,493
+2,3,12/23/2024,Flu,Routine treatment,420
+2,1,12/24/2024,Infection,Routine treatment,435
+1,3,12/24/2024,Cold,Routine treatment,662
+1,1,12/24/2024,Infection,Routine treatment,670
+2,2,12/24/2024,Infection,Routine treatment,566
+2,2,12/24/2024,Cold,Routine treatment,290
+5,1,12/24/2024,Cold,Routine treatment,660
+1,2,12/24/2024,Infection,Routine treatment,331
+2,1,12/24/2024,Infection,Routine treatment,327
+1,3,12/24/2024,Cold,Routine treatment,624
+3,3,12/24/2024,Flu,Routine treatment,791
+1,1,12/24/2024,Flu,Routine treatment,292
+2,1,12/25/2024,Flu,Routine treatment,630
+3,3,12/25/2024,Infection,Routine treatment,648
+2,1,12/25/2024,Cold,Routine treatment,670
+4,1,12/25/2024,Cold,Routine treatment,692
+3,2,12/25/2024,Cold,Routine treatment,446
+5,2,12/25/2024,Cold,Routine treatment,602
+1,3,12/25/2024,Flu,Routine treatment,734
+3,3,12/25/2024,Infection,Routine treatment,390
+4,1,12/25/2024,Flu,Routine treatment,610
+1,2,12/26/2024,Cold,Routine treatment,631
+4,1,12/26/2024,Cold,Routine treatment,636
+2,1,12/26/2024,Cold,Routine treatment,408
+3,3,12/26/2024,Cold,Routine treatment,599
+2,1,12/26/2024,Infection,Routine treatment,508
+3,1,12/26/2024,Cold,Routine treatment,508
+2,3,12/26/2024,Flu,Routine treatment,691
+1,1,12/26/2024,Cold,Routine treatment,470
+2,3,12/26/2024,Cold,Routine treatment,784
+3,3,12/26/2024,Flu,Routine treatment,295
+1,2,12/27/2024,Infection,Routine treatment,568
+1,3,12/27/2024,Flu,Routine treatment,555
+5,2,12/27/2024,Cold,Routine treatment,367
+2,2,12/27/2024,Flu,Routine treatment,236
+1,2,12/27/2024,Cold,Routine treatment,577
+1,2,12/27/2024,Flu,Routine treatment,603
+5,3,12/27/2024,Flu,Routine treatment,285
+2,1,12/27/2024,Flu,Routine treatment,462
+3,3,12/28/2024,Infection,Routine treatment,305
+4,2,12/28/2024,Cold,Routine treatment,259
+3,1,12/28/2024,Flu,Routine treatment,221
+3,2,12/28/2024,Flu,Routine treatment,751
+3,1,12/28/2024,Flu,Routine treatment,674
+4,1,12/28/2024,Infection,Routine treatment,573
+3,1,12/29/2024,Flu,Routine treatment,620
+5,2,12/29/2024,Cold,Routine treatment,775
+3,2,12/29/2024,Flu,Routine treatment,588
+3,1,12/29/2024,Infection,Routine treatment,657
+4,3,12/29/2024,Flu,Routine treatment,464
+5,3,12/29/2024,Infection,Routine treatment,284
+3,1,12/29/2024,Cold,Routine treatment,478
+1,2,12/29/2024,Flu,Routine treatment,561
+5,2,12/30/2024,Infection,Routine treatment,453
+2,2,12/30/2024,Cold,Routine treatment,474
+2,2,12/30/2024,Flu,Routine treatment,795
+4,3,12/30/2024,Flu,Routine treatment,507
+5,3,12/30/2024,Cold,Routine treatment,262
+4,3,12/30/2024,Flu,Routine treatment,604
+3,2,12/30/2024,Infection,Routine treatment,743
+2,1,12/31/2024,Flu,Routine treatment,442
+1,2,12/31/2024,Infection,Routine treatment,799
+2,3,12/31/2024,Flu,Routine treatment,724
+3,3,12/31/2024,Flu,Routine treatment,385
+5,1,12/31/2024,Flu,Routine treatment,211
+5,3,12/31/2024,Flu,Routine treatment,581
+1,3,12/31/2024,Flu,Routine treatment,663
+1,1,12/31/2024,Infection,Routine treatment,294
+4,1,12/31/2024,Flu,Routine treatment,711
